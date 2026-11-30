@@ -61,11 +61,20 @@ jobs:
           git add dist/*.json dist/notices.atom
           git diff --cached --quiet || git commit -m "Refresh official housing notices"
           git push
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - id: pages
+        name: Check whether public Pages hosting is enabled
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: echo "enabled=$(gh api "repos/$GITHUB_REPOSITORY" --jq '.has_pages')" >> "$GITHUB_OUTPUT"
+      - if: steps.pages.outputs.enabled == 'true'
+        uses: actions/configure-pages@v5
+      - if: steps.pages.outputs.enabled == 'true'
+        uses: actions/upload-pages-artifact@v3
         with:
           path: dist
-      - uses: actions/deploy-pages@v4
+      - if: steps.pages.outputs.enabled == 'true'
+        uses: actions/deploy-pages@v4
       - name: Flag partial failures after publishing available data
         if: steps.lh.outcome == 'failure' || steps.others.outcome == 'failure' || steps.push_alerts.outcome == 'failure'
         run: exit 1
+
