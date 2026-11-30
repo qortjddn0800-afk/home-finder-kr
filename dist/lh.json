@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T02:46:07+09:00",
+ "updatedAt": "2026-12-01T04:18:32+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -3932,8 +3932,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-01T02:45:36+09:00",
-   "sourceTextSha256": "0fb1b2428bec8649a6b178076a49a453e95a405a6152d6b2f3c4b1fe4c235536",
+   "detailCheckedAt": "2026-12-01T04:17:59+09:00",
+   "sourceTextSha256": "7eaf65f79f33e030535679dddeed5e3303524ae76dab495cf0ead9de4d994d13",
    "reviewRequired": false,
    "hash": "11188fda173c80fc7032ce61a032ea84d705bdb500cd9534c055ddb1bcfd17c3",
    "history": [
@@ -4791,8 +4791,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-01T02:45:32+09:00",
-   "sourceTextSha256": "1b285838f4a53260bbddba2be5ef059fde4594313a59838e5d8d043f595a5617",
+   "detailCheckedAt": "2026-12-01T04:17:56+09:00",
+   "sourceTextSha256": "6fc6eac957a587d3940268c072c46c41132ae290f83e784a096956f41f48f6e0",
    "reviewRequired": true,
    "hash": "39b215a7dd35ebf85d7b2cac2a7ee02fdf8773d901307a882e175573cc1ddcff",
    "history": [
@@ -16258,14 +16258,22 @@
    "id": "2015122300020960",
    "agency": "LH",
    "type": "행복주택",
-   "title": "과천지식정보타운 S12블록 행복주택 입주자 모집공고",
    "region": "경기도",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020960&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
    "published": "2026-10-28",
    "postingEnd": "2026-11-12",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "과천지식정보타운 S12블록 행복주택 입주자 모집공고",
+    "published": "2026-10-28",
+    "postingEnd": "2026-11-12",
+    "status": "접수마감",
+    "region": "경기도",
+    "type": "행복주택",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020960&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
+   },
    "status": "접수마감",
-   "start": null,
-   "end": null,
+   "title": "과천지식정보타운 S12블록 행복주택 입주자 모집공고",
    "units": [
     {
      "complex": "과천지식정보타운 S12블록 행복주택",
@@ -16276,6 +16284,7 @@
      "unitType": "16A형",
      "group": "대학생,청년",
      "area": 16.98,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69101639",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -16292,6 +16301,7 @@
      "unitType": "16A형",
      "group": "주거급여수급자",
      "area": 16.98,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69101639",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -16308,6 +16318,7 @@
      "unitType": "16B형",
      "group": "고령자-주거약자용",
      "area": 16.98,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69101640",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -16324,6 +16335,7 @@
      "unitType": "26A형",
      "group": "대학생,청년",
      "area": 26.89,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69101641",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -16340,6 +16352,7 @@
      "unitType": "26A형",
      "group": "주거급여수급자",
      "area": 26.89,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69101641",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -16356,6 +16369,7 @@
      "unitType": "26B형",
      "group": "고령자-주거약자용",
      "area": 26.89,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69101642",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -16372,6 +16386,7 @@
      "unitType": "36A형",
      "group": "고령자",
      "area": 36.85,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69101643",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -16388,6 +16403,7 @@
      "unitType": "36A형",
      "group": "신혼부부·한부모가족",
      "area": 36.85,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69101643",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -16404,6 +16420,7 @@
      "unitType": "36A형",
      "group": "청년",
      "area": 36.85,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69101643",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -16420,6 +16437,7 @@
      "unitType": "36B형",
      "group": "고령자-주거약자용",
      "area": 36.81,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69101644",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -16436,6 +16454,7 @@
      "unitType": "36C형",
      "group": "신혼부부·한부모가족",
      "area": 36.88,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69101645",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -16452,6 +16471,7 @@
      "unitType": "36C형",
      "group": "청년",
      "area": 36.88,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69101645",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -16494,8 +16514,14 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69178692"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
-   "hash": "bb415f7c17d145aeaec36710c4a4b359e36ccf4d29897047f6e136edf15e2f32",
+   "start": "2026-11-10",
+   "end": "2026-11-12",
+   "documentResult": "2026-11-19",
+   "winnerDate": "2027-03-24",
+   "detailCheckedAt": "2026-12-01T04:18:02+09:00",
+   "sourceTextSha256": "c87383a36ec57400c3e08f660629a48abfc23828dbfd7ede7818451e5a9095c3",
+   "reviewRequired": true,
+   "hash": "a96dc7548bb65e005ced5c360a2bcbb0d707007f06d672a310214d1f0f4eee4b",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -16514,19 +16540,14 @@
      "hash": "bb415f7c17d145aeaec36710c4a4b359e36ccf4d29897047f6e136edf15e2f32",
      "title": "과천지식정보타운 S12블록 행복주택 입주자 모집공고",
      "status": "접수마감"
+    },
+    {
+     "at": "2026-12-01T04:18:32+09:00",
+     "hash": "a96dc7548bb65e005ced5c360a2bcbb0d707007f06d672a310214d1f0f4eee4b",
+     "title": "과천지식정보타운 S12블록 행복주택 입주자 모집공고",
+     "status": "접수마감"
     }
-   ],
-   "detailCheckedAt": "2026-11-30T11:53:02+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "과천지식정보타운 S12블록 행복주택 입주자 모집공고",
-    "published": "2026-10-28",
-    "postingEnd": "2026-11-12",
-    "status": "접수마감",
-    "region": "경기도",
-    "type": "행복주택",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020960&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300020963",
@@ -16744,14 +16765,22 @@
    "id": "2015122300020944",
    "agency": "LH",
    "type": "매입임대",
-   "title": "경남 창원시 일반 매입임대주택 예비입주자 모집 공고",
    "region": "경상남도",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020944&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "published": "2026-10-28",
    "postingEnd": "2026-11-13",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "경남 창원시 일반 매입임대주택 예비입주자 모집 공고",
+    "published": "2026-10-28",
+    "postingEnd": "2026-11-13",
+    "status": "접수마감",
+    "region": "경상남도",
+    "type": "매입임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020944&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+   },
    "status": "접수마감",
-   "start": null,
-   "end": null,
+   "title": "경남 창원시 일반 매입임대주택 예비입주자 모집 공고",
    "units": [],
    "attachments": [
     {
@@ -16763,7 +16792,11 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69107173"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "start": null,
+   "end": null,
+   "detailCheckedAt": "2026-12-01T04:18:17+09:00",
+   "sourceTextSha256": "55ac521b9a7437d0891e9b596b630757e1beabac0e04e55ea438ce7a9c65c0a6",
+   "reviewRequired": true,
    "hash": "22e55928ddeb16a75f5485f00f97d5a110378b962effe8b107aa0453d7409cb2",
    "history": [
     {
@@ -16784,18 +16817,7 @@
      "title": "경남 창원시 일반 매입임대주택 예비입주자 모집 공고",
      "status": "접수마감"
     }
-   ],
-   "detailCheckedAt": "2026-11-30T11:53:08+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "경남 창원시 일반 매입임대주택 예비입주자 모집 공고",
-    "published": "2026-10-28",
-    "postingEnd": "2026-11-13",
-    "status": "접수마감",
-    "region": "경상남도",
-    "type": "매입임대",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020944&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300020979",
@@ -17333,14 +17355,22 @@
    "id": "2015122300020958",
    "agency": "LH",
    "type": "행복주택",
-   "title": "화성시 동탄지역 행복주택 입주자 모집 공고[입주자격완화/선계약후검증]('26.10.27.)",
    "region": "경기도",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020958&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
    "published": "2026-10-27",
    "postingEnd": "2026-11-12",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "화성시 동탄지역 행복주택 입주자 모집 공고[입주자격완화/선계약후검증]('26.10.27.)",
+    "published": "2026-10-27",
+    "postingEnd": "2026-11-12",
+    "status": "접수마감",
+    "region": "경기도",
+    "type": "행복주택",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020958&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
+   },
    "status": "접수마감",
-   "start": null,
-   "end": null,
+   "title": "화성시 동탄지역 행복주택 입주자 모집 공고[입주자격완화/선계약후검증]('26.10.27.)",
    "units": [
     {
      "complex": "화성동탄2 A-53블록 행복주택",
@@ -17351,6 +17381,7 @@
      "unitType": "21A/21A-1",
      "group": "고령자-주거약자용",
      "area": 21.92,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=48987473",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17367,6 +17398,7 @@
      "unitType": "21A/21A-2",
      "group": "청년,대학생,주거급여수급자",
      "area": 21.92,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=48987471",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17383,6 +17415,7 @@
      "unitType": "36A/36A-1",
      "group": "청년, 신혼부부·한부모가족, 장기근속자, 주거급여수급자, 고령자-주거약자外",
      "area": 36.86,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=48987478",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17399,6 +17432,7 @@
      "unitType": "36B/B-1/B-2/B-3",
      "group": "청년, 신혼부부·한부모가족, 장기근속자,주거급여수급자,고령자-주거약자外",
      "area": 36.8,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=48987482",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17415,6 +17449,7 @@
      "unitType": "44A/A-1/A-2/A-3",
      "group": "청년, 신혼부부·한부모가족, 고령자, 주거급여수급자外",
      "area": 44.75,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=48987490",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17431,6 +17466,7 @@
      "unitType": "21Aa/21Ab",
      "group": "대학생,청년,주거급여수급자",
      "area": 21.33,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=50639330",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17447,6 +17483,7 @@
      "unitType": "21B",
      "group": "대학생,청년,주거급여수급자",
      "area": 21.14,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=50639341",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17463,6 +17500,7 @@
      "unitType": "26A",
      "group": "대학생,청년,주거급여수급자",
      "area": 26.18,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=50639344",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17479,6 +17517,7 @@
      "unitType": "37Aa",
      "group": "고령자-주거약자용",
      "area": 37.95,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=50639415",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17495,6 +17534,7 @@
      "unitType": "37Ab",
      "group": "청년,신혼부부·한부모,주거급여수급자",
      "area": 37.6,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=50639406",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17511,6 +17551,7 @@
      "unitType": "45Aa/45B",
      "group": "청년, 신혼부부·한부모, 주거급여수급자",
      "area": 45.61,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=50639473",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17527,6 +17568,7 @@
      "unitType": "45Ab",
      "group": "청년, 신혼부부·한부모, 주거급여수급자",
      "area": 45.04,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=50639469",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17543,6 +17585,7 @@
      "unitType": "16AS형",
      "group": null,
      "area": 16.65,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=43501337",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17559,6 +17602,7 @@
      "unitType": "16A형",
      "group": null,
      "area": 16.65,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=33122728",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17575,6 +17619,7 @@
      "unitType": "26AS형",
      "group": "주거약자",
      "area": 26.26,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=33122752",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17591,6 +17636,7 @@
      "unitType": "26A형",
      "group": "청년,주거급여수급자",
      "area": 26.26,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=33122753",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17607,6 +17653,7 @@
      "unitType": "34A형",
      "group": "청년",
      "area": 34.91,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=33122730",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17623,6 +17670,7 @@
      "unitType": "36A형",
      "group": "청년,신혼부부·한부모가족,고령자",
      "area": 36.43,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=33122731",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17639,6 +17687,7 @@
      "unitType": "42A형",
      "group": "신혼부부·한부모가족",
      "area": 42.42,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=33122732",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17655,6 +17704,7 @@
      "unitType": "16A형",
      "group": "대학생, 청년",
      "area": 16.3,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=38165382",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17671,6 +17721,7 @@
      "unitType": "23A-S~23C-S형",
      "group": "청년",
      "area": 23.19,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=38165457",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17687,6 +17738,7 @@
      "unitType": "26A-1형[고령자",
      "group": "주거약자용)]",
      "area": 26.64,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=37322683",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17703,6 +17755,7 @@
      "unitType": "26A형",
      "group": "청년,주거급여수급자",
      "area": 26.64,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=37322682",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17719,6 +17772,7 @@
      "unitType": "36A-1형",
      "group": "고령자(주거약자용",
      "area": 36.39,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=37327758",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17735,6 +17789,7 @@
      "unitType": "36A-S~36F-S형",
      "group": "청년,신혼부부.한부모가족",
      "area": 36.44,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=38166007",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17751,6 +17806,7 @@
      "unitType": "36A형",
      "group": "청년,신혼부부,한부모가족",
      "area": 36.39,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=37322686",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17767,6 +17823,7 @@
      "unitType": "36B/36C",
      "group": "청년,신혼부부.한부모가족",
      "area": 36.34,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=37327756",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17783,6 +17840,7 @@
      "unitType": "37A-S~37E-S형",
      "group": "청년,신혼부부.한부모가족",
      "area": 37.21,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=38166019",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17799,6 +17857,7 @@
      "unitType": "38A-S~38F-S형",
      "group": "청년,신혼부부.한부모가족",
      "area": 38.13,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=38166083",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17815,6 +17874,7 @@
      "unitType": "41A/41B형",
      "group": "청년, 신혼부부.한부모가족",
      "area": 41.34,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=38166091",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17831,6 +17891,7 @@
      "unitType": "41C형",
      "group": "청년, 신혼부부.한부모가족",
      "area": 41.98,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=38166093",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17847,6 +17908,7 @@
      "unitType": "44A-S~44R-S형",
      "group": "청년, 신혼부부.한부모가족",
      "area": 44.02,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=38166183",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17863,6 +17925,7 @@
      "unitType": "44A형",
      "group": "청년, 신혼부부.한부모가족",
      "area": 44.41,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=38166094",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17879,6 +17942,7 @@
      "unitType": "44B/44C형[청년, 신혼부부.한부모가족,고령자",
      "group": "주거약자용外)]",
      "area": 44.43,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=37322693",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17895,6 +17959,7 @@
      "unitType": "16A",
      "group": "대학생,청년",
      "area": 16.7,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=43643386",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17911,6 +17976,7 @@
      "unitType": "21AH/21AL",
      "group": "대학생,청년",
      "area": 21.14,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=43643388",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17927,6 +17993,7 @@
      "unitType": "26AH/26AL",
      "group": "대학생, 청년, 주거급여수급자",
      "area": 26.06,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=43643389",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17943,6 +18010,7 @@
      "unitType": "26B",
      "group": "고령자-주거약자용",
      "area": 26.25,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=43644454",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17959,6 +18027,7 @@
      "unitType": "36AH/36AL",
      "group": "청년, 신혼, 한부모",
      "area": 36.5,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=43643393",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17975,6 +18044,7 @@
      "unitType": "44A",
      "group": "신혼부부·한부모가족",
      "area": 44.7,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=43643394",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -17991,6 +18061,7 @@
      "unitType": "21A형",
      "group": null,
      "area": 21.7,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=36248090",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -18007,6 +18078,7 @@
      "unitType": "26A/26B형",
      "group": "청년, 주거급여수급자",
      "area": 26.03,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=36248092",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -18023,6 +18095,7 @@
      "unitType": "26C형",
      "group": "주거약자용",
      "area": 26.03,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=36248094",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -18039,6 +18112,7 @@
      "unitType": "36A형",
      "group": "청년,신혼부부·한부모가족,고령자",
      "area": 36.04,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=36248095",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -18055,6 +18129,7 @@
      "unitType": "16A형",
      "group": null,
      "area": 16.86,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=26892842",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -18071,6 +18146,7 @@
      "unitType": "21A형",
      "group": "대학생,청년,산업단지근로자",
      "area": 21.81,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=26892844",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -18087,6 +18163,7 @@
      "unitType": "31A-1형",
      "group": "주거약자",
      "area": 31.96,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=26893085",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -18103,6 +18180,7 @@
      "unitType": "31A형",
      "group": "대학생,청년,산업단지근로자,고령자",
      "area": 31.97,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=26892846",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -18119,6 +18197,7 @@
      "unitType": "20A",
      "group": null,
      "area": 20.94,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=43638970",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -18135,6 +18214,7 @@
      "unitType": "20B",
      "group": "주거약자",
      "area": 20.94,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=43638971",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -18151,6 +18231,7 @@
      "unitType": "28A",
      "group": null,
      "area": 28.92,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=43638972",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -18181,8 +18262,14 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69163176"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
-   "hash": "6be9d8fda575b7f20faad3e565e16d6bdda6d57e47bf8b76bf33e413dc765ff0",
+   "start": "2026-11-10",
+   "end": "2026-11-12",
+   "documentResult": "2026-11-18",
+   "winnerDate": "2026-12-09",
+   "detailCheckedAt": "2026-12-01T04:18:10+09:00",
+   "sourceTextSha256": "92e19e6cfe8972c51df1e7b6fc711bbfdc5941047900c7cb8e4d875dc6be3807",
+   "reviewRequired": true,
+   "hash": "1aab328df96ef72d74ef94d6f5cab0ff44643c046d9e895af2a0d7359a7dd5ba",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -18201,19 +18288,14 @@
      "hash": "6be9d8fda575b7f20faad3e565e16d6bdda6d57e47bf8b76bf33e413dc765ff0",
      "title": "화성시 동탄지역 행복주택 입주자 모집 공고[입주자격완화/선계약후검증]('26.10.27.)",
      "status": "접수마감"
+    },
+    {
+     "at": "2026-12-01T04:18:32+09:00",
+     "hash": "1aab328df96ef72d74ef94d6f5cab0ff44643c046d9e895af2a0d7359a7dd5ba",
+     "title": "화성시 동탄지역 행복주택 입주자 모집 공고[입주자격완화/선계약후검증]('26.10.27.)",
+     "status": "접수마감"
     }
-   ],
-   "detailCheckedAt": "2026-11-30T11:53:06+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "화성시 동탄지역 행복주택 입주자 모집 공고[입주자격완화/선계약후검증]('26.10.27.)",
-    "published": "2026-10-27",
-    "postingEnd": "2026-11-12",
-    "status": "접수마감",
-    "region": "경기도",
-    "type": "행복주택",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020958&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300020936",
@@ -19381,14 +19463,22 @@
    "id": "2015122300020959",
    "agency": "LH",
    "type": "영구임대",
-   "title": "김제검산 영구임대주택 입주자격완화 예비입주자 모집",
    "region": "전북특별자치도",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020959&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
    "published": "2026-10-26",
    "postingEnd": "2026-11-13",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "김제검산 영구임대주택 입주자격완화 예비입주자 모집",
+    "published": "2026-10-26",
+    "postingEnd": "2026-11-13",
+    "status": "접수마감",
+    "region": "전북특별자치도",
+    "type": "영구임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020959&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
+   },
    "status": "접수마감",
-   "start": null,
-   "end": null,
+   "title": "김제검산 영구임대주택 입주자격완화 예비입주자 모집",
    "units": [
     {
      "complex": "김제검산",
@@ -19399,6 +19489,7 @@
      "unitType": "35.7400",
      "group": null,
      "area": 26.37,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -19417,8 +19508,13 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69165378"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
-   "hash": "2307943e259f785e2e292bea83bcac277323e1feac3a798c0970600d49f80c30",
+   "start": "2026-11-09",
+   "end": "2026-11-13",
+   "winnerDate": "2027-01-28",
+   "detailCheckedAt": "2026-12-01T04:18:05+09:00",
+   "sourceTextSha256": "9c33a78f7c40eb892f08b41fde3cee6db60de3700d7c968d22af440f19e6f9b5",
+   "reviewRequired": true,
+   "hash": "8fb1fe1f79b8dd6136b52b9047386e08d0cc7902fbd87c7ec2bb7fb744d8de0c",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -19437,32 +19533,35 @@
      "hash": "2307943e259f785e2e292bea83bcac277323e1feac3a798c0970600d49f80c30",
      "title": "김제검산 영구임대주택 입주자격완화 예비입주자 모집",
      "status": "접수마감"
+    },
+    {
+     "at": "2026-12-01T04:18:32+09:00",
+     "hash": "8fb1fe1f79b8dd6136b52b9047386e08d0cc7902fbd87c7ec2bb7fb744d8de0c",
+     "title": "김제검산 영구임대주택 입주자격완화 예비입주자 모집",
+     "status": "접수마감"
     }
-   ],
-   "detailCheckedAt": "2026-11-30T11:53:03+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "김제검산 영구임대주택 입주자격완화 예비입주자 모집",
-    "published": "2026-10-26",
-    "postingEnd": "2026-11-13",
-    "status": "접수마감",
-    "region": "전북특별자치도",
-    "type": "영구임대",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020959&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300020939",
    "agency": "LH",
    "type": "영구임대",
-   "title": "[정정공고]광주각화 영구임대주택 예비입주자 모집공고(A형포함)-입주자모집공고일(2026.02.19.)",
    "region": "전남광주통합특별시",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020939&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
    "published": "2026-10-23",
    "postingEnd": "2026-03-06",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "[정정공고]광주각화 영구임대주택 예비입주자 모집공고(A형포함)-입주자모집공고일(2026.02.19.)",
+    "published": "2026-10-23",
+    "postingEnd": "2026-03-06",
+    "status": "접수마감",
+    "region": "전남광주통합특별시",
+    "type": "영구임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020939&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
+   },
    "status": "접수마감",
-   "start": null,
-   "end": null,
+   "title": "[정정공고]광주각화 영구임대주택 예비입주자 모집공고(A형포함)-입주자모집공고일(2026.02.19.)",
    "units": [
     {
      "complex": "광주각화",
@@ -19473,6 +19572,7 @@
      "unitType": "39.8500",
      "group": null,
      "area": 26.37,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -19489,6 +19589,7 @@
      "unitType": "A형",
      "group": null,
      "area": 26.37,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -19507,8 +19608,13 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69105592"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
-   "hash": "39f09e6b10d1ad41c8be6a6569927da38ef5614f3e7148e1390f875bced412ff",
+   "start": "2026-03-03",
+   "end": "2026-03-06",
+   "winnerDate": "2026-11-25",
+   "detailCheckedAt": "2026-12-01T04:18:32+09:00",
+   "sourceTextSha256": "61b8a36e8001e80137ccf416e6f6257303ee517de0bd2b0ce586a6127c7554d8",
+   "reviewRequired": true,
+   "hash": "de3d0ed5f8ddd2a1e9d4440bdab07266f13111179a155d5ff4001235bbaf581d",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -19527,32 +19633,35 @@
      "hash": "39f09e6b10d1ad41c8be6a6569927da38ef5614f3e7148e1390f875bced412ff",
      "title": "[정정공고]광주각화 영구임대주택 예비입주자 모집공고(A형포함)-입주자모집공고일(2026.02.19.)",
      "status": "접수마감"
+    },
+    {
+     "at": "2026-12-01T04:18:32+09:00",
+     "hash": "de3d0ed5f8ddd2a1e9d4440bdab07266f13111179a155d5ff4001235bbaf581d",
+     "title": "[정정공고]광주각화 영구임대주택 예비입주자 모집공고(A형포함)-입주자모집공고일(2026.02.19.)",
+     "status": "접수마감"
     }
-   ],
-   "detailCheckedAt": "2026-11-30T11:53:14+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "[정정공고]광주각화 영구임대주택 예비입주자 모집공고(A형포함)-입주자모집공고일(2026.02.19.)",
-    "published": "2026-10-23",
-    "postingEnd": "2026-03-06",
-    "status": "접수마감",
-    "region": "전남광주통합특별시",
-    "type": "영구임대",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020939&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300020943",
    "agency": "LH",
    "type": "영구임대",
-   "title": "[정정공고]광주쌍촌 영구임대주택 예비입주자 모집공고(모집공고일:2026.02.19.)",
    "region": "전남광주통합특별시",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020943&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
    "published": "2026-10-23",
    "postingEnd": "2026-03-06",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "[정정공고]광주쌍촌 영구임대주택 예비입주자 모집공고(모집공고일:2026.02.19.)",
+    "published": "2026-10-23",
+    "postingEnd": "2026-03-06",
+    "status": "접수마감",
+    "region": "전남광주통합특별시",
+    "type": "영구임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020943&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
+   },
    "status": "접수마감",
-   "start": null,
-   "end": null,
+   "title": "[정정공고]광주쌍촌 영구임대주택 예비입주자 모집공고(모집공고일:2026.02.19.)",
    "units": [
     {
      "complex": "광주쌍촌",
@@ -19563,6 +19672,7 @@
      "unitType": "39.8700",
      "group": null,
      "area": 26.37,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -19581,8 +19691,13 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69108114"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
-   "hash": "6354429d78a39bf27748354faf4bb111b629d90d7a4b559ad447f43c0e5aa57e",
+   "start": "2026-03-03",
+   "end": "2026-03-06",
+   "winnerDate": "2026-11-25",
+   "detailCheckedAt": "2026-12-01T04:18:20+09:00",
+   "sourceTextSha256": "87c8c4b5b1b2059afcad7839c937b6d1ae86d27f41331f78f13711f5cd489ac7",
+   "reviewRequired": true,
+   "hash": "3da697f05550ca6946ee5253fa706f88f53b3530752bd45e26d0f659279538e7",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -19601,32 +19716,35 @@
      "hash": "6354429d78a39bf27748354faf4bb111b629d90d7a4b559ad447f43c0e5aa57e",
      "title": "[정정공고]광주쌍촌 영구임대주택 예비입주자 모집공고(모집공고일:2026.02.19.)",
      "status": "접수마감"
+    },
+    {
+     "at": "2026-12-01T04:18:32+09:00",
+     "hash": "3da697f05550ca6946ee5253fa706f88f53b3530752bd45e26d0f659279538e7",
+     "title": "[정정공고]광주쌍촌 영구임대주택 예비입주자 모집공고(모집공고일:2026.02.19.)",
+     "status": "접수마감"
     }
-   ],
-   "detailCheckedAt": "2026-11-30T11:53:10+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "[정정공고]광주쌍촌 영구임대주택 예비입주자 모집공고(모집공고일:2026.02.19.)",
-    "published": "2026-10-23",
-    "postingEnd": "2026-03-06",
-    "status": "접수마감",
-    "region": "전남광주통합특별시",
-    "type": "영구임대",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020943&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300020940",
    "agency": "LH",
    "type": "영구임대",
-   "title": "[정정공고]광주각화 영구임대주택 예비입주자 모집공고(청년활동가)",
    "region": "전남광주통합특별시",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020940&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
    "published": "2026-10-23",
    "postingEnd": "2026-03-12",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "[정정공고]광주각화 영구임대주택 예비입주자 모집공고(청년활동가)",
+    "published": "2026-10-23",
+    "postingEnd": "2026-03-12",
+    "status": "접수마감",
+    "region": "전남광주통합특별시",
+    "type": "영구임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020940&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
+   },
    "status": "접수마감",
-   "start": null,
-   "end": null,
+   "title": "[정정공고]광주각화 영구임대주택 예비입주자 모집공고(청년활동가)",
    "units": [
     {
      "complex": "광주각화",
@@ -19637,6 +19755,7 @@
      "unitType": "39.8500",
      "group": null,
      "area": 26.37,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -19655,8 +19774,13 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69105604"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
-   "hash": "72a8f2b8917498970ba94b57cbbd9e4d4417e3a3c562f6830de3b11081d368b9",
+   "start": "2026-03-12",
+   "end": "2026-03-12",
+   "winnerDate": "2026-11-25",
+   "detailCheckedAt": "2026-12-01T04:18:29+09:00",
+   "sourceTextSha256": "56dcf8c70b32b89301c7cf4ffbaeece2ebb840635d6c9c2ccb1db3d2ee8a1872",
+   "reviewRequired": true,
+   "hash": "288ee10443d5761599ae6e2a002b9e459d17287ab728beb079f6c95f7e86a784",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -19675,32 +19799,35 @@
      "hash": "72a8f2b8917498970ba94b57cbbd9e4d4417e3a3c562f6830de3b11081d368b9",
      "title": "[정정공고]광주각화 영구임대주택 예비입주자 모집공고(청년활동가)",
      "status": "접수마감"
+    },
+    {
+     "at": "2026-12-01T04:18:32+09:00",
+     "hash": "288ee10443d5761599ae6e2a002b9e459d17287ab728beb079f6c95f7e86a784",
+     "title": "[정정공고]광주각화 영구임대주택 예비입주자 모집공고(청년활동가)",
+     "status": "접수마감"
     }
-   ],
-   "detailCheckedAt": "2026-11-30T11:53:13+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "[정정공고]광주각화 영구임대주택 예비입주자 모집공고(청년활동가)",
-    "published": "2026-10-23",
-    "postingEnd": "2026-03-12",
-    "status": "접수마감",
-    "region": "전남광주통합특별시",
-    "type": "영구임대",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020940&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300020941",
    "agency": "LH",
    "type": "영구임대",
-   "title": "[정정공고]광주우산3 영구임대주택 예비입주자 모집 공고(모집공고일: 2026.02.19.)",
    "region": "전남광주통합특별시",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020941&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
    "published": "2026-10-23",
    "postingEnd": "2026-03-06",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "[정정공고]광주우산3 영구임대주택 예비입주자 모집 공고(모집공고일: 2026.02.19.)",
+    "published": "2026-10-23",
+    "postingEnd": "2026-03-06",
+    "status": "접수마감",
+    "region": "전남광주통합특별시",
+    "type": "영구임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020941&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
+   },
    "status": "접수마감",
-   "start": null,
-   "end": null,
+   "title": "[정정공고]광주우산3 영구임대주택 예비입주자 모집 공고(모집공고일: 2026.02.19.)",
    "units": [
     {
      "complex": "광주우산3",
@@ -19711,6 +19838,7 @@
      "unitType": "45.2600",
      "group": null,
      "area": 31.32,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -19729,8 +19857,13 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69110702"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
-   "hash": "3ce5219d6706556e97501475814e0752846d89aa48a1f3e3c34efa5a3cca1d7d",
+   "start": "2026-03-03",
+   "end": "2026-03-06",
+   "winnerDate": "2026-11-25",
+   "detailCheckedAt": "2026-12-01T04:18:26+09:00",
+   "sourceTextSha256": "6d95503e2610e269156a3606b538bc98e1bbb22ac1b1973b8efd88b3d93d8336",
+   "reviewRequired": true,
+   "hash": "81f8c74c73746938b12150f3ed35ad8c06be5d350ce7d19c3f8a17c6af6e557f",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -19749,32 +19882,35 @@
      "hash": "3ce5219d6706556e97501475814e0752846d89aa48a1f3e3c34efa5a3cca1d7d",
      "title": "[정정공고]광주우산3 영구임대주택 예비입주자 모집 공고(모집공고일: 2026.02.19.)",
      "status": "접수마감"
+    },
+    {
+     "at": "2026-12-01T04:18:32+09:00",
+     "hash": "81f8c74c73746938b12150f3ed35ad8c06be5d350ce7d19c3f8a17c6af6e557f",
+     "title": "[정정공고]광주우산3 영구임대주택 예비입주자 모집 공고(모집공고일: 2026.02.19.)",
+     "status": "접수마감"
     }
-   ],
-   "detailCheckedAt": "2026-11-30T11:53:12+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "[정정공고]광주우산3 영구임대주택 예비입주자 모집 공고(모집공고일: 2026.02.19.)",
-    "published": "2026-10-23",
-    "postingEnd": "2026-03-06",
-    "status": "접수마감",
-    "region": "전남광주통합특별시",
-    "type": "영구임대",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020941&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300020942",
    "agency": "LH",
    "type": "영구임대",
-   "title": "[정정공고]광주오치1 영구임대주택 예비입주자 모집공고(모집공고일:2026.02.19.)",
    "region": "전남광주통합특별시",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020942&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
    "published": "2026-10-23",
    "postingEnd": "2026-03-06",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "[정정공고]광주오치1 영구임대주택 예비입주자 모집공고(모집공고일:2026.02.19.)",
+    "published": "2026-10-23",
+    "postingEnd": "2026-03-06",
+    "status": "접수마감",
+    "region": "전남광주통합특별시",
+    "type": "영구임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020942&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
+   },
    "status": "접수마감",
-   "start": null,
-   "end": null,
+   "title": "[정정공고]광주오치1 영구임대주택 예비입주자 모집공고(모집공고일:2026.02.19.)",
    "units": [
     {
      "complex": "광주 오치1",
@@ -19785,6 +19921,7 @@
      "unitType": "39.8700",
      "group": null,
      "area": 26.37,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -19801,6 +19938,7 @@
      "unitType": "43.9200",
      "group": null,
      "area": 31.32,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -19819,8 +19957,13 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69107689"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
-   "hash": "f6a23e75136558af1460dd6d219a8b6be4abaeacbaebc0b5886c94ac24c83369",
+   "start": "2026-03-03",
+   "end": "2026-03-06",
+   "winnerDate": "2026-11-25",
+   "detailCheckedAt": "2026-12-01T04:18:23+09:00",
+   "sourceTextSha256": "0a91fcbb8b8f17f155adb42650a2e5c36432ee27e04ce89315e9fc77b07778b7",
+   "reviewRequired": true,
+   "hash": "85666f0278554371a4888601446bca0570de4da4032c5f9cbf4efe45dfafd10b",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -19839,32 +19982,35 @@
      "hash": "f6a23e75136558af1460dd6d219a8b6be4abaeacbaebc0b5886c94ac24c83369",
      "title": "[정정공고]광주오치1 영구임대주택 예비입주자 모집공고(모집공고일:2026.02.19.)",
      "status": "접수마감"
+    },
+    {
+     "at": "2026-12-01T04:18:32+09:00",
+     "hash": "85666f0278554371a4888601446bca0570de4da4032c5f9cbf4efe45dfafd10b",
+     "title": "[정정공고]광주오치1 영구임대주택 예비입주자 모집공고(모집공고일:2026.02.19.)",
+     "status": "접수마감"
     }
-   ],
-   "detailCheckedAt": "2026-11-30T11:53:11+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "[정정공고]광주오치1 영구임대주택 예비입주자 모집공고(모집공고일:2026.02.19.)",
-    "published": "2026-10-23",
-    "postingEnd": "2026-03-06",
-    "status": "접수마감",
-    "region": "전남광주통합특별시",
-    "type": "영구임대",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020942&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300020945",
    "agency": "LH",
    "type": "매입임대",
-   "title": "[정정공고][인천지역본부] 일반 매입임대주택 입주자 모집 공고(인천,부천)",
    "region": "인천광역시 외",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020945&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "published": "2026-10-22",
    "postingEnd": "2026-11-03",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "[정정공고][인천지역본부] 일반 매입임대주택 입주자 모집 공고(인천,부천)",
+    "published": "2026-10-22",
+    "postingEnd": "2026-11-03",
+    "status": "접수마감",
+    "region": "인천광역시 외",
+    "type": "매입임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020945&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+   },
    "status": "접수마감",
-   "start": null,
-   "end": null,
+   "title": "[정정공고][인천지역본부] 일반 매입임대주택 입주자 모집 공고(인천,부천)",
    "units": [],
    "attachments": [
     {
@@ -19880,7 +20026,11 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69110457"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "start": null,
+   "end": null,
+   "detailCheckedAt": "2026-12-01T04:18:14+09:00",
+   "sourceTextSha256": "881f67e85d1f0a458acb0ca1a000735b27a4a05146554f6ef205353b07b8060f",
+   "reviewRequired": true,
    "hash": "1d7cbb9f68f71d1193dd135ba88e54a9a2827eac7d9616552e92ae2b401b8ee1",
    "history": [
     {
@@ -19901,18 +20051,7 @@
      "title": "[정정공고][인천지역본부] 일반 매입임대주택 입주자 모집 공고(인천,부천)",
      "status": "접수마감"
     }
-   ],
-   "detailCheckedAt": "2026-11-30T11:53:07+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "[정정공고][인천지역본부] 일반 매입임대주택 입주자 모집 공고(인천,부천)",
-    "published": "2026-10-22",
-    "postingEnd": "2026-11-03",
-    "status": "접수마감",
-    "region": "인천광역시 외",
-    "type": "매입임대",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020945&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300020918",
