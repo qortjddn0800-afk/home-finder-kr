@@ -1,0 +1,71 @@
+name: Collect official housing notices
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/collect.yml', 'collector/**', 'dist/*.js', 'dist/*.html', 'dist/*.css']
+  workflow_dispatch:
+  schedule:
+    - cron: '13,43 * * * *'
+permissions: {}
+concurrency:
+  group: housing-publication
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    environment: github-pages
+    timeout-minutes: 27
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install collector dependencies
+        run: python -m pip install -r collector/lh-requirements.txt
+      - name: Run regression checks
+        run: |
+          python collector/lh_tests.py
+          python collector/others_test.py
+          node --test tests/*.test.cjs
+          for script in dist/*.js; do node --check "$script"; done
+      - name: Validate previous snapshot
+        run: python tests/validate.py
+      - id: lh
+        name: Read LH
+        continue-on-error: true
+        run: python collector/lh.py
+      - id: others
+        name: Read other agencies
+        continue-on-error: true
+        env:
+          MYHOME_SERVICE_KEY: ${{ secrets.MYHOME_SERVICE_KEY }}
+        run: python collector/others.py
+      - name: Check candidate data before publishing
+        run: python tests/validate.py
+      - run: python collector/feed.py
+      - id: push_alerts
+        name: Send new notice mobile alerts
+        continue-on-error: true
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python collector/mobile_alerts.py
+      - name: Commit updated agency snapshots and review records
+        run: |
+          git config user.name 'housing-collector[bot]'
+          git config user.email 'housing-collector@users.noreply.github.com'
+          if [ -f collector/alerted.json ]; then git add collector/alerted.json; fi
+          git add dist/*.json dist/notices.atom
+          git diff --cached --quiet || git commit -m "Refresh official housing notices"
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - uses: actions/deploy-pages@v4
+      - name: Flag partial failures after publishing available data
+        if: steps.lh.outcome == 'failure' || steps.others.outcome == 'failure' || steps.push_alerts.outcome == 'failure'
+        run: exit 1

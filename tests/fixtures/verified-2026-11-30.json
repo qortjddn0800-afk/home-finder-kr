@@ -1,0 +1,51 @@
+{
+  "verifiedOn": "2026-11-30",
+  "lh": {
+    "id": "2015122300021131",
+    "sha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
+    "units": [
+      {
+        "complex": "LH수서2",
+        "unitType": "36A",
+        "group": "청년(소득 있음)",
+        "deposit": 129960000,
+        "rent": 454860,
+        "reserve": 70,
+        "count": 0,
+        "minDeposit": 18960000,
+        "maxDeposit": 183960000,
+        "increaseRate": 6.0,
+        "decreaseRate": 3.5,
+        "conversionStep": 1000000,
+        "conversionRentFloorStep": 10,
+        "source": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465#page=4"
+      },
+      {
+        "complex": "LH수서2",
+        "unitType": "36B",
+        "group": "청년(소득 있음)",
+        "deposit": 127800000,
+        "rent": 447300,
+        "reserve": 20,
+        "count": 0,
+        "minDeposit": 18800000,
+        "maxDeposit": 180800000,
+        "increaseRate": 6.0,
+        "decreaseRate": 3.5,
+        "conversionStep": 1000000,
+        "conversionRentFloorStep": 10,
+        "source": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465#page=4"
+      }
+    ]
+  },
+  "seoul": {
+    "id": "seoul-6889",
+    "published": "2026-11-26",
+    "eligibility": {
+      "minAge": 19,
+      "maxAge": 39,
+      "requiresNoHome": true,
+      "source": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=bc4bd28b5422432ebed557718c6263ab&fileSn=1#page=5"
+    }
+  }
+}
