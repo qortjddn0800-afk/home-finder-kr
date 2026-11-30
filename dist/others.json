@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T21:19:27+09:00",
+  "updatedAt": "2026-11-30T23:07:30+09:00",
   "verifiedAt": "2026-11-30T11:57:48+09:00",
   "notices": [
     {
@@ -251,7 +251,7 @@
       "sourceHash": "6bb915f48766102d0443417b6db2f1605485cf4c09ecf8da368793669f88a59b",
       "reviewNeeded": false,
       "digest": "a6479bb44ef7208afa9a124cb1602723da37e8c069174ca933c5d16e221ef00b",
-      "lastSeenAt": "2026-11-30T21:18:18+09:00",
+      "lastSeenAt": "2026-11-30T23:06:24+09:00",
       "version": 3,
       "history": [
         {
@@ -752,7 +752,7 @@
       "sourceHash": "6849d4cb6998539234ff827c676b4441cd54e23ec41c01e3a6796403f3ad0e79",
       "reviewNeeded": false,
       "digest": "7c87f6460d2f1150f68f33865e4a7f971cf035e52f495d339189f25d2298cf94",
-      "lastSeenAt": "2026-11-30T21:18:18+09:00",
+      "lastSeenAt": "2026-11-30T23:06:24+09:00",
       "version": 2,
       "history": [
         {
@@ -902,7 +902,7 @@
       "sourceHash": "1ff9fc4ca7132bc9d5a1a14dea3e72e570f508476480488e8786d4f1d77f115a",
       "reviewNeeded": false,
       "digest": "f4dc79fee1d9cae0a65f3c382bfba6be27f83978db1bede7b3c9f989847cddea",
-      "lastSeenAt": "2026-11-30T21:18:18+09:00",
+      "lastSeenAt": "2026-11-30T23:06:24+09:00",
       "version": 2,
       "history": [
         {
@@ -1001,7 +1001,7 @@
       "sourceHash": "47d86122a12e8ee27a72ccff2546b2b66cd4d5fa4208e332c046c3791f2fa1fe",
       "reviewNeeded": false,
       "digest": "25c18a8cf7e410c571ef85804d4b0f2253520661e8da669898480a6921303485",
-      "lastSeenAt": "2026-11-30T21:18:18+09:00",
+      "lastSeenAt": "2026-11-30T23:06:24+09:00",
       "version": 2,
       "history": [
         {
@@ -1027,7 +1027,7 @@
       "end": "2026-11-30T23:00:00+09:00",
       "applyUrl": "https://naver.me/xTy97lYH",
       "documentResult": "2026-12-01T17:00:00+09:00",
-      "status": "접수중",
+      "status": "마감",
       "units": [
         {
           "name": "35C · 1312호",
@@ -1092,13 +1092,19 @@
       "moveIn": "2026-12-23",
       "sourceHash": "608d2af7131decbed60b98be5f9ec3319bd1b56b9f0bd9c47085615185441c35",
       "reviewNeeded": false,
-      "digest": "0098561f0e15ad28f8b042855eaec4fcd006b9a828a2d0742247b06bd45828db",
-      "lastSeenAt": "2026-11-30T21:18:18+09:00",
-      "version": 2,
+      "digest": "a17c193ff8adc713b2c44672b0869f2cc794a11b9c602727ac432c0e6f65e465",
+      "lastSeenAt": "2026-11-30T23:06:24+09:00",
+      "version": 3,
       "history": [
         {
           "at": "2026-11-30T11:52:28+09:00",
           "digest": "9cb2c382a0eab92bd22dddf5ffbbd65f897ed7d54aa221c110f21db3d7ffa2d2",
+          "title": "[민간임대] 연신내역 루미노816 추가모집공고",
+          "status": "접수중"
+        },
+        {
+          "at": "2026-11-30T21:18:18+09:00",
+          "digest": "0098561f0e15ad28f8b042855eaec4fcd006b9a828a2d0742247b06bd45828db",
           "title": "[민간임대] 연신내역 루미노816 추가모집공고",
           "status": "접수중"
         }
@@ -1142,7 +1148,7 @@
       "type": "매입임대",
       "sourceHash": "6d11ca1de9f41badb769fa8cb3886da9a28e44cf9b2b17d4a483585c5823c2b6",
       "digest": "21f507ac3c8828421eb2b14628aa8ddd6b385ff18269e13bbf0f216be5f17e49",
-      "lastSeenAt": "2026-11-30T21:19:12+09:00",
+      "lastSeenAt": "2026-11-30T23:07:15+09:00",
       "version": 1,
       "history": []
     },
@@ -1223,7 +1229,7 @@
       "sourceHash": "47bafbf584c7fea106dddd4fa6e9a54bb37ec159b9c2f8bad1c000a0d8f983f6",
       "reviewNeeded": false,
       "digest": "d88ab7de77e6246f7e920b39d62596c8a1e8d0cce13bfb2aea23bc52a6baf0b2",
-      "lastSeenAt": "2026-11-30T21:18:18+09:00",
+      "lastSeenAt": "2026-11-30T23:06:24+09:00",
       "version": 3,
       "history": [
         {
@@ -1252,7 +1258,7 @@
       "published": "2026-11-26",
       "start": "2026-11-30T00:00:00+09:00",
       "end": "2026-11-30T23:00:00+09:00",
-      "status": "접수중",
+      "status": "마감",
       "units": [
         {
           "name": "19B · 1411호",
@@ -1350,9 +1356,9 @@
       "district": "은평구",
       "sourceHash": "1b6a4186ce3f99726c9267d51209ec33fd14c52eeb3ce3ef1d43575971bf3ce8",
       "reviewNeeded": false,
-      "digest": "a47bd18b9249caa40c66f0ad0e42911b9c5445f7df7e932604b692b83e8af5fe",
-      "lastSeenAt": "2026-11-30T21:18:18+09:00",
-      "version": 3,
+      "digest": "29b1231967a7f9c8c3cf171159d3c085696c8e4ed9e97365a9cd2e27eb0d81c0",
+      "lastSeenAt": "2026-11-30T23:06:24+09:00",
+      "version": 4,
       "history": [
         {
           "at": "2026-11-30T11:52:28+09:00",
@@ -1363,6 +1369,12 @@
         {
           "at": "2026-11-30T11:56:11+09:00",
           "digest": "cd804407f68dba035f8567d7d9a3d337073dad4bd17c81a5587605cd74a64707",
+          "title": "[민간임대] 연신내역 더스튜디오163 추가모집공고",
+          "status": "접수중"
+        },
+        {
+          "at": "2026-11-30T21:18:18+09:00",
+          "digest": "a47bd18b9249caa40c66f0ad0e42911b9c5445f7df7e932604b692b83e8af5fe",
           "title": "[민간임대] 연신내역 더스튜디오163 추가모집공고",
           "status": "접수중"
         }
@@ -1382,7 +1394,7 @@
       "published": "2026-11-26",
       "start": "2026-11-30T00:00:00+09:00",
       "end": "2026-11-30T23:00:00+09:00",
-      "status": "접수중",
+      "status": "마감",
       "units": [
         {
           "name": "19형 · 1915호",
@@ -1458,9 +1470,9 @@
       "district": "동작구",
       "sourceHash": "02717d852ce39e4bc142025209dfd05c6810153d0a24d99bdcd4549cc8e12dae",
       "reviewNeeded": false,
-      "digest": "1c637b2094a81222371e85220268e80c6939eb04b48b5f4c2706c9ad16bacba4",
-      "lastSeenAt": "2026-11-30T21:18:18+09:00",
-      "version": 3,
+      "digest": "ddc6184199bc07ddd5f3f733e4f205e3b63e18441dfccf9eaa79f38d18fd53a3",
+      "lastSeenAt": "2026-11-30T23:06:24+09:00",
+      "version": 4,
       "history": [
         {
           "at": "2026-11-30T11:52:28+09:00",
@@ -1471,6 +1483,12 @@
         {
           "at": "2026-11-30T11:56:11+09:00",
           "digest": "102984b16886410bd8bee8d339e76d95cf52f3d6151b62b63e91acd3d8286cd5",
+          "title": "[민간임대] 신대방삼거리역 골드타워 추가모집공고",
+          "status": "접수중"
+        },
+        {
+          "at": "2026-11-30T21:18:18+09:00",
+          "digest": "1c637b2094a81222371e85220268e80c6939eb04b48b5f4c2706c9ad16bacba4",
           "title": "[민간임대] 신대방삼거리역 골드타워 추가모집공고",
           "status": "접수중"
         }
@@ -1645,7 +1663,7 @@
       "sourceHash": "b48769103dfeb9ca475ec2ef412f7cd69f603793527309ac03d22f0df051f5c1",
       "reviewNeeded": false,
       "digest": "c50a33d027e308cef134741a776ac6105539f668ad85e2739897ed027df5197e",
-      "lastSeenAt": "2026-11-30T21:18:18+09:00",
+      "lastSeenAt": "2026-11-30T23:06:24+09:00",
       "version": 3,
       "history": [
         {
@@ -1748,7 +1766,7 @@
       "sourceHash": "836e8ad7e2feb81227aafdb27bdf6bcc9efbaccf16007935533746ec510a64c3",
       "reviewNeeded": false,
       "digest": "10856276171b3e946e14a7a2eb5142914ebe2a2ed7c6e500a4993c53ed9c2289",
-      "lastSeenAt": "2026-11-30T21:18:18+09:00",
+      "lastSeenAt": "2026-11-30T23:06:24+09:00",
       "version": 3,
       "history": [
         {
@@ -1819,7 +1837,7 @@
       "type": "행복주택",
       "sourceHash": "71d0ce2700df955d3308ac3e97dcb4a846f8c0b39115195775e044812876a8d5",
       "digest": "15c0dcd7198dfc0f866a82d319424e83f5f1f74250e321510242a7b4373790f6",
-      "lastSeenAt": "2026-11-30T21:19:12+09:00",
+      "lastSeenAt": "2026-11-30T23:07:15+09:00",
       "version": 1,
       "history": []
     },
@@ -1924,7 +1942,7 @@
       "type": "국민임대",
       "sourceHash": "dca9bd28dc1d0a92c15f5014500ad9d94085420091f218f70edcdb7a4bb5d923",
       "digest": "32ea5a6db80cba19874c07ca58493191fcd9efee5e547fb155e09be9880e0504",
-      "lastSeenAt": "2026-11-30T21:19:12+09:00",
+      "lastSeenAt": "2026-11-30T23:07:15+09:00",
       "version": 1,
       "history": []
     },
@@ -1989,7 +2007,7 @@
       "type": "국민임대",
       "sourceHash": "6cc7e8c8c417918c3abaf499f5bdc118ddbeb8cb159ee1a504e6548095cfcfee",
       "digest": "2f050c35102a091bd78efcec124a121edc64db6165abddf8c5c9850bf81d0284",
-      "lastSeenAt": "2026-11-30T21:19:12+09:00",
+      "lastSeenAt": "2026-11-30T23:07:15+09:00",
       "version": 1,
       "history": []
     },
@@ -2062,7 +2080,7 @@
       "type": "장기전세",
       "sourceHash": "26441f00ed3f021bb6cefc07f048c04040b729e3762060dc86f6c9856e03b6be",
       "digest": "760f6bf541d01e6979477d10184a3cd0ecca2f570a5d76ce012ab56bd787f8ad",
-      "lastSeenAt": "2026-11-30T21:19:12+09:00",
+      "lastSeenAt": "2026-11-30T23:07:15+09:00",
       "version": 1,
       "history": []
     },
@@ -3843,7 +3861,7 @@
       "type": "행복주택",
       "sourceHash": "a6e5678cf96e2f65e81414dc151ccaa96a6a58e2d06ae3e7918edaaef6e74db5",
       "digest": "0c4c2833b45348ac6a17793a92e59caec859072e0ad1d0898b8672f68c24f0c4",
-      "lastSeenAt": "2026-11-30T21:19:12+09:00",
+      "lastSeenAt": "2026-11-30T23:07:15+09:00",
       "version": 1,
       "history": []
     },
@@ -3916,7 +3934,7 @@
       "type": "행복주택",
       "sourceHash": "c97af144dd61e8574fe3a0671a6d250d992f0c9555028afed0e010e8a8cb1695",
       "digest": "00571ef25e79f1cb89df89a9a6465e60663a388cb5d8107bd0328154a8fc0d2d",
-      "lastSeenAt": "2026-11-30T21:19:12+09:00",
+      "lastSeenAt": "2026-11-30T23:07:15+09:00",
       "version": 2,
       "history": [
         {
@@ -4048,7 +4066,7 @@
       "type": "장기전세",
       "sourceHash": "e295dd290e8f2fa59dfdb60f1377c01c18ee337767c85cf7608425f9f6e5c5df",
       "digest": "cd7a17a2cd32c8edae90c69f31898f17c2da0741cc7e8841b126fe5bb8eb4b60",
-      "lastSeenAt": "2026-11-30T21:19:12+09:00",
+      "lastSeenAt": "2026-11-30T23:07:15+09:00",
       "version": 1,
       "history": []
     },
@@ -4133,7 +4151,7 @@
       "type": "국민임대",
       "sourceHash": "4f2b2192db77af443b0d7cb2d5f32340776d8b8c183f3cc24d9d86ff3574dd13",
       "digest": "dad0ac6ecd862ce680b70b214f26ac3de4928d4a7c745540c02c60807f2d72bc",
-      "lastSeenAt": "2026-11-30T21:19:12+09:00",
+      "lastSeenAt": "2026-11-30T23:07:15+09:00",
       "version": 1,
       "history": []
     },
@@ -4186,7 +4204,7 @@
       "type": "행복주택",
       "sourceHash": "a9523407fc30d0ebf0ed245c74b4ad928dee40ba682a907d9aefec37adbe5cac",
       "digest": "e0ecd2e2191ee332c6012538e74052b082003daf834aa2715545af9037db576a",
-      "lastSeenAt": "2026-11-30T21:19:12+09:00",
+      "lastSeenAt": "2026-11-30T23:07:15+09:00",
       "version": 1,
       "history": []
     },
@@ -4279,7 +4297,7 @@
       "type": "국민임대",
       "sourceHash": "393a6daf0bcd137db15d5ce2d76f429c7c433034c5b905bcdace0fbda89e5e70",
       "digest": "e88d62567d47dcbb2f72c7993049581dff99dff628f2b3c8a93fcbd43fdecb4a",
-      "lastSeenAt": "2026-11-30T21:19:12+09:00",
+      "lastSeenAt": "2026-11-30T23:07:15+09:00",
       "version": 1,
       "history": []
     },
@@ -4311,7 +4329,7 @@
       "type": "매입임대",
       "sourceHash": "e1525413b3a16badd4fb80be528bfccaacd96f9f8fe28f1c1babd57de6b6a6a3",
       "digest": "0ebdae35fdc322ab49e4e3b4613b866ce66315d0028f944201b5314f4b4e48be",
-      "lastSeenAt": "2026-11-30T21:19:12+09:00",
+      "lastSeenAt": "2026-11-30T23:07:15+09:00",
       "version": 2,
       "history": [
         {
@@ -4346,7 +4364,7 @@
       "type": "매입임대",
       "sourceHash": "1c976d4d3beb1a4afc6c0ad847984653029a73a7be7248f6436e40a29d59d987",
       "digest": "02472682b95f4d5a6617ac980fb650b915653366277296c16c6ebc3892154435",
-      "lastSeenAt": "2026-11-30T21:19:12+09:00",
+      "lastSeenAt": "2026-11-30T23:07:15+09:00",
       "version": 2,
       "history": [
         {
@@ -4377,7 +4395,7 @@
       "type": "매입임대",
       "sourceHash": "ca5508902fc80dc926505dba4a72f56fd2c531e9b744cb326bed8502752dff82",
       "digest": "f4b3cd9241f3cd2f3569fe70d172817dd37f854be2ed5d7297522a4f542b4d7a",
-      "lastSeenAt": "2026-11-30T21:19:12+09:00",
+      "lastSeenAt": "2026-11-30T23:07:15+09:00",
       "version": 2,
       "history": [
         {
@@ -4408,7 +4426,7 @@
       "type": "매입임대",
       "sourceHash": "6b279c4a147bfc6736d05a1e1e6a17e5ecb5353b8d162c611975d3eae604878f",
       "digest": "c7c8d21b7aae1b94b442b11c659fa6cf169e90a1b56b2fab33787978410e468a",
-      "lastSeenAt": "2026-11-30T21:19:12+09:00",
+      "lastSeenAt": "2026-11-30T23:07:15+09:00",
       "version": 2,
       "history": [
         {
@@ -4455,7 +4473,7 @@
       "type": "매입임대",
       "sourceHash": "5144a2dacd0547b23099ba463e95b67b3ca9459ab512fd20ed8ee4b26961166e",
       "digest": "8be71e07d433c692fe557b3f4f2206841c7789f372ccbd4cb366f67466ab55e8",
-      "lastSeenAt": "2026-11-30T21:19:12+09:00",
+      "lastSeenAt": "2026-11-30T23:07:15+09:00",
       "version": 1,
       "history": []
     },
@@ -4491,7 +4509,7 @@
       "type": "매입임대",
       "sourceHash": "3b728372095a4abe67e696680dd71dc1ee15942d0cc5c790e809ba84133f5e7b",
       "digest": "aae5835f2ef9a9439cfb716f5d41b01759edeb5c3cd9e14af01186c230e8f2bb",
-      "lastSeenAt": "2026-11-30T21:19:12+09:00",
+      "lastSeenAt": "2026-11-30T23:07:15+09:00",
       "version": 2,
       "history": [
         {
@@ -4538,7 +4556,7 @@
       "type": "매입임대",
       "sourceHash": "537f582d78cff2bfe90c0929b19fbd53fe8f3fc90c67f7117e17224b7c2c84b5",
       "digest": "514efd4ad14877abc2422325a313ef08b8f617c7bf9dde201bff858995ce5c07",
-      "lastSeenAt": "2026-11-30T21:19:12+09:00",
+      "lastSeenAt": "2026-11-30T23:07:15+09:00",
       "version": 1,
       "history": []
     },
@@ -4578,7 +4596,7 @@
       "type": "매입임대",
       "sourceHash": "1578650924b7bc7139bfdcba81d84813df76c9ad5112038f731c3aa16421f7b1",
       "digest": "e9bddd29205daad046afd9e824db5996206623627fb59ae6b1265ea82c933264",
-      "lastSeenAt": "2026-11-30T21:19:12+09:00",
+      "lastSeenAt": "2026-11-30T23:07:15+09:00",
       "version": 1,
       "history": []
     },
@@ -4618,7 +4636,7 @@
       "type": "매입임대",
       "sourceHash": "e90e07d1b73ea51d612ddaa638cc0ef180fc648dae5a2f722c311d4af9c61388",
       "digest": "65e30bc65d7a474343805edcb6f0ffe6902ec7a01cf53950956ac11a2122e478",
-      "lastSeenAt": "2026-11-30T21:19:12+09:00",
+      "lastSeenAt": "2026-11-30T23:07:15+09:00",
       "version": 1,
       "history": []
     },
@@ -4638,7 +4656,7 @@
       "winnerDate": "2027-03-18",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "aff7b3f523f90584823ef509041218a647a8e2783868df3f0e4d3b297da2a318",
-      "lastSeenAt": "2026-11-30T21:19:14+09:00",
+      "lastSeenAt": "2026-11-30T23:07:17+09:00",
       "version": 2,
       "history": [
         {
@@ -4665,7 +4683,7 @@
       "winnerDate": "2027-03-25",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "c7afb0cfee6240e11ad5a9f6be26db4595a42bf42824e79c1f301a4cd055c640",
-      "lastSeenAt": "2026-11-30T21:19:14+09:00",
+      "lastSeenAt": "2026-11-30T23:07:17+09:00",
       "version": 2,
       "history": [
         {
@@ -4692,7 +4710,7 @@
       "winnerDate": null,
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "612531619eef37eeae5381fe17cf3022486f44103e6d1cc929fcc82449ad1274",
-      "lastSeenAt": "2026-11-30T21:19:14+09:00",
+      "lastSeenAt": "2026-11-30T23:07:17+09:00",
       "version": 2,
       "history": [
         {
@@ -4719,7 +4737,7 @@
       "winnerDate": null,
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "40dca16fe0268c7162c916e95fb02c937ae428c6a29e33857b14be4dbc5a16f1",
-      "lastSeenAt": "2026-11-30T21:19:14+09:00",
+      "lastSeenAt": "2026-11-30T23:07:17+09:00",
       "version": 2,
       "history": [
         {
@@ -4746,7 +4764,7 @@
       "winnerDate": null,
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "ac270cf2900ba78480dacdd417234139a746a1317a1591df1edd68e84a61113b",
-      "lastSeenAt": "2026-11-30T21:19:14+09:00",
+      "lastSeenAt": "2026-11-30T23:07:17+09:00",
       "version": 2,
       "history": [
         {
@@ -4773,7 +4791,7 @@
       "winnerDate": null,
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "df4d056f99972dcffb863848e0391a6134c31a7c5b7b84458c833f793500edf8",
-      "lastSeenAt": "2026-11-30T21:19:14+09:00",
+      "lastSeenAt": "2026-11-30T23:07:17+09:00",
       "version": 2,
       "history": [
         {
@@ -4800,7 +4818,7 @@
       "winnerDate": "2027-01-26",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "737117321aa75b6fb448e12a67897419f6db95db12828ab93755dbdfe621ddde",
-      "lastSeenAt": "2026-11-30T21:19:14+09:00",
+      "lastSeenAt": "2026-11-30T23:07:17+09:00",
       "version": 2,
       "history": [
         {
@@ -4827,7 +4845,7 @@
       "winnerDate": null,
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "a720b893d9985501f0e90093ec7c6d2a90ef206e2eefce4acddab068ef129790",
-      "lastSeenAt": "2026-11-30T21:19:14+09:00",
+      "lastSeenAt": "2026-11-30T23:07:17+09:00",
       "version": 2,
       "history": [
         {
@@ -4854,7 +4872,7 @@
       "winnerDate": "2027-01-27",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "7f7759cb830f0b171fe48abc9681fe993634ab39e7175c2b3560ef61f35dedf8",
-      "lastSeenAt": "2026-11-30T21:19:14+09:00",
+      "lastSeenAt": "2026-11-30T23:07:17+09:00",
       "version": 2,
       "history": [
         {
@@ -4881,7 +4899,7 @@
       "winnerDate": "2027-01-27",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "fffb5858b5fa8774b33996501477c123d40a61942eb8e66daa02e3acb05c35ee",
-      "lastSeenAt": "2026-11-30T21:19:14+09:00",
+      "lastSeenAt": "2026-11-30T23:07:17+09:00",
       "version": 2,
       "history": [
         {
@@ -4917,7 +4935,7 @@
       "totalSupply": 900,
       "supplySource": "https://www.khug.or.kr/hug/homepage_file_upload/jeonse_notice_260930.pdf#page=2",
       "digest": "bbfbccd4e2204d7a47ad3b3abdab461ce3067015a29bf7b8d3daf4689675ffa8",
-      "lastSeenAt": "2026-11-30T21:19:27+09:00",
+      "lastSeenAt": "2026-11-30T23:07:30+09:00",
       "version": 1,
       "history": []
     }
@@ -4926,35 +4944,35 @@
     {
       "agency": "서울시 청년안심주택",
       "status": "수집 성공",
-      "updatedAt": "2026-11-30T21:18:18+09:00",
-      "attemptedAt": "2026-11-30T21:17:35+09:00",
+      "updatedAt": "2026-11-30T23:06:24+09:00",
+      "attemptedAt": "2026-11-30T23:05:39+09:00",
       "count": 10
     },
     {
       "agency": "GH",
       "status": "수집 성공",
-      "updatedAt": "2026-11-30T21:19:12+09:00",
-      "attemptedAt": "2026-11-30T21:18:18+09:00",
+      "updatedAt": "2026-11-30T23:07:15+09:00",
+      "attemptedAt": "2026-11-30T23:06:24+09:00",
       "count": 20
     },
     {
       "agency": "마이홈",
       "status": "인증키 필요",
       "updatedAt": null,
-      "attemptedAt": "2026-11-30T21:19:27+09:00"
+      "attemptedAt": "2026-11-30T23:07:30+09:00"
     },
     {
       "agency": "HUG",
       "status": "수집 성공",
-      "updatedAt": "2026-11-30T21:19:27+09:00",
-      "attemptedAt": "2026-11-30T21:19:14+09:00",
+      "updatedAt": "2026-11-30T23:07:30+09:00",
+      "attemptedAt": "2026-11-30T23:07:17+09:00",
       "count": 1
     },
     {
       "agency": "SH",
       "status": "수집 성공",
-      "updatedAt": "2026-11-30T21:19:14+09:00",
-      "attemptedAt": "2026-11-30T21:19:12+09:00",
+      "updatedAt": "2026-11-30T23:07:17+09:00",
+      "attemptedAt": "2026-11-30T23:07:15+09:00",
       "count": 10
     },
     {

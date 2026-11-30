@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T21:17:35+09:00",
+ "updatedAt": "2026-11-30T23:05:39+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -3932,8 +3932,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-11-30T21:17:08+09:00",
-   "sourceTextSha256": "1a70507552114761a944af448fa75b3595fa2230219fa00de0758d13f491fc16",
+   "detailCheckedAt": "2026-11-30T23:05:13+09:00",
+   "sourceTextSha256": "eb8ae263216a70fe1fa9a52e6e6daf7e8a320bb7cae2570ac3319ce907c274e3",
    "reviewRequired": false,
    "hash": "11188fda173c80fc7032ce61a032ea84d705bdb500cd9534c055ddb1bcfd17c3",
    "history": [
@@ -4790,8 +4790,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-11-30T21:17:05+09:00",
-   "sourceTextSha256": "fa51ecd61b465cc0a8b51d64786de44dfa94fdcac41fc6d8a891182fc9460e9a",
+   "detailCheckedAt": "2026-11-30T23:05:09+09:00",
+   "sourceTextSha256": "1662c890049e1bbba1fe174332fa2a5d467309447bf5e6a3bd9f22e7b40d09b3",
    "reviewRequired": true,
    "hash": "39b215a7dd35ebf85d7b2cac2a7ee02fdf8773d901307a882e175573cc1ddcff",
    "history": [
@@ -7529,14 +7529,22 @@
    "id": "2015122300021008",
    "agency": "LH",
    "type": "국민임대",
-   "title": "경북서부지역(구미시, 김천시, 의성군) 국민임대 예비입주자 모집",
    "region": "경상북도",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021008&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "published": "2026-11-16",
    "postingEnd": "2026-12-03",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "경북서부지역(구미시, 김천시, 의성군) 국민임대 예비입주자 모집",
+    "published": "2026-11-16",
+    "postingEnd": "2026-12-03",
+    "status": "접수중",
+    "region": "경상북도",
+    "type": "국민임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021008&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+   },
    "status": "접수중",
-   "start": null,
-   "end": null,
+   "title": "경북서부지역(구미시, 김천시, 의성군) 국민임대 예비입주자 모집",
    "units": [
     {
      "complex": "구미구평 국민임대",
@@ -7547,6 +7555,7 @@
      "unitType": "36형",
      "group": null,
      "area": 36.55,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -7563,6 +7572,7 @@
      "unitType": "39형",
      "group": null,
      "area": 39.62,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -7579,6 +7589,7 @@
      "unitType": "46형",
      "group": null,
      "area": 46.9,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -7595,6 +7606,7 @@
      "unitType": "33형",
      "group": null,
      "area": 33.8,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -7611,6 +7623,7 @@
      "unitType": "39형",
      "group": null,
      "area": 39.9,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -7627,6 +7640,7 @@
      "unitType": "46형",
      "group": null,
      "area": 46.7,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -7643,6 +7657,7 @@
      "unitType": "36형",
      "group": null,
      "area": 36.66,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -7659,6 +7674,7 @@
      "unitType": "59형",
      "group": null,
      "area": 59.88,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -7675,6 +7691,7 @@
      "unitType": "26",
      "group": null,
      "area": 26.9,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -7691,6 +7708,7 @@
      "unitType": "36형",
      "group": null,
      "area": 36.57,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -7717,8 +7735,14 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69302483"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
-   "hash": "14ce314a7cabc0c2e3fab252c29576e3bda459d0af9a806265b0b5ae45856174",
+   "start": null,
+   "end": null,
+   "documentResult": "2026-12-23",
+   "winnerDate": "2027-04-08",
+   "detailCheckedAt": "2026-11-30T23:05:39+09:00",
+   "sourceTextSha256": "f263cec28f61b1a8b58ef88ecfd60b4d2e8f2a472cf7f36c3c371ca65b72ff62",
+   "reviewRequired": true,
+   "hash": "f0021d67274103f5b45a8f9d25d18efe759aa63c5d1a14561154d5eea99fe66e",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -7737,19 +7761,14 @@
      "hash": "14ce314a7cabc0c2e3fab252c29576e3bda459d0af9a806265b0b5ae45856174",
      "title": "경북서부지역(구미시, 김천시, 의성군) 국민임대 예비입주자 모집",
      "status": "접수중"
+    },
+    {
+     "at": "2026-11-30T23:05:39+09:00",
+     "hash": "f0021d67274103f5b45a8f9d25d18efe759aa63c5d1a14561154d5eea99fe66e",
+     "title": "경북서부지역(구미시, 김천시, 의성군) 국민임대 예비입주자 모집",
+     "status": "접수중"
     }
-   ],
-   "detailCheckedAt": "2026-11-30T11:52:08+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "경북서부지역(구미시, 김천시, 의성군) 국민임대 예비입주자 모집",
-    "published": "2026-11-16",
-    "postingEnd": "2026-12-03",
-    "status": "접수중",
-    "region": "경상북도",
-    "type": "국민임대",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021008&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300021089",
@@ -9224,14 +9243,22 @@
    "id": "2015122300021019",
    "agency": "LH",
    "type": "국민임대",
-   "title": "천안백석3 국민임대주택 예비입주자 모집공고(2026.11.16)",
    "region": "충청남도",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021019&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "published": "2026-11-16",
    "postingEnd": "2026-11-27",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "천안백석3 국민임대주택 예비입주자 모집공고(2026.11.16)",
+    "published": "2026-11-16",
+    "postingEnd": "2026-11-27",
+    "status": "접수마감",
+    "region": "충청남도",
+    "type": "국민임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021019&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+   },
    "status": "접수마감",
-   "start": null,
-   "end": null,
+   "title": "천안백석3 국민임대주택 예비입주자 모집공고(2026.11.16)",
    "units": [
     {
      "complex": "천안백석3",
@@ -9242,6 +9269,7 @@
      "unitType": "59",
      "group": null,
      "area": 59.64,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=63455465",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -9260,8 +9288,14 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69346228"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
-   "hash": "0eab2009105d67956a4e533591310e6e037d3d5384d357338184c28de7638e16",
+   "start": "2026-11-26",
+   "end": "2026-11-27",
+   "documentResult": "2026-12-14",
+   "winnerDate": "2027-03-17",
+   "detailCheckedAt": "2026-11-30T23:05:26+09:00",
+   "sourceTextSha256": "6776ef52b7da46b8ea784da351dc9b46892a86c532c9480c2ed58c5ff2c15b92",
+   "reviewRequired": true,
+   "hash": "d961ecd49c30bcf4f7676d98262bceb032811f36dcbc7b14b4efe1282acc53e5",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -9280,19 +9314,14 @@
      "hash": "0eab2009105d67956a4e533591310e6e037d3d5384d357338184c28de7638e16",
      "title": "천안백석3 국민임대주택 예비입주자 모집공고(2026.11.16)",
      "status": "접수마감"
+    },
+    {
+     "at": "2026-11-30T23:05:39+09:00",
+     "hash": "d961ecd49c30bcf4f7676d98262bceb032811f36dcbc7b14b4efe1282acc53e5",
+     "title": "천안백석3 국민임대주택 예비입주자 모집공고(2026.11.16)",
+     "status": "접수마감"
     }
-   ],
-   "detailCheckedAt": "2026-11-30T11:52:01+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "천안백석3 국민임대주택 예비입주자 모집공고(2026.11.16)",
-    "published": "2026-11-16",
-    "postingEnd": "2026-11-27",
-    "status": "접수마감",
-    "region": "충청남도",
-    "type": "국민임대",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021019&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300021042",
@@ -10427,14 +10456,22 @@
    "id": "2015122300021020",
    "agency": "LH",
    "type": "국민임대",
-   "title": "원주무실5 국민임대주택 예비입주자 모집",
    "region": "강원특별자치도",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021020&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "published": "2026-11-16",
    "postingEnd": "2026-12-01",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "원주무실5 국민임대주택 예비입주자 모집",
+    "published": "2026-11-16",
+    "postingEnd": "2026-12-01",
+    "status": "공고중",
+    "region": "강원특별자치도",
+    "type": "국민임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021020&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+   },
    "status": "공고중",
-   "start": null,
-   "end": null,
+   "title": "원주무실5 국민임대주택 예비입주자 모집",
    "units": [
     {
      "complex": "원주무실5단지",
@@ -10445,6 +10482,7 @@
      "unitType": "51",
      "group": null,
      "area": 51.93,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -10463,8 +10501,14 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69374125"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
-   "hash": "89a47a3714293b07fd0773cd8144c635dfe13215de9a8259453359eae13af9e9",
+   "start": "2026-12-01",
+   "end": "2026-12-01",
+   "documentResult": "2026-12-15",
+   "winnerDate": "2027-04-02",
+   "detailCheckedAt": "2026-11-30T23:05:23+09:00",
+   "sourceTextSha256": "d5d13144e08ba5c49f64f68cbf72fcd02a7bc852e95d37e5f2696474f6b35b8d",
+   "reviewRequired": true,
+   "hash": "acbafab92120c7a92204e9c758db2eb5236ecdecc877d5ca6334cd2f6b7b896b",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -10483,19 +10527,14 @@
      "hash": "89a47a3714293b07fd0773cd8144c635dfe13215de9a8259453359eae13af9e9",
      "title": "원주무실5 국민임대주택 예비입주자 모집",
      "status": "공고중"
+    },
+    {
+     "at": "2026-11-30T23:05:39+09:00",
+     "hash": "acbafab92120c7a92204e9c758db2eb5236ecdecc877d5ca6334cd2f6b7b896b",
+     "title": "원주무실5 국민임대주택 예비입주자 모집",
+     "status": "공고중"
     }
-   ],
-   "detailCheckedAt": "2026-11-30T11:52:00+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "원주무실5 국민임대주택 예비입주자 모집",
-    "published": "2026-11-16",
-    "postingEnd": "2026-12-01",
-    "status": "공고중",
-    "region": "강원특별자치도",
-    "type": "국민임대",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021020&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300021037",
@@ -11619,14 +11658,22 @@
    "id": "2015122300021012",
    "agency": "LH",
    "type": "공공임대",
-   "title": "대전문화1단지 50년공공임대주택 예비입주자 모집공고(2026.11.12.)",
    "region": "대전광역시",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021012&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
    "published": "2026-11-12",
    "postingEnd": "2026-11-26",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "대전문화1단지 50년공공임대주택 예비입주자 모집공고(2026.11.12.)",
+    "published": "2026-11-12",
+    "postingEnd": "2026-11-26",
+    "status": "접수마감",
+    "region": "대전광역시",
+    "type": "공공임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021012&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026"
+   },
    "status": "접수마감",
-   "start": null,
-   "end": null,
+   "title": "대전문화1단지 50년공공임대주택 예비입주자 모집공고(2026.11.12.)",
    "units": [
     {
      "complex": "대전문화1 50년 공공임대",
@@ -11637,6 +11684,7 @@
      "unitType": "17",
      "group": null,
      "area": 39.69,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -11655,8 +11703,14 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69289364"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
-   "hash": "5d98376ffaea51c4e96e2d64757b276418c05bc4adafb8b2a728bea466a6768a",
+   "start": "2026-11-26",
+   "end": "2026-11-26",
+   "documentResult": "2026-12-08",
+   "winnerDate": "2027-02-04",
+   "detailCheckedAt": "2026-11-30T23:05:34+09:00",
+   "sourceTextSha256": "d93036c4ac1a439c4e4cf26ea75a96d6aa52be3b482f15f611cece8a94e1aab3",
+   "reviewRequired": true,
+   "hash": "8e495b905c2328488f79638b36225164f0803fa6b145c807ff0533938c9130e5",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -11675,19 +11729,14 @@
      "hash": "5d98376ffaea51c4e96e2d64757b276418c05bc4adafb8b2a728bea466a6768a",
      "title": "대전문화1단지 50년공공임대주택 예비입주자 모집공고(2026.11.12.)",
      "status": "접수마감"
+    },
+    {
+     "at": "2026-11-30T23:05:39+09:00",
+     "hash": "8e495b905c2328488f79638b36225164f0803fa6b145c807ff0533938c9130e5",
+     "title": "대전문화1단지 50년공공임대주택 예비입주자 모집공고(2026.11.12.)",
+     "status": "접수마감"
     }
-   ],
-   "detailCheckedAt": "2026-11-30T11:52:05+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "대전문화1단지 50년공공임대주택 예비입주자 모집공고(2026.11.12.)",
-    "published": "2026-11-12",
-    "postingEnd": "2026-11-26",
-    "status": "접수마감",
-    "region": "대전광역시",
-    "type": "공공임대",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021012&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300021041",
@@ -12523,14 +12572,22 @@
    "id": "2015122300021018",
    "agency": "LH",
    "type": "국민임대",
-   "title": "대구신서13,14, 경산삼주봉황1,2 국민임대주택 입주자격완화 선계약 후검증 동호지정 입주자 모집",
    "region": "대구광역시 외",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021018&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "published": "2026-11-11",
    "postingEnd": "2026-12-02",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "대구신서13,14, 경산삼주봉황1,2 국민임대주택 입주자격완화 선계약 후검증 동호지정 입주자 모집",
+    "published": "2026-11-11",
+    "postingEnd": "2026-12-02",
+    "status": "공고중",
+    "region": "대구광역시 외",
+    "type": "국민임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021018&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+   },
    "status": "공고중",
-   "start": null,
-   "end": null,
+   "title": "대구신서13,14, 경산삼주봉황1,2 국민임대주택 입주자격완화 선계약 후검증 동호지정 입주자 모집",
    "units": [
     {
      "complex": "대구신서 A-5BL 국민임대",
@@ -12541,6 +12598,7 @@
      "unitType": "26A",
      "group": null,
      "area": 26.92,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -12557,6 +12615,7 @@
      "unitType": "26A",
      "group": "주거약자",
      "area": 26.92,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -12573,6 +12632,7 @@
      "unitType": "33A",
      "group": null,
      "area": 33.97,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -12589,6 +12649,7 @@
      "unitType": "26A",
      "group": null,
      "area": 26.96,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -12605,6 +12666,7 @@
      "unitType": "26A",
      "group": "주거약자",
      "area": 26.96,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -12621,6 +12683,7 @@
      "unitType": "46A",
      "group": null,
      "area": 46.93,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -12637,6 +12700,7 @@
      "unitType": "33형",
      "group": null,
      "area": 33.54,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -12653,6 +12717,7 @@
      "unitType": "59형",
      "group": null,
      "area": 59.26,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -12669,6 +12734,7 @@
      "unitType": "59형",
      "group": null,
      "area": 59.26,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -12695,8 +12761,13 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69300835"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
-   "hash": "87e4b1fd114d069ab15d4a47fd44f9e7869c5480e0a2d1ea6876803458f0cd9f",
+   "start": "2026-12-01",
+   "end": "2026-12-02",
+   "winnerDate": "2026-12-09",
+   "detailCheckedAt": "2026-11-30T23:05:28+09:00",
+   "sourceTextSha256": "7e499d258403f2366afbe25bb5312c476664427fa4c68f2a43e173486ea0aebe",
+   "reviewRequired": true,
+   "hash": "df3ea5213ef72664e12189691796192a7e4d465f16227f0e6c699c38e7e12012",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -12715,19 +12786,14 @@
      "hash": "87e4b1fd114d069ab15d4a47fd44f9e7869c5480e0a2d1ea6876803458f0cd9f",
      "title": "대구신서13,14, 경산삼주봉황1,2 국민임대주택 입주자격완화 선계약 후검증 동호지정 입주자 모집",
      "status": "공고중"
+    },
+    {
+     "at": "2026-11-30T23:05:39+09:00",
+     "hash": "df3ea5213ef72664e12189691796192a7e4d465f16227f0e6c699c38e7e12012",
+     "title": "대구신서13,14, 경산삼주봉황1,2 국민임대주택 입주자격완화 선계약 후검증 동호지정 입주자 모집",
+     "status": "공고중"
     }
-   ],
-   "detailCheckedAt": "2026-11-30T11:52:02+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "대구신서13,14, 경산삼주봉황1,2 국민임대주택 입주자격완화 선계약 후검증 동호지정 입주자 모집",
-    "published": "2026-11-11",
-    "postingEnd": "2026-12-02",
-    "status": "공고중",
-    "region": "대구광역시 외",
-    "type": "국민임대",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021018&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300021052",
@@ -13652,14 +13718,22 @@
    "id": "2015122300021011",
    "agency": "LH",
    "type": "영구임대",
-   "title": "원주시지역 영구임대주택 예비입주자 모집",
    "region": "강원특별자치도",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021011&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
    "published": "2026-11-09",
    "postingEnd": "2026-11-27",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "원주시지역 영구임대주택 예비입주자 모집",
+    "published": "2026-11-09",
+    "postingEnd": "2026-11-27",
+    "status": "접수마감",
+    "region": "강원특별자치도",
+    "type": "영구임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021011&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
+   },
    "status": "접수마감",
-   "start": null,
-   "end": null,
+   "title": "원주시지역 영구임대주택 예비입주자 모집",
    "units": [
     {
      "complex": "원주태장 LH천년나무 5단지",
@@ -13670,6 +13744,7 @@
      "unitType": "23",
      "group": null,
      "area": 23.48,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -13686,6 +13761,7 @@
      "unitType": "26",
      "group": null,
      "area": 26.38,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=45912647",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -13702,6 +13778,7 @@
      "unitType": "26",
      "group": "주거약자",
      "area": 26.37,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=45912647",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -13718,6 +13795,7 @@
      "unitType": "21",
      "group": null,
      "area": 21.93,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=26423690",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -13734,6 +13812,7 @@
      "unitType": "26",
      "group": null,
      "area": 26.73,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=26423691",
      "deposit": null,
      "rent": null,
      "count": null,
@@ -13752,8 +13831,13 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69288832"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
-   "hash": "7fe13dd8e01bb8a89fd4e66f2ed15620df4b6e6a9506ca4fdddb47526c99e78e",
+   "start": "2026-11-25",
+   "end": "2026-11-27",
+   "winnerDate": "2027-03-10",
+   "detailCheckedAt": "2026-11-30T23:05:36+09:00",
+   "sourceTextSha256": "3f7c5a86a69575f70b92ee5631606c1a72e9ab2e05aa1daa5da239f806975dfe",
+   "reviewRequired": true,
+   "hash": "feb6f4c1b4e05d054014161e8ac39293cfcfd0a81870c0a2b147eac1843abcd0",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -13772,19 +13856,14 @@
      "hash": "7fe13dd8e01bb8a89fd4e66f2ed15620df4b6e6a9506ca4fdddb47526c99e78e",
      "title": "원주시지역 영구임대주택 예비입주자 모집",
      "status": "접수마감"
+    },
+    {
+     "at": "2026-11-30T23:05:39+09:00",
+     "hash": "feb6f4c1b4e05d054014161e8ac39293cfcfd0a81870c0a2b147eac1843abcd0",
+     "title": "원주시지역 영구임대주택 예비입주자 모집",
+     "status": "접수마감"
     }
-   ],
-   "detailCheckedAt": "2026-11-30T11:52:06+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "원주시지역 영구임대주택 예비입주자 모집",
-    "published": "2026-11-09",
-    "postingEnd": "2026-11-27",
-    "status": "접수마감",
-    "region": "강원특별자치도",
-    "type": "영구임대",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021011&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300021031",
@@ -14244,14 +14323,22 @@
    "id": "2015122300021022",
    "agency": "LH",
    "type": "공공임대",
-   "title": "남원노암 공공임대 50년 예비입주자모집",
    "region": "전북특별자치도",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021022&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
    "published": "2026-11-06",
    "postingEnd": "2026-11-24",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "남원노암 공공임대 50년 예비입주자모집",
+    "published": "2026-11-06",
+    "postingEnd": "2026-11-24",
+    "status": "접수마감",
+    "region": "전북특별자치도",
+    "type": "공공임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021022&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026"
+   },
    "status": "접수마감",
-   "start": null,
-   "end": null,
+   "title": "남원노암 공공임대 50년 예비입주자모집",
    "units": [
     {
      "complex": "남원노암",
@@ -14262,6 +14349,7 @@
      "unitType": "14평",
      "group": null,
      "area": 35.28,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -14278,6 +14366,7 @@
      "unitType": "15평",
      "group": null,
      "area": 36.0,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -14296,8 +14385,14 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69306325"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
-   "hash": "8fd2d5a3cf3fbf1ade708eecf9cdfa5f0494e8e49738bb4bb46e65679323c952",
+   "start": "2026-11-24",
+   "end": "2026-11-25",
+   "documentResult": "2026-12-11",
+   "winnerDate": "2027-02-26",
+   "detailCheckedAt": "2026-11-30T23:05:21+09:00",
+   "sourceTextSha256": "fd8e97348264f0f25e3e02aa042d2a1d89f8bd71291eeb9ffa101817d86c5936",
+   "reviewRequired": true,
+   "hash": "3a3ebbbb4d1dd5967a522796dd92dad86031f6a72876ffe9e913157111d87e78",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -14316,19 +14411,14 @@
      "hash": "8fd2d5a3cf3fbf1ade708eecf9cdfa5f0494e8e49738bb4bb46e65679323c952",
      "title": "남원노암 공공임대 50년 예비입주자모집",
      "status": "접수마감"
+    },
+    {
+     "at": "2026-11-30T23:05:39+09:00",
+     "hash": "3a3ebbbb4d1dd5967a522796dd92dad86031f6a72876ffe9e913157111d87e78",
+     "title": "남원노암 공공임대 50년 예비입주자모집",
+     "status": "접수마감"
     }
-   ],
-   "detailCheckedAt": "2026-11-30T11:51:59+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "남원노암 공공임대 50년 예비입주자모집",
-    "published": "2026-11-06",
-    "postingEnd": "2026-11-24",
-    "status": "접수마감",
-    "region": "전북특별자치도",
-    "type": "공공임대",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021022&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300021026",
@@ -14475,14 +14565,22 @@
    "id": "2015122300021025",
    "agency": "LH",
    "type": "국민임대",
-   "title": "'26.11월 경주시, 영천시 국민임대주택 동호지정 입주자격 완화 입주자 모집(선계약 후검증)",
    "region": "경상북도",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021025&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "published": "2026-11-05",
    "postingEnd": "2026-11-19",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "'26.11월 경주시, 영천시 국민임대주택 동호지정 입주자격 완화 입주자 모집(선계약 후검증)",
+    "published": "2026-11-05",
+    "postingEnd": "2026-11-19",
+    "status": "접수마감",
+    "region": "경상북도",
+    "type": "국민임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021025&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+   },
    "status": "대체공고 있음",
-   "start": null,
-   "end": null,
+   "title": "'26.11월 경주시, 영천시 국민임대주택 동호지정 입주자격 완화 입주자 모집(선계약 후검증)",
    "units": [],
    "attachments": [
     {
@@ -14498,8 +14596,14 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69313345"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
-   "hash": "66d372cdaa20c14b9f86bbd8467fb0ce921475e986499a990a2d3c44e17b950e",
+   "start": "2026-11-17",
+   "end": "2026-11-19",
+   "winnerDate": "2026-11-23",
+   "supersededBy": "2015122300021030",
+   "detailCheckedAt": "2026-11-30T23:05:16+09:00",
+   "sourceTextSha256": "2ab1e15eb4e944876eb009d83e977ffcf55a2b8c2560effff575c6b38a56ff50",
+   "reviewRequired": true,
+   "hash": "139814ccc573dd4eda8ea0d5774ae408de2509e0e923c53700099b579b0cda3b",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -14524,20 +14628,14 @@
      "hash": "66d372cdaa20c14b9f86bbd8467fb0ce921475e986499a990a2d3c44e17b950e",
      "title": "'26.11월 경주시, 영천시 국민임대주택 동호지정 입주자격 완화 입주자 모집(선계약 후검증)",
      "status": "대체공고 있음"
+    },
+    {
+     "at": "2026-11-30T23:05:39+09:00",
+     "hash": "139814ccc573dd4eda8ea0d5774ae408de2509e0e923c53700099b579b0cda3b",
+     "title": "'26.11월 경주시, 영천시 국민임대주택 동호지정 입주자격 완화 입주자 모집(선계약 후검증)",
+     "status": "대체공고 있음"
     }
-   ],
-   "supersededBy": "2015122300021030",
-   "detailCheckedAt": "2026-11-30T11:51:56+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "'26.11월 경주시, 영천시 국민임대주택 동호지정 입주자격 완화 입주자 모집(선계약 후검증)",
-    "published": "2026-11-05",
-    "postingEnd": "2026-11-19",
-    "status": "접수마감",
-    "region": "경상북도",
-    "type": "국민임대",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021025&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300020987",
@@ -14713,14 +14811,22 @@
    "id": "2015122300021024",
    "agency": "LH",
    "type": "국민임대",
-   "title": "인천논현2단지 국임임대주택 예비입주자 모집 공고",
    "region": "인천광역시",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021024&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "published": "2026-11-05",
    "postingEnd": "2026-11-18",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "인천논현2단지 국임임대주택 예비입주자 모집 공고",
+    "published": "2026-11-05",
+    "postingEnd": "2026-11-18",
+    "status": "접수마감",
+    "region": "인천광역시",
+    "type": "국민임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021024&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+   },
    "status": "대체공고 있음",
-   "start": null,
-   "end": null,
+   "title": "인천논현2단지 국임임대주택 예비입주자 모집 공고",
    "units": [],
    "attachments": [
     {
@@ -14732,8 +14838,15 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69307340"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
-   "hash": "fce13cb565902422cddf79fdf6aba61a85f76940e79299f933c4440eb5e03ee2",
+   "start": "2026-11-18",
+   "end": "2026-11-20",
+   "documentResult": "2026-12-04",
+   "winnerDate": "2027-03-26",
+   "supersededBy": "2015122300021026",
+   "detailCheckedAt": "2026-11-30T23:05:18+09:00",
+   "sourceTextSha256": "25970f674c65d73e2d3486c1ec039649072e981c065b250b93863dff13fc218a",
+   "reviewRequired": true,
+   "hash": "0fa22e525df1f6b8bd408a6ea1bef9fc3833b6ef2d31c4ea5504eaa01f733ac9",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -14758,20 +14871,14 @@
      "hash": "fce13cb565902422cddf79fdf6aba61a85f76940e79299f933c4440eb5e03ee2",
      "title": "인천논현2단지 국임임대주택 예비입주자 모집 공고",
      "status": "대체공고 있음"
+    },
+    {
+     "at": "2026-11-30T23:05:39+09:00",
+     "hash": "0fa22e525df1f6b8bd408a6ea1bef9fc3833b6ef2d31c4ea5504eaa01f733ac9",
+     "title": "인천논현2단지 국임임대주택 예비입주자 모집 공고",
+     "status": "대체공고 있음"
     }
-   ],
-   "supersededBy": "2015122300021026",
-   "detailCheckedAt": "2026-11-30T11:51:57+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "인천논현2단지 국임임대주택 예비입주자 모집 공고",
-    "published": "2026-11-05",
-    "postingEnd": "2026-11-18",
-    "status": "접수마감",
-    "region": "인천광역시",
-    "type": "국민임대",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021024&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300020996",
@@ -14981,14 +15088,22 @@
    "id": "2015122300021017",
    "agency": "LH",
    "type": "국민임대",
-   "title": "익산한스빌 국민임대주택 예비입주자 자격완화 모집 공고",
    "region": "전북특별자치도",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021017&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "published": "2026-11-04",
    "postingEnd": "2026-11-26",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "익산한스빌 국민임대주택 예비입주자 자격완화 모집 공고",
+    "published": "2026-11-04",
+    "postingEnd": "2026-11-26",
+    "status": "접수마감",
+    "region": "전북특별자치도",
+    "type": "국민임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021017&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+   },
    "status": "접수마감",
-   "start": null,
-   "end": null,
+   "title": "익산한스빌 국민임대주택 예비입주자 자격완화 모집 공고",
    "units": [],
    "attachments": [
     {
@@ -15000,8 +15115,13 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69296595"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
-   "hash": "e0b86a0b20888a827f2668c0360682fd4abb448786beb820e9e04d8c10c9a980",
+   "start": "2026-11-25",
+   "end": "2026-11-26",
+   "winnerDate": "2027-01-21",
+   "detailCheckedAt": "2026-11-30T23:05:31+09:00",
+   "sourceTextSha256": "bdf7dce08ad081ec3e4c26c77cefa889dd331df8431f296e7d71937af93bf3d3",
+   "reviewRequired": true,
+   "hash": "d4416877c0adf5811a5e08d68725cb3381c0893470a38e425b7f2f2c085daa8b",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -15020,19 +15140,14 @@
      "hash": "e0b86a0b20888a827f2668c0360682fd4abb448786beb820e9e04d8c10c9a980",
      "title": "익산한스빌 국민임대주택 예비입주자 자격완화 모집 공고",
      "status": "접수마감"
+    },
+    {
+     "at": "2026-11-30T23:05:39+09:00",
+     "hash": "d4416877c0adf5811a5e08d68725cb3381c0893470a38e425b7f2f2c085daa8b",
+     "title": "익산한스빌 국민임대주택 예비입주자 자격완화 모집 공고",
+     "status": "접수마감"
     }
-   ],
-   "detailCheckedAt": "2026-11-30T11:52:04+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "익산한스빌 국민임대주택 예비입주자 자격완화 모집 공고",
-    "published": "2026-11-04",
-    "postingEnd": "2026-11-26",
-    "status": "접수마감",
-    "region": "전북특별자치도",
-    "type": "국민임대",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021017&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300020995",
