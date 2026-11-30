@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T01:40:59+09:00",
+ "updatedAt": "2026-12-01T02:46:07+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -3932,8 +3932,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-01T01:40:33+09:00",
-   "sourceTextSha256": "02f081deee65e8d1fc2048861acdad9dd7e7ae8f80bd1d0690c5b78de35aad7f",
+   "detailCheckedAt": "2026-12-01T02:45:36+09:00",
+   "sourceTextSha256": "0fb1b2428bec8649a6b178076a49a453e95a405a6152d6b2f3c4b1fe4c235536",
    "reviewRequired": false,
    "hash": "11188fda173c80fc7032ce61a032ea84d705bdb500cd9534c055ddb1bcfd17c3",
    "history": [
@@ -4791,8 +4791,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-01T01:40:30+09:00",
-   "sourceTextSha256": "0074997740deece4d9722a65d013496438bb2cb4640a7e79a3cb541f52b3cb02",
+   "detailCheckedAt": "2026-12-01T02:45:32+09:00",
+   "sourceTextSha256": "1b285838f4a53260bbddba2be5ef059fde4594313a59838e5d8d043f595a5617",
    "reviewRequired": true,
    "hash": "39b215a7dd35ebf85d7b2cac2a7ee02fdf8773d901307a882e175573cc1ddcff",
    "history": [
@@ -15409,14 +15409,22 @@
    "id": "2015122300020962",
    "agency": "LH",
    "type": "국민임대",
-   "title": "공주시(덕성그린시티빌,신한1차) 국민임대 자격완화 입주자 모집공고(26.11.02)",
    "region": "충청남도",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020962&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "published": "2026-11-02",
    "postingEnd": "2026-11-18",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "공주시(덕성그린시티빌,신한1차) 국민임대 자격완화 입주자 모집공고(26.11.02)",
+    "published": "2026-11-02",
+    "postingEnd": "2026-11-18",
+    "status": "접수마감",
+    "region": "충청남도",
+    "type": "국민임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020962&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+   },
    "status": "접수마감",
-   "start": null,
-   "end": null,
+   "title": "공주시(덕성그린시티빌,신한1차) 국민임대 자격완화 입주자 모집공고(26.11.02)",
    "units": [
     {
      "complex": "공주덕성그린시티빌(부도)",
@@ -15427,6 +15435,7 @@
      "unitType": "35",
      "group": null,
      "area": 35.856,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -15443,6 +15452,7 @@
      "unitType": "41",
      "group": null,
      "area": 40.896,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -15459,6 +15469,7 @@
      "unitType": "42",
      "group": null,
      "area": 42.54,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -15501,8 +15512,14 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69143429"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
-   "hash": "121fd9963cc25746e638eb17c0dd736b86fd7ebea11c28e0a8e90345b59d0dc0",
+   "start": "2026-11-16",
+   "end": "2026-11-18",
+   "documentResult": "2026-11-20",
+   "winnerDate": "2026-12-30",
+   "detailCheckedAt": "2026-12-01T02:46:07+09:00",
+   "sourceTextSha256": "6087025541fc8b47b80c9f1f38f3158f62d509b1779b5830685d1cfd02538629",
+   "reviewRequired": true,
+   "hash": "745ab30675993d6775dfda151ab3ebb469e30b9f9a84286a953fc89cbeeacd53",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -15521,19 +15538,14 @@
      "hash": "121fd9963cc25746e638eb17c0dd736b86fd7ebea11c28e0a8e90345b59d0dc0",
      "title": "공주시(덕성그린시티빌,신한1차) 국민임대 자격완화 입주자 모집공고(26.11.02)",
      "status": "접수마감"
+    },
+    {
+     "at": "2026-12-01T02:46:07+09:00",
+     "hash": "745ab30675993d6775dfda151ab3ebb469e30b9f9a84286a953fc89cbeeacd53",
+     "title": "공주시(덕성그린시티빌,신한1차) 국민임대 자격완화 입주자 모집공고(26.11.02)",
+     "status": "접수마감"
     }
-   ],
-   "detailCheckedAt": "2026-11-30T11:53:01+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "공주시(덕성그린시티빌,신한1차) 국민임대 자격완화 입주자 모집공고(26.11.02)",
-    "published": "2026-11-02",
-    "postingEnd": "2026-11-18",
-    "status": "접수마감",
-    "region": "충청남도",
-    "type": "국민임대",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020962&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300020896",
@@ -16184,14 +16196,22 @@
    "id": "2015122300020965",
    "agency": "LH",
    "type": "매입임대",
-   "title": "청주시 다자녀 매입임대주택 예비입주자 모집(261029공고)",
    "region": "충청북도",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020965&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "published": "2026-10-29",
    "postingEnd": "2026-11-11",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "청주시 다자녀 매입임대주택 예비입주자 모집(261029공고)",
+    "published": "2026-10-29",
+    "postingEnd": "2026-11-11",
+    "status": "접수마감",
+    "region": "충청북도",
+    "type": "매입임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020965&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+   },
    "status": "접수마감",
-   "start": null,
-   "end": null,
+   "title": "청주시 다자녀 매입임대주택 예비입주자 모집(261029공고)",
    "units": [],
    "attachments": [
     {
@@ -16207,7 +16227,11 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69173038"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "start": null,
+   "end": null,
+   "detailCheckedAt": "2026-12-01T02:45:57+09:00",
+   "sourceTextSha256": "cb2242cd57ceb260b5b7746b694e1504dafe10616aae8d575156c5543492e53b",
+   "reviewRequired": true,
    "hash": "0f2e83fb8890133feaa2e1892b23ac44d367a221300e1ba0af7a879f49943438",
    "history": [
     {
@@ -16228,18 +16252,7 @@
      "title": "청주시 다자녀 매입임대주택 예비입주자 모집(261029공고)",
      "status": "접수마감"
     }
-   ],
-   "detailCheckedAt": "2026-11-30T11:52:47+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "청주시 다자녀 매입임대주택 예비입주자 모집(261029공고)",
-    "published": "2026-10-29",
-    "postingEnd": "2026-11-11",
-    "status": "접수마감",
-    "region": "충청북도",
-    "type": "매입임대",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020965&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300020960",
@@ -16519,14 +16532,22 @@
    "id": "2015122300020963",
    "agency": "LH",
    "type": "행복주택",
-   "title": "포항블루밸리 행복주택 입주자모집(3개월분 임대료 면제, 선착순 동호지정)",
    "region": "경상북도",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020963&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
    "published": "2026-10-28",
    "postingEnd": "2026-12-08",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "포항블루밸리 행복주택 입주자모집(3개월분 임대료 면제, 선착순 동호지정)",
+    "published": "2026-10-28",
+    "postingEnd": "2026-12-08",
+    "status": "공고중",
+    "region": "경상북도",
+    "type": "행복주택",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020963&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
+   },
    "status": "공고중",
-   "start": null,
-   "end": null,
+   "title": "포항블루밸리 행복주택 입주자모집(3개월분 임대료 면제, 선착순 동호지정)",
    "units": [
     {
      "complex": "포항블루밸리 행복주택",
@@ -16537,6 +16558,7 @@
      "unitType": "21A",
      "group": "청년,산단근로자,고령자,통합일반",
      "area": 21.83,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -16553,6 +16575,7 @@
      "unitType": "26A",
      "group": "청년,산단근로자, 고령자,통합일반",
      "area": 26.58,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -16569,6 +16592,7 @@
      "unitType": "26B",
      "group": "고령자-주거취약",
      "area": 26.58,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -16599,8 +16623,13 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69143449"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
-   "hash": "d67bf6fbde2bfbdb91474f474937f09a63ed63c21f93543415a3a8cdb343389c",
+   "start": "2026-11-10",
+   "end": "2026-12-08",
+   "winnerDate": "2026-12-08",
+   "detailCheckedAt": "2026-12-01T02:46:04+09:00",
+   "sourceTextSha256": "42609f9ffc81eabd861c0bc5125f552fdb1b976608311301195157a4b6310f3c",
+   "reviewRequired": true,
+   "hash": "80e1e4d2f62e87ab3806f62dcdc11278c70a917572791d6ab0a1352b683ed7c9",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -16619,19 +16648,14 @@
      "hash": "d67bf6fbde2bfbdb91474f474937f09a63ed63c21f93543415a3a8cdb343389c",
      "title": "포항블루밸리 행복주택 입주자모집(3개월분 임대료 면제, 선착순 동호지정)",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-01T02:46:07+09:00",
+     "hash": "80e1e4d2f62e87ab3806f62dcdc11278c70a917572791d6ab0a1352b683ed7c9",
+     "title": "포항블루밸리 행복주택 입주자모집(3개월분 임대료 면제, 선착순 동호지정)",
+     "status": "공고중"
     }
-   ],
-   "detailCheckedAt": "2026-11-30T11:52:53+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "포항블루밸리 행복주택 입주자모집(3개월분 임대료 면제, 선착순 동호지정)",
-    "published": "2026-10-28",
-    "postingEnd": "2026-12-08",
-    "status": "공고중",
-    "region": "경상북도",
-    "type": "행복주택",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020963&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300020985",
@@ -18727,14 +18751,22 @@
    "id": "2015122300020971",
    "agency": "LH",
    "type": "영구임대",
-   "title": "광주하남1 영구임대주택 그린리모델링 예비입주자 모집 공고(공고일 2026.10.27)",
    "region": "전남광주통합특별시",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020971&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
    "published": "2026-10-27",
    "postingEnd": "2026-11-13",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "광주하남1 영구임대주택 그린리모델링 예비입주자 모집 공고(공고일 2026.10.27)",
+    "published": "2026-10-27",
+    "postingEnd": "2026-11-13",
+    "status": "접수마감",
+    "region": "전남광주통합특별시",
+    "type": "영구임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020971&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
+   },
    "status": "대체공고 있음",
-   "start": null,
-   "end": null,
+   "title": "광주하남1 영구임대주택 그린리모델링 예비입주자 모집 공고(공고일 2026.10.27)",
    "units": [],
    "attachments": [
     {
@@ -18746,8 +18778,14 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69149849"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
-   "hash": "48d29fa98692c8ceca567d90b8bec8456e1e533ad8f3297e1318949d5349c501",
+   "start": "2026-11-09",
+   "end": "2026-11-13",
+   "winnerDate": "2027-05-21",
+   "supersededBy": "2015122300020979",
+   "detailCheckedAt": "2026-12-01T02:45:39+09:00",
+   "sourceTextSha256": "2da46cf3f0a23e46ebe80fe7f5e43763163ba1089b1bef288a0b375433a9d570",
+   "reviewRequired": true,
+   "hash": "c400fc552392b42d1c31621e1e5dbf2837703f96ac9e0608eb8262d1aece83b2",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -18772,20 +18810,14 @@
      "hash": "48d29fa98692c8ceca567d90b8bec8456e1e533ad8f3297e1318949d5349c501",
      "title": "광주하남1 영구임대주택 그린리모델링 예비입주자 모집 공고(공고일 2026.10.27)",
      "status": "대체공고 있음"
+    },
+    {
+     "at": "2026-12-01T02:46:07+09:00",
+     "hash": "c400fc552392b42d1c31621e1e5dbf2837703f96ac9e0608eb8262d1aece83b2",
+     "title": "광주하남1 영구임대주택 그린리모델링 예비입주자 모집 공고(공고일 2026.10.27)",
+     "status": "대체공고 있음"
     }
-   ],
-   "supersededBy": "2015122300020979",
-   "detailCheckedAt": "2026-11-30T11:52:40+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "광주하남1 영구임대주택 그린리모델링 예비입주자 모집 공고(공고일 2026.10.27)",
-    "published": "2026-10-27",
-    "postingEnd": "2026-11-13",
-    "status": "접수마감",
-    "region": "전남광주통합특별시",
-    "type": "영구임대",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020971&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300020933",
@@ -18905,14 +18937,22 @@
    "id": "2015122300020970",
    "agency": "LH",
    "type": "영구임대",
-   "title": "광주하남1 영구임대주택 예비입주자 모집공고(모집공고일:2026.10.27)",
    "region": "전남광주통합특별시",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020970&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
    "published": "2026-10-27",
    "postingEnd": "2026-11-13",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "광주하남1 영구임대주택 예비입주자 모집공고(모집공고일:2026.10.27)",
+    "published": "2026-10-27",
+    "postingEnd": "2026-11-13",
+    "status": "접수마감",
+    "region": "전남광주통합특별시",
+    "type": "영구임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020970&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
+   },
    "status": "대체공고 있음",
-   "start": null,
-   "end": null,
+   "title": "광주하남1 영구임대주택 예비입주자 모집공고(모집공고일:2026.10.27)",
    "units": [],
    "attachments": [
     {
@@ -18924,8 +18964,14 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69149805"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
-   "hash": "aae3e90e82919779606df50fd190157f69ec97e42e43a3a4e86a9511f365b8ff",
+   "start": "2026-11-09",
+   "end": "2026-11-13",
+   "winnerDate": "2027-05-21",
+   "supersededBy": "2015122300020980",
+   "detailCheckedAt": "2026-12-01T02:45:42+09:00",
+   "sourceTextSha256": "3ce6e32952991419163011eeea7a3ca839f3fa86f98e1f8bf40bf485ebf52e22",
+   "reviewRequired": true,
+   "hash": "f20d89c64291e69db14799b4f4a9643896148028dbc7e0a6335b770a02180194",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -18950,33 +18996,35 @@
      "hash": "aae3e90e82919779606df50fd190157f69ec97e42e43a3a4e86a9511f365b8ff",
      "title": "광주하남1 영구임대주택 예비입주자 모집공고(모집공고일:2026.10.27)",
      "status": "대체공고 있음"
+    },
+    {
+     "at": "2026-12-01T02:46:07+09:00",
+     "hash": "f20d89c64291e69db14799b4f4a9643896148028dbc7e0a6335b770a02180194",
+     "title": "광주하남1 영구임대주택 예비입주자 모집공고(모집공고일:2026.10.27)",
+     "status": "대체공고 있음"
     }
-   ],
-   "supersededBy": "2015122300020980",
-   "detailCheckedAt": "2026-11-30T11:52:41+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "광주하남1 영구임대주택 예비입주자 모집공고(모집공고일:2026.10.27)",
-    "published": "2026-10-27",
-    "postingEnd": "2026-11-13",
-    "status": "접수마감",
-    "region": "전남광주통합특별시",
-    "type": "영구임대",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020970&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300020966",
    "agency": "LH",
    "type": "영구임대",
-   "title": "광주우산3 영구임대주택 예비입주자 모집 공고(모집공고일: 2026.10.27)",
    "region": "전남광주통합특별시",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020966&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
    "published": "2026-10-27",
    "postingEnd": "2026-11-13",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "광주우산3 영구임대주택 예비입주자 모집 공고(모집공고일: 2026.10.27)",
+    "published": "2026-10-27",
+    "postingEnd": "2026-11-13",
+    "status": "접수마감",
+    "region": "전남광주통합특별시",
+    "type": "영구임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020966&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
+   },
    "status": "대체공고 있음",
-   "start": null,
-   "end": null,
+   "title": "광주우산3 영구임대주택 예비입주자 모집 공고(모집공고일: 2026.10.27)",
    "units": [],
    "attachments": [
     {
@@ -18988,8 +19036,14 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69147170"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
-   "hash": "3c07d5b4326408ed0e034a530d8b30f45ba5d7117bffcd356ea8f0b896ff1050",
+   "start": "2026-11-09",
+   "end": "2026-11-13",
+   "winnerDate": "2027-05-21",
+   "supersededBy": "2015122300020976",
+   "detailCheckedAt": "2026-12-01T02:45:54+09:00",
+   "sourceTextSha256": "1637fdf7ea50ef64a422d9fcca0553d6604dde7f9a3f3e49efd580212932de91",
+   "reviewRequired": true,
+   "hash": "f26948337b83b8c3548c33d6529d623157b4d45ca5a411b7b65488d7cad86d72",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -19014,33 +19068,35 @@
      "hash": "3c07d5b4326408ed0e034a530d8b30f45ba5d7117bffcd356ea8f0b896ff1050",
      "title": "광주우산3 영구임대주택 예비입주자 모집 공고(모집공고일: 2026.10.27)",
      "status": "대체공고 있음"
+    },
+    {
+     "at": "2026-12-01T02:46:07+09:00",
+     "hash": "f26948337b83b8c3548c33d6529d623157b4d45ca5a411b7b65488d7cad86d72",
+     "title": "광주우산3 영구임대주택 예비입주자 모집 공고(모집공고일: 2026.10.27)",
+     "status": "대체공고 있음"
     }
-   ],
-   "supersededBy": "2015122300020976",
-   "detailCheckedAt": "2026-11-30T11:52:46+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "광주우산3 영구임대주택 예비입주자 모집 공고(모집공고일: 2026.10.27)",
-    "published": "2026-10-27",
-    "postingEnd": "2026-11-13",
-    "status": "접수마감",
-    "region": "전남광주통합특별시",
-    "type": "영구임대",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020966&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300020967",
    "agency": "LH",
    "type": "영구임대",
-   "title": "광주두암4 영구임대주택 예비입주자모집 공고(모집공고일 : 2026.10.27)",
    "region": "전남광주통합특별시",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020967&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
    "published": "2026-10-27",
    "postingEnd": "2026-11-13",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "광주두암4 영구임대주택 예비입주자모집 공고(모집공고일 : 2026.10.27)",
+    "published": "2026-10-27",
+    "postingEnd": "2026-11-13",
+    "status": "접수마감",
+    "region": "전남광주통합특별시",
+    "type": "영구임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020967&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
+   },
    "status": "대체공고 있음",
-   "start": null,
-   "end": null,
+   "title": "광주두암4 영구임대주택 예비입주자모집 공고(모집공고일 : 2026.10.27)",
    "units": [],
    "attachments": [
     {
@@ -19052,8 +19108,14 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69147730"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
-   "hash": "229423b849a27b3b9ce15961c7ab9b2f1093c71204439dafeeb618f19ff56c10",
+   "start": "2026-11-09",
+   "end": "2026-11-13",
+   "winnerDate": "2027-05-21",
+   "supersededBy": "2015122300020981",
+   "detailCheckedAt": "2026-12-01T02:45:51+09:00",
+   "sourceTextSha256": "c88d0bdc1cefddbfe597c90aba185b1881fb7ba8f5904e2f0b352ff198c7b796",
+   "reviewRequired": true,
+   "hash": "9d5c14f35f60ac7d1dbdbe07131cbbfd6cafa23ff656be1ba8db33c0c3313a6b",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -19078,33 +19140,35 @@
      "hash": "229423b849a27b3b9ce15961c7ab9b2f1093c71204439dafeeb618f19ff56c10",
      "title": "광주두암4 영구임대주택 예비입주자모집 공고(모집공고일 : 2026.10.27)",
      "status": "대체공고 있음"
+    },
+    {
+     "at": "2026-12-01T02:46:07+09:00",
+     "hash": "9d5c14f35f60ac7d1dbdbe07131cbbfd6cafa23ff656be1ba8db33c0c3313a6b",
+     "title": "광주두암4 영구임대주택 예비입주자모집 공고(모집공고일 : 2026.10.27)",
+     "status": "대체공고 있음"
     }
-   ],
-   "supersededBy": "2015122300020981",
-   "detailCheckedAt": "2026-11-30T11:52:45+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "광주두암4 영구임대주택 예비입주자모집 공고(모집공고일 : 2026.10.27)",
-    "published": "2026-10-27",
-    "postingEnd": "2026-11-13",
-    "status": "접수마감",
-    "region": "전남광주통합특별시",
-    "type": "영구임대",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020967&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300020968",
    "agency": "LH",
    "type": "영구임대",
-   "title": "광주오치1 영구임대주택 예비입주자 표준모집공고문(2026.10.27. 공고)",
    "region": "전남광주통합특별시",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020968&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
    "published": "2026-10-27",
    "postingEnd": "2026-11-13",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "광주오치1 영구임대주택 예비입주자 표준모집공고문(2026.10.27. 공고)",
+    "published": "2026-10-27",
+    "postingEnd": "2026-11-13",
+    "status": "접수마감",
+    "region": "전남광주통합특별시",
+    "type": "영구임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020968&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
+   },
    "status": "대체공고 있음",
-   "start": null,
-   "end": null,
+   "title": "광주오치1 영구임대주택 예비입주자 표준모집공고문(2026.10.27. 공고)",
    "units": [],
    "attachments": [
     {
@@ -19116,8 +19180,14 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69148174"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
-   "hash": "d67cf1ad8b1f67b132602a538a1f52a7654141ccd7dccaa0d3962a23e384fac8",
+   "start": "2026-11-09",
+   "end": "2026-11-13",
+   "winnerDate": "2027-05-21",
+   "supersededBy": "2015122300020978",
+   "detailCheckedAt": "2026-12-01T02:45:48+09:00",
+   "sourceTextSha256": "c5fd4ca4511450c8f1baf417bfc56afa2ffabde00d9ef11ef9d011516ee7ecee",
+   "reviewRequired": true,
+   "hash": "251a978294d5426cd88a6933cac0868ebbdb14bcf7fb4f438e663cc3444215b6",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -19142,33 +19212,35 @@
      "hash": "d67cf1ad8b1f67b132602a538a1f52a7654141ccd7dccaa0d3962a23e384fac8",
      "title": "광주오치1 영구임대주택 예비입주자 표준모집공고문(2026.10.27. 공고)",
      "status": "대체공고 있음"
+    },
+    {
+     "at": "2026-12-01T02:46:07+09:00",
+     "hash": "251a978294d5426cd88a6933cac0868ebbdb14bcf7fb4f438e663cc3444215b6",
+     "title": "광주오치1 영구임대주택 예비입주자 표준모집공고문(2026.10.27. 공고)",
+     "status": "대체공고 있음"
     }
-   ],
-   "supersededBy": "2015122300020978",
-   "detailCheckedAt": "2026-11-30T11:52:43+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "광주오치1 영구임대주택 예비입주자 표준모집공고문(2026.10.27. 공고)",
-    "published": "2026-10-27",
-    "postingEnd": "2026-11-13",
-    "status": "접수마감",
-    "region": "전남광주통합특별시",
-    "type": "영구임대",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020968&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300020969",
    "agency": "LH",
    "type": "영구임대",
-   "title": "광주두암2 영구임대주택 예비입주자 모집공고(모집공고일:2026.10.27)",
    "region": "전남광주통합특별시",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020969&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
    "published": "2026-10-27",
    "postingEnd": "2026-11-13",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "광주두암2 영구임대주택 예비입주자 모집공고(모집공고일:2026.10.27)",
+    "published": "2026-10-27",
+    "postingEnd": "2026-11-13",
+    "status": "접수마감",
+    "region": "전남광주통합특별시",
+    "type": "영구임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020969&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
+   },
    "status": "대체공고 있음",
-   "start": null,
-   "end": null,
+   "title": "광주두암2 영구임대주택 예비입주자 모집공고(모집공고일:2026.10.27)",
    "units": [],
    "attachments": [
     {
@@ -19180,8 +19252,14 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69148880"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
-   "hash": "ab4d45acab50538e0efbdc057a4ef75941d057f626f8da1afdfbd3cc265d7dce",
+   "start": "2026-11-09",
+   "end": "2026-11-13",
+   "winnerDate": "2027-05-21",
+   "supersededBy": "2015122300020977",
+   "detailCheckedAt": "2026-12-01T02:45:45+09:00",
+   "sourceTextSha256": "62ad606ab927090c2bec02f248cc0070f7ac47833391705447001e70e4cb51fd",
+   "reviewRequired": true,
+   "hash": "0649c934fc046843d0cc52ca539b3e069edbbf67e4d216dc8c491581cc662208",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -19206,33 +19284,35 @@
      "hash": "ab4d45acab50538e0efbdc057a4ef75941d057f626f8da1afdfbd3cc265d7dce",
      "title": "광주두암2 영구임대주택 예비입주자 모집공고(모집공고일:2026.10.27)",
      "status": "대체공고 있음"
+    },
+    {
+     "at": "2026-12-01T02:46:07+09:00",
+     "hash": "0649c934fc046843d0cc52ca539b3e069edbbf67e4d216dc8c491581cc662208",
+     "title": "광주두암2 영구임대주택 예비입주자 모집공고(모집공고일:2026.10.27)",
+     "status": "대체공고 있음"
     }
-   ],
-   "supersededBy": "2015122300020977",
-   "detailCheckedAt": "2026-11-30T11:52:42+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "광주두암2 영구임대주택 예비입주자 모집공고(모집공고일:2026.10.27)",
-    "published": "2026-10-27",
-    "postingEnd": "2026-11-13",
-    "status": "접수마감",
-    "region": "전남광주통합특별시",
-    "type": "영구임대",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020969&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300020964",
    "agency": "LH",
    "type": "공공임대",
-   "title": "[정정공고]익산부송3단지 50년 공공임대 예비입주자 모집",
    "region": "전북특별자치도",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020964&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
    "published": "2026-10-26",
    "postingEnd": "2026-10-27",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "[정정공고]익산부송3단지 50년 공공임대 예비입주자 모집",
+    "published": "2026-10-26",
+    "postingEnd": "2026-10-27",
+    "status": "접수마감",
+    "region": "전북특별자치도",
+    "type": "공공임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020964&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026"
+   },
    "status": "접수마감",
-   "start": null,
-   "end": null,
+   "title": "[정정공고]익산부송3단지 50년 공공임대 예비입주자 모집",
    "units": [
     {
      "complex": "익산부송3",
@@ -19243,6 +19323,7 @@
      "unitType": "000017",
      "group": null,
      "area": 39.87,
+     "floorplan": null,
      "deposit": null,
      "rent": null,
      "count": null,
@@ -19261,8 +19342,14 @@
      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69145008"
     }
    ],
-   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
-   "hash": "742a3d4c401470e2d28db5f8e8db1e55095d7003308773cfb6d59e24b068af55",
+   "start": "2026-10-27",
+   "end": "2026-10-27",
+   "documentResult": "2026-10-30",
+   "winnerDate": "2026-12-11",
+   "detailCheckedAt": "2026-12-01T02:46:00+09:00",
+   "sourceTextSha256": "101e72749526fd57d679e041881d845d88059bd86544f97ab1ec949257fd0718",
+   "reviewRequired": true,
+   "hash": "17a736790dd14af0ba4cfffbc2f60fc0d75de2b35bdec80c122eaf87ef515288",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -19281,19 +19368,14 @@
      "hash": "742a3d4c401470e2d28db5f8e8db1e55095d7003308773cfb6d59e24b068af55",
      "title": "[정정공고]익산부송3단지 50년 공공임대 예비입주자 모집",
      "status": "접수마감"
+    },
+    {
+     "at": "2026-12-01T02:46:07+09:00",
+     "hash": "17a736790dd14af0ba4cfffbc2f60fc0d75de2b35bdec80c122eaf87ef515288",
+     "title": "[정정공고]익산부송3단지 50년 공공임대 예비입주자 모집",
+     "status": "접수마감"
     }
-   ],
-   "detailCheckedAt": "2026-11-30T11:52:48+09:00",
-   "reviewRequired": true,
-   "listFields": {
-    "title": "[정정공고]익산부송3단지 50년 공공임대 예비입주자 모집",
-    "published": "2026-10-26",
-    "postingEnd": "2026-10-27",
-    "status": "접수마감",
-    "region": "전북특별자치도",
-    "type": "공공임대",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020964&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026"
-   }
+   ]
   },
   {
    "id": "2015122300020959",
