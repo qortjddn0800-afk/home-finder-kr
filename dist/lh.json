@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T15:57:09+09:00",
+ "updatedAt": "2026-12-01T18:54:34+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -2569,12 +2569,12 @@
     "title": "[정정공고]서울삼전,강동천호,LH수서1,LH수서2 행복주택 예비입주자 모집공고",
     "published": "2026-11-23",
     "postingEnd": "2026-12-01",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "서울특별시",
     "type": "행복주택",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021131&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "[정정공고]서울삼전,강동천호,LH수서1,LH수서2 행복주택 예비입주자 모집공고",
    "units": [
     {
@@ -3944,10 +3944,10 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-01T15:56:39+09:00",
-   "sourceTextSha256": "c6c27e12940fe13805b535feef99c6b521a75eca0871eaebff002ae68c0aa84e",
+   "detailCheckedAt": "2026-12-01T18:54:00+09:00",
+   "sourceTextSha256": "764a2602b1efb0d1a5dad369ea0322623abaf74b9a326d7a813ca484449363c1",
    "reviewRequired": false,
-   "hash": "11188fda173c80fc7032ce61a032ea84d705bdb500cd9534c055ddb1bcfd17c3",
+   "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -3966,6 +3966,12 @@
      "hash": "11188fda173c80fc7032ce61a032ea84d705bdb500cd9534c055ddb1bcfd17c3",
      "title": "[정정공고]서울삼전,강동천호,LH수서1,LH수서2 행복주택 예비입주자 모집공고",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-01T18:54:34+09:00",
+     "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
+     "title": "[정정공고]서울삼전,강동천호,LH수서1,LH수서2 행복주택 예비입주자 모집공고",
+     "status": "접수마감"
     }
    ]
   },
@@ -4772,7 +4778,7 @@
     "title": "서울삼전,강동천호,LH수서1,LH수서2 행복주택 예비입주자 모집공고",
     "published": "2026-11-19",
     "postingEnd": "2026-12-01",
-    "status": "정정공고중",
+    "status": "접수마감",
     "region": "서울특별시",
     "type": "행복주택",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021098&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
@@ -4815,10 +4821,10 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-01T15:56:35+09:00",
-   "sourceTextSha256": "12f63930c3e07bbcca0780cf59e52ff5bf22b377dd7d4b1b325c969a788b0b27",
+   "detailCheckedAt": "2026-12-01T18:53:56+09:00",
+   "sourceTextSha256": "e5df3b1b6ccfb4fc4d166dc6485440f67254cd933e4eab1d092aba444d3956b0",
    "reviewRequired": true,
-   "hash": "39b215a7dd35ebf85d7b2cac2a7ee02fdf8773d901307a882e175573cc1ddcff",
+   "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -4835,6 +4841,12 @@
     {
      "at": "2026-11-30T11:55:59+09:00",
      "hash": "39b215a7dd35ebf85d7b2cac2a7ee02fdf8773d901307a882e175573cc1ddcff",
+     "title": "서울삼전,강동천호,LH수서1,LH수서2 행복주택 예비입주자 모집공고",
+     "status": "대체공고 있음"
+    },
+    {
+     "at": "2026-12-01T18:54:34+09:00",
+     "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
      "title": "서울삼전,강동천호,LH수서1,LH수서2 행복주택 예비입주자 모집공고",
      "status": "대체공고 있음"
     }
@@ -5779,12 +5791,12 @@
     "title": "[정정공고]증평군 송산5단지 국민임대주택 자격완화 예비입주자 모집[2026.11.16]",
     "published": "2026-11-17",
     "postingEnd": "2026-12-01",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "충청북도",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021106&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "[정정공고]증평군 송산5단지 국민임대주택 자격완화 예비입주자 모집[2026.11.16]",
    "units": [
     {
@@ -5887,10 +5899,10 @@
    "end": "2026-12-01",
    "documentResult": "2026-12-23",
    "winnerDate": "2027-03-26",
-   "detailCheckedAt": "2026-12-01T10:59:56+09:00",
-   "sourceTextSha256": "e44c2ec8c01be58b576a0a36f1e7f08f2060b38c7fd86adf945e4298628bfac6",
+   "detailCheckedAt": "2026-12-01T18:54:17+09:00",
+   "sourceTextSha256": "a47aa3ad357c88d0f3f29944f34b577608cc01dfcd73b6fc6830c43d16ca2a13",
    "reviewRequired": true,
-   "hash": "6e364d3b5eb012302322b99a88ce9a2b50673f45caa5f46363963202595d9ea0",
+   "hash": "a58069db4cf904501f0284f05dfedb88437a40fd082fd9a6655119fbdb8ad0d4",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -5921,6 +5933,12 @@
      "hash": "6e364d3b5eb012302322b99a88ce9a2b50673f45caa5f46363963202595d9ea0",
      "title": "[정정공고]증평군 송산5단지 국민임대주택 자격완화 예비입주자 모집[2026.11.16]",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-01T18:54:34+09:00",
+     "hash": "a58069db4cf904501f0284f05dfedb88437a40fd082fd9a6655119fbdb8ad0d4",
+     "title": "[정정공고]증평군 송산5단지 국민임대주택 자격완화 예비입주자 모집[2026.11.16]",
+     "status": "접수마감"
     }
    ]
   },
@@ -6671,12 +6689,12 @@
     "title": "[정정공고]증평군지역 국민임대주택 예비입주자 모집[2026.11.16]",
     "published": "2026-11-16",
     "postingEnd": "2026-12-01",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "충청북도",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021102&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "[정정공고]증평군지역 국민임대주택 예비입주자 모집[2026.11.16]",
    "units": [
     {
@@ -6898,10 +6916,10 @@
    "end": "2026-12-01",
    "documentResult": "2026-12-23",
    "winnerDate": "2027-03-26",
-   "detailCheckedAt": "2026-12-01T10:59:59+09:00",
-   "sourceTextSha256": "ce6c02ea29217d9274ff916d13f9570a4dafae7496de57ceff028a49eb231b14",
+   "detailCheckedAt": "2026-12-01T18:54:21+09:00",
+   "sourceTextSha256": "3d9c759d2e1094ab3400e5241ba5fbf193a75cb5834a917dee25b26ed7183de5",
    "reviewRequired": true,
-   "hash": "f52a47c081feea6c9d15075ee936d1209734a8963bd5a7954f573ed831eeb0df",
+   "hash": "29f7ada3695329bf619a38a45d5485880fb8d98b4a65ed58599aaeeafc001e37",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -6932,6 +6950,12 @@
      "hash": "f52a47c081feea6c9d15075ee936d1209734a8963bd5a7954f573ed831eeb0df",
      "title": "[정정공고]증평군지역 국민임대주택 예비입주자 모집[2026.11.16]",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-01T18:54:34+09:00",
+     "hash": "29f7ada3695329bf619a38a45d5485880fb8d98b4a65ed58599aaeeafc001e37",
+     "title": "[정정공고]증평군지역 국민임대주택 예비입주자 모집[2026.11.16]",
+     "status": "접수마감"
     }
    ]
   },
@@ -6948,7 +6972,7 @@
     "title": "[정정공고]증평군 송산5단지 국민임대주택 자격완화 예비입주자 모집[2026.11.16]",
     "published": "2026-11-16",
     "postingEnd": "2026-12-01",
-    "status": "정정공고중",
+    "status": "접수마감",
     "region": "충청북도",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021101&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
@@ -6971,10 +6995,10 @@
    "documentResult": "2026-12-23",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021106",
-   "detailCheckedAt": "2026-11-30T12:17:56+09:00",
-   "sourceTextSha256": "171630d40f301a0ba6fa594ed24003f94fc434c35ea1c5b3c0bb304fbcd7b639",
+   "detailCheckedAt": "2026-12-01T18:54:03+09:00",
+   "sourceTextSha256": "b76a0fb1b2103f59eb000fbdf775eb06fa95c41761667e3ca9801078d08db7c7",
    "reviewRequired": true,
-   "hash": "13a53532e3e4e7427bd6235072e15b0c4a115952b5418f2051bd40b84fa521ab",
+   "hash": "d8e517d95dff72c3e20ce16cf367c529c911724ac9b0f00577ff81bb0c7c04fc",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -7003,6 +7027,12 @@
     {
      "at": "2026-11-30T12:17:56+09:00",
      "hash": "13a53532e3e4e7427bd6235072e15b0c4a115952b5418f2051bd40b84fa521ab",
+     "title": "[정정공고]증평군 송산5단지 국민임대주택 자격완화 예비입주자 모집[2026.11.16]",
+     "status": "대체공고 있음"
+    },
+    {
+     "at": "2026-12-01T18:54:34+09:00",
+     "hash": "d8e517d95dff72c3e20ce16cf367c529c911724ac9b0f00577ff81bb0c7c04fc",
      "title": "[정정공고]증평군 송산5단지 국민임대주택 자격완화 예비입주자 모집[2026.11.16]",
      "status": "대체공고 있음"
     }
@@ -8738,12 +8768,12 @@
     "title": "나주시 국민임대주택 예비입주자 모집(2026.11.16.공고)",
     "published": "2026-11-16",
     "postingEnd": "2026-12-02",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "전남광주통합특별시",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021040&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "나주시 국민임대주택 예비입주자 모집(2026.11.16.공고)",
    "units": [
     {
@@ -8778,10 +8808,10 @@
    "end": "2026-12-02",
    "documentResult": "2026-12-17",
    "winnerDate": "2027-03-31",
-   "detailCheckedAt": "2026-12-01T11:00:16+09:00",
-   "sourceTextSha256": "823216ab93e71fe278d314d8fbc3a6a17163707fac0c08f0f04aeef1089dbc8d",
+   "detailCheckedAt": "2026-12-01T18:54:27+09:00",
+   "sourceTextSha256": "b9b01904b6becfd0ea5d8e4f732c384c4a51f67940ca66ae99a576fec46f95b6",
    "reviewRequired": true,
-   "hash": "4950ac784350cebb9163486bbca40d53821a71dfa828a690ef3ff8fd359fd221",
+   "hash": "9d87d38f05ea543d60268a7f967c92e086417e77990b4236607b20452f57217a",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -8812,6 +8842,12 @@
      "hash": "4950ac784350cebb9163486bbca40d53821a71dfa828a690ef3ff8fd359fd221",
      "title": "나주시 국민임대주택 예비입주자 모집(2026.11.16.공고)",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-01T18:54:34+09:00",
+     "hash": "9d87d38f05ea543d60268a7f967c92e086417e77990b4236607b20452f57217a",
+     "title": "나주시 국민임대주택 예비입주자 모집(2026.11.16.공고)",
+     "status": "접수마감"
     }
    ]
   },
@@ -9494,12 +9530,12 @@
     "title": "천안병천신한 국민임대주택 예비입주자 모집공고(2026.11.16)",
     "published": "2026-11-16",
     "postingEnd": "2026-12-01",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "충청남도",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021057&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "천안병천신한 국민임대주택 예비입주자 모집공고(2026.11.16)",
    "units": [
     {
@@ -9534,10 +9570,10 @@
    "end": "2026-12-01",
    "documentResult": "2026-12-15",
    "winnerDate": "2027-03-25",
-   "detailCheckedAt": "2026-12-01T11:00:11+09:00",
-   "sourceTextSha256": "45eb9a198d9dd187d4cc7697f7abddb7c13af5bff760dd3e806cf0d9a11671c3",
+   "detailCheckedAt": "2026-12-01T18:54:24+09:00",
+   "sourceTextSha256": "063bfede2f7e9b4b625d92191d82e3aef7012ae1b77bb0be2ac38f73f66888b0",
    "reviewRequired": true,
-   "hash": "6190a474c90586ec5ff3d8b9087be65962598a8c2252c589d3acf9a45674ac41",
+   "hash": "786c5e913178a3c3427cd9cc0780226c0cae42981b35f0991f6319c0fe9c8ca9",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -9568,6 +9604,12 @@
      "hash": "6190a474c90586ec5ff3d8b9087be65962598a8c2252c589d3acf9a45674ac41",
      "title": "천안병천신한 국민임대주택 예비입주자 모집공고(2026.11.16)",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-01T18:54:34+09:00",
+     "hash": "786c5e913178a3c3427cd9cc0780226c0cae42981b35f0991f6319c0fe9c8ca9",
+     "title": "천안병천신한 국민임대주택 예비입주자 모집공고(2026.11.16)",
+     "status": "접수마감"
     }
    ]
   },
@@ -10296,12 +10338,12 @@
     "title": "2026.11.16. 창녕군 창녕말흘 국민임대주택 예비입주자 모집",
     "published": "2026-11-16",
     "postingEnd": "2026-12-01",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "경상남도",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021047&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "2026.11.16. 창녕군 창녕말흘 국민임대주택 예비입주자 모집",
    "units": [
     {
@@ -10402,10 +10444,10 @@
    "end": "2026-12-01",
    "documentResult": "2026-12-18",
    "winnerDate": "2027-03-15",
-   "detailCheckedAt": "2026-11-30T19:55:43+09:00",
-   "sourceTextSha256": "c8cf7f627887d84ad36451cc1c90ca1d18612464103eddc941056106a604e5f9",
+   "detailCheckedAt": "2026-12-01T18:54:14+09:00",
+   "sourceTextSha256": "113b3a4444babff18bb4234afe1b7eda33f5eb4da853fb792ee1129105eab420",
    "reviewRequired": true,
-   "hash": "f07a6b3939101a9c47bd03929794eeed78616a6faa11bc5709ed138d97b02764",
+   "hash": "ee162d05a5c725bd9ba0272bfeb29fa606fa8570721697b54c9665d4e77ed2d6",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -10430,6 +10472,12 @@
      "hash": "f07a6b3939101a9c47bd03929794eeed78616a6faa11bc5709ed138d97b02764",
      "title": "2026.11.16. 창녕군 창녕말흘 국민임대주택 예비입주자 모집",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-01T18:54:34+09:00",
+     "hash": "ee162d05a5c725bd9ba0272bfeb29fa606fa8570721697b54c9665d4e77ed2d6",
+     "title": "2026.11.16. 창녕군 창녕말흘 국민임대주택 예비입주자 모집",
+     "status": "접수마감"
     }
    ]
   },
@@ -10446,12 +10494,12 @@
     "title": "청주시지역(청주율량9) 국민임대주택 예비입주자 모집공고[2026.11.16.]",
     "published": "2026-11-16",
     "postingEnd": "2026-12-01",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "충청북도",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021035&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "청주시지역(청주율량9) 국민임대주택 예비입주자 모집공고[2026.11.16.]",
    "units": [
     {
@@ -10503,10 +10551,10 @@
    "end": "2026-12-01",
    "documentResult": "2026-12-24",
    "winnerDate": "2027-03-26",
-   "detailCheckedAt": "2026-12-01T13:14:11+09:00",
-   "sourceTextSha256": "da0dfcdc394785789fdd95a892ba97880b057f851952d4cff963cf2b6412e215",
+   "detailCheckedAt": "2026-12-01T18:54:31+09:00",
+   "sourceTextSha256": "249b99d13b48e0d3b3beb74851ad786db043c4a6f41e61398ba42541c8728cbf",
    "reviewRequired": true,
-   "hash": "8441da4a54f70d226f706116ed9be7cf862193bbf325786755f0c7f5462e386f",
+   "hash": "91efa1b1ff7d274d7fdf20f166cd20d9bb73cad491688ebb75ed85be9ab58721",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -10543,6 +10591,12 @@
      "hash": "8441da4a54f70d226f706116ed9be7cf862193bbf325786755f0c7f5462e386f",
      "title": "청주시지역(청주율량9) 국민임대주택 예비입주자 모집공고[2026.11.16.]",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-01T18:54:34+09:00",
+     "hash": "91efa1b1ff7d274d7fdf20f166cd20d9bb73cad491688ebb75ed85be9ab58721",
+     "title": "청주시지역(청주율량9) 국민임대주택 예비입주자 모집공고[2026.11.16.]",
+     "status": "접수마감"
     }
    ]
   },
@@ -10559,12 +10613,12 @@
     "title": "원주무실5 국민임대주택 예비입주자 모집",
     "published": "2026-11-16",
     "postingEnd": "2026-12-01",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "강원특별자치도",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021020&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "원주무실5 국민임대주택 예비입주자 모집",
    "units": [
     {
@@ -10599,10 +10653,10 @@
    "end": "2026-12-01",
    "documentResult": "2026-12-15",
    "winnerDate": "2027-04-02",
-   "detailCheckedAt": "2026-12-01T13:14:17+09:00",
-   "sourceTextSha256": "caffa87aa02cf478222ca704043ee7b8d42f2f191cc6b3c0099b297879a6c08c",
+   "detailCheckedAt": "2026-12-01T18:54:34+09:00",
+   "sourceTextSha256": "91ad4643295c21f3e878b647ad78cf7ffca8ba473dcd100615d0fb412f48db15",
    "reviewRequired": true,
-   "hash": "e27d72ae71ba9fb32c58b600734340e627bfc00c35b21e03bd845dfcc5e2d4ab",
+   "hash": "72460f840081c43162dcf5ec0341f330fab750658ea1182e619cfe3f2d06f265",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -10639,6 +10693,12 @@
      "hash": "e27d72ae71ba9fb32c58b600734340e627bfc00c35b21e03bd845dfcc5e2d4ab",
      "title": "원주무실5 국민임대주택 예비입주자 모집",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-01T18:54:34+09:00",
+     "hash": "72460f840081c43162dcf5ec0341f330fab750658ea1182e619cfe3f2d06f265",
+     "title": "원주무실5 국민임대주택 예비입주자 모집",
+     "status": "접수마감"
     }
    ]
   },
@@ -10739,7 +10799,7 @@
     "title": "증평군지역 국민임대주택 예비입주자 모집[2026.11.16]",
     "published": "2026-11-16",
     "postingEnd": "2026-12-01",
-    "status": "정정공고중",
+    "status": "접수마감",
     "region": "충청북도",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021076&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
@@ -10762,10 +10822,10 @@
    "documentResult": "2026-12-23",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021102",
-   "detailCheckedAt": "2026-11-30T14:54:59+09:00",
-   "sourceTextSha256": "677b35dfc888f2e7d64173b577a45a1dfa8e43f94a75ab90dbf502c563aa7212",
+   "detailCheckedAt": "2026-12-01T18:54:10+09:00",
+   "sourceTextSha256": "52c5fcf34b26edcf959317675c6107838fc19e67ff62579c546464a3afb70c38",
    "reviewRequired": true,
-   "hash": "333b76d563f1f723612f69a5f9d75fe4f777c39dc55438f4053d8647a8fe755b",
+   "hash": "ef22b4134b3e0d0b428ce7b1d4008f47b8f3501b57cf54719a5ea386779eb31d",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -10796,6 +10856,12 @@
      "hash": "333b76d563f1f723612f69a5f9d75fe4f777c39dc55438f4053d8647a8fe755b",
      "title": "증평군지역 국민임대주택 예비입주자 모집[2026.11.16]",
      "status": "대체공고 있음"
+    },
+    {
+     "at": "2026-12-01T18:54:34+09:00",
+     "hash": "ef22b4134b3e0d0b428ce7b1d4008f47b8f3501b57cf54719a5ea386779eb31d",
+     "title": "증평군지역 국민임대주택 예비입주자 모집[2026.11.16]",
+     "status": "대체공고 있음"
     }
    ]
   },
@@ -10812,7 +10878,7 @@
     "title": "증평군 송산5단지 국민임대주택 자격완화 예비입주자 모집[2026.11.16]",
     "published": "2026-11-16",
     "postingEnd": "2026-12-01",
-    "status": "정정공고중",
+    "status": "접수마감",
     "region": "충청북도",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021078&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
@@ -10835,10 +10901,10 @@
    "documentResult": "2026-12-23",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021106",
-   "detailCheckedAt": "2026-11-30T14:54:53+09:00",
-   "sourceTextSha256": "7ecb6ab7802387ed34dc9ab3843b140592eacc074a88b6d3604245501b37a34d",
+   "detailCheckedAt": "2026-12-01T18:54:07+09:00",
+   "sourceTextSha256": "40896c1a630781cb3c401352c1fda4aaee57b3850ae5be03a9bc8c261180cc62",
    "reviewRequired": true,
-   "hash": "2e69105c3b6a217ea5423ae3ae9a69ad1c62b02017d730a1ef9c8211568a2f67",
+   "hash": "ad116d903bc49fa2da96d2cdb1da463bc57222596477a9b24195563b6f42987d",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -10867,6 +10933,12 @@
     {
      "at": "2026-11-30T14:55:18+09:00",
      "hash": "2e69105c3b6a217ea5423ae3ae9a69ad1c62b02017d730a1ef9c8211568a2f67",
+     "title": "증평군 송산5단지 국민임대주택 자격완화 예비입주자 모집[2026.11.16]",
+     "status": "대체공고 있음"
+    },
+    {
+     "at": "2026-12-01T18:54:34+09:00",
+     "hash": "ad116d903bc49fa2da96d2cdb1da463bc57222596477a9b24195563b6f42987d",
      "title": "증평군 송산5단지 국민임대주택 자격완화 예비입주자 모집[2026.11.16]",
      "status": "대체공고 있음"
     }
