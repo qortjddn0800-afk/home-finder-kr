@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T23:50:50+09:00",
+ "updatedAt": "2026-12-02T02:02:01+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -172,8 +172,8 @@
    "start": "2026-12-14",
    "end": "2026-12-16",
    "winnerDate": "2027-04-26",
-   "detailCheckedAt": "2026-11-30T12:04:40+09:00",
-   "sourceTextSha256": "d914ca56f30693345a220cedffc39eeb888031d5fe1871b495c9e4c6f75d1a5a",
+   "detailCheckedAt": "2026-12-02T02:01:42+09:00",
+   "sourceTextSha256": "f7788211999869478f701010270df8b331f1de000ad1c0906f1224dad797666e",
    "reviewRequired": true,
    "hash": "4143718c10d739cc5eb1dbe14bac7f5d6631b40b64c790dbbb8dd63df9938adb",
    "history": [
@@ -637,8 +637,8 @@
    "start": "2026-11-30",
    "end": "2026-12-02",
    "winnerDate": "2026-12-04",
-   "detailCheckedAt": "2026-11-30T12:04:37+09:00",
-   "sourceTextSha256": "d85517df0248b7f2d43f27e5d643ef15952e95c4f990fd8828c7701f815355b7",
+   "detailCheckedAt": "2026-12-02T02:01:39+09:00",
+   "sourceTextSha256": "ee2647ede04e2c43c24a60a5eb9caf3cc922bca61eae7f82011147c5eacb8d1e",
    "reviewRequired": true,
    "hash": "9540172f5834b4a6c5183f61c7ee570862987760d4a15cf6f87446bd63e35467",
    "history": [
@@ -783,8 +783,8 @@
    "end": "2026-12-04",
    "documentResult": "2026-12-08",
    "winnerDate": "2026-12-22",
-   "detailCheckedAt": "2026-11-30T12:04:42+09:00",
-   "sourceTextSha256": "a438ed563cd9ad1691e5b35cd5169bea8b47dee2d315bf406a634acd663083b5",
+   "detailCheckedAt": "2026-12-02T02:01:44+09:00",
+   "sourceTextSha256": "6d212e42d3d9d9fcf62dc5a433067c4d4f68c5e31133a20785579f2d19d753a0",
    "reviewRequired": true,
    "hash": "30e583bb0bcdb2e2262dab2e1c42127f361ff6b84bc0bb6fb599866652fffc46",
    "history": [
@@ -866,8 +866,8 @@
    "start": "2026-12-16",
    "end": "2026-12-16",
    "winnerDate": "2027-03-16",
-   "detailCheckedAt": "2026-11-30T12:04:49+09:00",
-   "sourceTextSha256": "baf95cf3ff613c6af323cf0a89fa5360f65b888a6c8652e5c44161ba6b4b27ae",
+   "detailCheckedAt": "2026-12-02T02:01:56+09:00",
+   "sourceTextSha256": "d410b40a1f5756aea44fa42cf0b3868c2d14d31590b17495f3f57264574ecdee",
    "reviewRequired": true,
    "hash": "c7448e86e93bc531c6f19c2162b6a3ce8763b0a83e197ecee1bb9b618ac40e26",
    "history": [
@@ -1016,8 +1016,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-11-30T12:04:44+09:00",
-   "sourceTextSha256": "3b71a00ec2934ed700d5d2f3be1dd7f23dac9c516094981b77bb9c3a963f3a0c",
+   "detailCheckedAt": "2026-12-02T02:01:50+09:00",
+   "sourceTextSha256": "c68720109084ec38a795c7d8be37019fbaa43a6d7b4751b16a4aacc8f6b14aa3",
    "reviewRequired": true,
    "hash": "77e18ffbe2d1ddc0c2891d7faed2ac64c8f6ecf7a7516a8820de8e47a2f63414",
    "history": [
@@ -1331,8 +1331,8 @@
    "end": "2026-12-10",
    "documentResult": "2026-12-16",
    "winnerDate": "2027-03-30",
-   "detailCheckedAt": "2026-11-30T12:04:43+09:00",
-   "sourceTextSha256": "2638e78f281c9b0e883677a96f38c732018d3d438a1d725eb495d6bef663701a",
+   "detailCheckedAt": "2026-12-02T02:01:47+09:00",
+   "sourceTextSha256": "e776df4572a8b678f95b04357b1c6eeeae3874417cfda151bf1edc6008c94030",
    "reviewRequired": true,
    "hash": "6217dbdece995aba78be1266a42b93715aaeb5fb9b99e94d7ca8d76e84671245",
    "history": [
@@ -1521,8 +1521,8 @@
    "end": null,
    "documentResult": "2026-12-23",
    "winnerDate": "2027-03-30",
-   "detailCheckedAt": "2026-11-30T12:04:46+09:00",
-   "sourceTextSha256": "ff131e0b3c590cbad48b263ddb99452d52429cf7b64b695de4421fa92d117176",
+   "detailCheckedAt": "2026-12-02T02:01:53+09:00",
+   "sourceTextSha256": "81962e0501ec00f21414321e2d7b28fa130b6befb9affabfcb6c764bb7818694",
    "reviewRequired": true,
    "hash": "fb324a511ea2edbe220c50d10cdd6c26b001b03fca69c6c511b5aa9dba7a7b3f",
    "history": [
@@ -1827,8 +1827,8 @@
    "end": "2026-12-09",
    "documentResult": "2026-12-16",
    "winnerDate": "2027-02-05",
-   "detailCheckedAt": "2026-11-30T12:13:07+09:00",
-   "sourceTextSha256": "d215d2cbc446fbb462854701227eca74aa62604c635a853d51477ff7f45d9541",
+   "detailCheckedAt": "2026-12-02T02:02:01+09:00",
+   "sourceTextSha256": "a1eac8ecd3d7515992a3e0e53bdf2c0732d75c1301ef85d9f45fad111817d4c2",
    "reviewRequired": true,
    "hash": "07cd1b8746e15490363f26eb613788fcdc1630f96e61b8a89e3610de078b45a5",
    "history": [
@@ -2007,8 +2007,8 @@
    "end": "2026-12-11",
    "documentResult": "2026-12-17",
    "winnerDate": "2027-04-06",
-   "detailCheckedAt": "2026-11-30T12:13:04+09:00",
-   "sourceTextSha256": "b7c6bf65c275249de4c6da44d9a84d9d9ade19466dac8cba25c49b03f842e24f",
+   "detailCheckedAt": "2026-12-02T02:01:59+09:00",
+   "sourceTextSha256": "3117b39dff65a07f0bb199ac94892ef14fe20dfba10a6a0257a308f27f9fc5b9",
    "reviewRequired": true,
    "hash": "29845e9be01cc60fa2b287a8b9b58f09598559f4e67f18e57b93337e0d11727c",
    "history": [
@@ -3944,8 +3944,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-01T23:50:18+09:00",
-   "sourceTextSha256": "26acfa64d962be599a575975dfb9c374f3d1d9502aacc8720add4cd499587774",
+   "detailCheckedAt": "2026-12-02T02:01:33+09:00",
+   "sourceTextSha256": "859ec1fbe41e426404095d4bb24009ebe6b252a2c0c4a5c033b7fbbe7f5644e1",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -4050,12 +4050,12 @@
     "title": "[대구시 달서구,달성군] 일반 매입임대 입주자 모집공고",
     "published": "2026-11-19",
     "postingEnd": "2026-12-01",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "대구광역시",
     "type": "매입임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021118&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "[대구시 달서구,달성군] 일반 매입임대 입주자 모집공고",
    "units": [],
    "attachments": [
@@ -4074,10 +4074,10 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-11-30T12:13:28+09:00",
-   "sourceTextSha256": "2fd4a68c4d88749e45f60e0f273c6c1f491d1188f0fd805ed0a81be11a128633",
+   "detailCheckedAt": "2026-12-02T02:01:36+09:00",
+   "sourceTextSha256": "36ad2d933ed28ae7da69d75663721513e7ed123fa1622f97458e27cc6c06478b",
    "reviewRequired": true,
-   "hash": "a40f6290459fab0c37cac5c3e5baae64d09208fd3cc014da4a8aaa56c4181b9d",
+   "hash": "6447cb7301f78979e0a391a06af516143d05257923fdc32b554d82fe83213272",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -4096,6 +4096,12 @@
      "hash": "a40f6290459fab0c37cac5c3e5baae64d09208fd3cc014da4a8aaa56c4181b9d",
      "title": "[대구시 달서구,달성군] 일반 매입임대 입주자 모집공고",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-02T02:02:01+09:00",
+     "hash": "6447cb7301f78979e0a391a06af516143d05257923fdc32b554d82fe83213272",
+     "title": "[대구시 달서구,달성군] 일반 매입임대 입주자 모집공고",
+     "status": "접수마감"
     }
    ]
   },
@@ -4821,8 +4827,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-01T23:50:15+09:00",
-   "sourceTextSha256": "49dafd01f10b8037b31468cf051eeaa2f0a446608597ddb2e27c6f01fe0d2c42",
+   "detailCheckedAt": "2026-12-02T02:01:30+09:00",
+   "sourceTextSha256": "dfa39d2114c391535498dde0d4fc60e5e9bae8cd123b2dc1780ffd02eec09ffc",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
