@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T12:30:29+09:00",
+ "updatedAt": "2026-12-02T14:52:13+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -3950,8 +3950,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-02T12:30:02+09:00",
-   "sourceTextSha256": "03dff901e01d843ab3465d585e404d17af6766d57e856d8265af2b1ea81c0eaa",
+   "detailCheckedAt": "2026-12-02T14:51:35+09:00",
+   "sourceTextSha256": "5fe76851438307b7368884da099b3c19c2a31b606856b19fc2b4ad54b60c98ee",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -4833,8 +4833,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-02T12:29:58+09:00",
-   "sourceTextSha256": "ce81c9c872744dc20b4f26a218fbd867ed3d2e0cc1bac8cdb76f7dfde928a15c",
+   "detailCheckedAt": "2026-12-02T14:51:31+09:00",
+   "sourceTextSha256": "ba8b92e84d1f8cac62d708a5db9f1b090388fdd84ab346acc6acff033dee74cc",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -8320,8 +8320,8 @@
    "documentResult": "2026-12-29",
    "winnerDate": "2027-02-23",
    "supersededBy": "2015122300021115",
-   "detailCheckedAt": "2026-11-30T19:55:41+09:00",
-   "sourceTextSha256": "7b4cd303f862da910f982ae8f6b0565b468d02ef9c7b8fe8190b7de9fd5399c8",
+   "detailCheckedAt": "2026-12-02T14:51:48+09:00",
+   "sourceTextSha256": "47c00cc61911b402fcf7a1d89489519e450ad35e8583c45df6a5233bb52768a3",
    "reviewRequired": true,
    "hash": "623f0ed1f19e2d25f1b2bfa6072397b548f8ddb61cd5818e8b97c44d87eeeb66",
    "history": [
@@ -8571,8 +8571,8 @@
    "documentResult": "2026-12-23",
    "winnerDate": "2027-03-30",
    "supersededBy": "2015122300021135",
-   "detailCheckedAt": "2026-11-30T21:17:13+09:00",
-   "sourceTextSha256": "433e9aee008701448e29a4a98e97eff4d4fa603a41b5d0e8cb3da6de890b325e",
+   "detailCheckedAt": "2026-12-02T14:52:13+09:00",
+   "sourceTextSha256": "a647143f1ae441445a92cb9bff24b910370973bf14cd3fd8619d210b116455da",
    "reviewRequired": true,
    "hash": "1cbc2bec5c66e001a976975fdab2dfa78b877ad59b1036f5f1c755d92a633243",
    "history": [
@@ -9535,8 +9535,8 @@
    "end": "2026-12-02",
    "documentResult": "2026-12-15",
    "winnerDate": "2027-03-16",
-   "detailCheckedAt": "2026-11-30T19:55:51+09:00",
-   "sourceTextSha256": "d8d2d0ce2f12823277ff1f30877cc7e9eb3f78b311bd4c62aca86197d1e3f8fd",
+   "detailCheckedAt": "2026-12-02T14:52:03+09:00",
+   "sourceTextSha256": "3caaa147d3ae3ef4c925a96d5a8c0959f450202f4ff53f2f8f4df17f48dc2c6c",
    "reviewRequired": true,
    "hash": "ef06729ebda0321d9fb367bb6908efe6be0eb4737ff04c9ed5246aefb203c32c",
    "history": [
@@ -10063,8 +10063,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-11-30T19:55:49+09:00",
-   "sourceTextSha256": "9dd7d90b9d789168b3c13b9237dfad27f138e4cfaa84771646c52f4853f59cd7",
+   "detailCheckedAt": "2026-12-02T14:51:55+09:00",
+   "sourceTextSha256": "14010deef32bc33e19ce472e0018a654b490c96457d6d374996d42b9543a01b7",
    "reviewRequired": true,
    "hash": "f4c08d73fd7efcfe4a05e15bb3b8aab244d59daf8aa324a223e0fec5765a0807",
    "history": [
@@ -10804,8 +10804,8 @@
    "end": "2026-11-26",
    "documentResult": "2026-12-11",
    "winnerDate": "2027-03-25",
-   "detailCheckedAt": "2026-11-30T21:17:10+09:00",
-   "sourceTextSha256": "0e582109e4cc98355d0362e20485b0ce298a53c9bb5050c2f193f73444e769eb",
+   "detailCheckedAt": "2026-12-02T14:52:09+09:00",
+   "sourceTextSha256": "937b6b8170928c08b8d23c0f1c50e7118764b219c5b8c83811282267bbba8162",
    "reviewRequired": true,
    "hash": "2b329cb11032939c7c8825597cd7867e26777a3deabc1c211bafc79992516e68",
    "history": [
@@ -12040,8 +12040,8 @@
    "start": "2026-11-23",
    "end": "2026-11-27",
    "winnerDate": "2027-04-06",
-   "detailCheckedAt": "2026-11-30T19:55:54+09:00",
-   "sourceTextSha256": "c87a1a44a94b79d006965549bbfe34cc90b53874a1bacedcc03a72900f68fdf4",
+   "detailCheckedAt": "2026-12-02T14:52:06+09:00",
+   "sourceTextSha256": "e8b2182ffe08b4a7de55d4c1fe091dab80d530db082086f1bab80f4062137877",
    "reviewRequired": true,
    "hash": "00b14dbad8fe982ad2d95a2f552b38511681e1455d27a3b5bf242ae59e3e24df",
    "history": [
@@ -12553,8 +12553,8 @@
    "end": "2026-11-27",
    "documentResult": "2026-12-10",
    "winnerDate": "2027-04-06",
-   "detailCheckedAt": "2026-11-30T19:55:37+09:00",
-   "sourceTextSha256": "8e95c9b966807ee09178a098bd943f74d64bf38545e8e50c227e19cd96a621e5",
+   "detailCheckedAt": "2026-12-02T14:51:45+09:00",
+   "sourceTextSha256": "98c5d5e887a591b46ee9a26d20b488ebdfdfca50a9be378b2673fc9819da4750",
    "reviewRequired": true,
    "hash": "641800b93fbb97182f05e98de52d7bf7a0e0588702e551b5776bba026ebef769",
    "history": [
@@ -12770,8 +12770,8 @@
    "start": "2026-11-25",
    "end": "2026-11-27",
    "winnerDate": "2027-03-10",
-   "detailCheckedAt": "2026-11-30T18:39:52+09:00",
-   "sourceTextSha256": "7013ad786a2f81e88cceb775803cbe9677fded0196d56969c7628eb6428b63a7",
+   "detailCheckedAt": "2026-12-02T14:51:38+09:00",
+   "sourceTextSha256": "fac512239e459a03efa07a78cf6b468ddbb75416c770ee50b2505d0d6e6d21fc",
    "reviewRequired": true,
    "hash": "63f4597051c952407259c52d36697e1d8ba89a3e932f2056159b6495bac943d8",
    "history": [
@@ -13271,8 +13271,8 @@
    "start": "2026-11-23",
    "end": "2026-11-25",
    "winnerDate": "2027-04-30",
-   "detailCheckedAt": "2026-11-30T19:55:35+09:00",
-   "sourceTextSha256": "cdaab8ae270ebec1548268a4a7f7a24036e7cf85ef04c10d289903dc76cb8c90",
+   "detailCheckedAt": "2026-12-02T14:51:41+09:00",
+   "sourceTextSha256": "8c160817c3cfe9e5f01d74034c859fd122218e48af17fa1dbcd346246a65641c",
    "reviewRequired": true,
    "hash": "0d6f2231a413c6020a74ee5ee60aa23f114dcc90b5b6b11fc3148532439326da",
    "history": [
@@ -13534,9 +13534,9 @@
    "units": [
     {
      "complex": "익산 제3일반산단",
-     "address": "전북특별자치도 익산시 낭산면 용기리 1953-1",
-     "lat": 36.0385212,
-     "lng": 126.9814422,
+     "address": "전북특별자치도 익산시 낭산면 삼기북길 178(행복마을)",
+     "lat": 36.0380797,
+     "lng": 126.9816517,
      "name": "익산 제3일반산단 25A",
      "unitType": "25A",
      "group": "대학생,청년,신혼부부,한부모,주거급여수급자,고령자",
@@ -13551,9 +13551,9 @@
     },
     {
      "complex": "익산 제3일반산단",
-     "address": "전북특별자치도 익산시 낭산면 용기리 1953-1",
-     "lat": 36.0385212,
-     "lng": 126.9814422,
+     "address": "전북특별자치도 익산시 낭산면 삼기북길 178(행복마을)",
+     "lat": 36.0380797,
+     "lng": 126.9816517,
      "name": "익산 제3일반산단 25B",
      "unitType": "25B",
      "group": "대학생,청년,신혼부부,한부모,주거급여수급자,고령자",
@@ -13568,9 +13568,9 @@
     },
     {
      "complex": "익산 제3일반산단",
-     "address": "전북특별자치도 익산시 낭산면 용기리 1953-1",
-     "lat": 36.0385212,
-     "lng": 126.9814422,
+     "address": "전북특별자치도 익산시 낭산면 삼기북길 178(행복마을)",
+     "lat": 36.0380797,
+     "lng": 126.9816517,
      "name": "익산 제3일반산단 36A",
      "unitType": "36A",
      "group": "대학생,청년,신혼부부,한부모,주거급여수급자,고령자",
@@ -13585,9 +13585,9 @@
     },
     {
      "complex": "익산 제3일반산단",
-     "address": "전북특별자치도 익산시 낭산면 용기리 1953-1",
-     "lat": 36.0385212,
-     "lng": 126.9814422,
+     "address": "전북특별자치도 익산시 낭산면 삼기북길 178(행복마을)",
+     "lat": 36.0380797,
+     "lng": 126.9816517,
      "name": "익산 제3일반산단 36B",
      "unitType": "36B",
      "group": "대학생,청년,신혼부부,한부모,주거급여수급자,고령자",
@@ -13634,10 +13634,10 @@
    "start": "2026-10-15",
    "end": "2026-11-12",
    "winnerDate": "2026-11-12",
-   "detailCheckedAt": "2026-11-30T19:55:46+09:00",
-   "sourceTextSha256": "e9cf820ec29887e9e1f3859baecaf5b242aded88e753583498833b810e1d951d",
+   "detailCheckedAt": "2026-12-02T14:51:51+09:00",
+   "sourceTextSha256": "7d4aadd37b7ac16752167cd31f1979559f845635a8aaa99a9fac15c1b364037b",
    "reviewRequired": true,
-   "hash": "78f558530ea975663825c57b722640801bdfba769d837dedf79f5e24fe5ba742",
+   "hash": "c0d9cda0386c4647238a75dfe3291da116ccdacaf4071cdd2e82867e89a5f51d",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -13660,6 +13660,12 @@
     {
      "at": "2026-11-30T19:55:59+09:00",
      "hash": "78f558530ea975663825c57b722640801bdfba769d837dedf79f5e24fe5ba742",
+     "title": "[정정공고]익산제3일반산단 행복주택 입주자격완화 추가모집(동호지정,선계약후검증)",
+     "status": "접수마감"
+    },
+    {
+     "at": "2026-12-02T14:52:13+09:00",
+     "hash": "c0d9cda0386c4647238a75dfe3291da116ccdacaf4071cdd2e82867e89a5f51d",
      "title": "[정정공고]익산제3일반산단 행복주택 입주자격완화 추가모집(동호지정,선계약후검증)",
      "status": "접수마감"
     }
