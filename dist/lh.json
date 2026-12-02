@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T07:54:00+09:00",
+ "updatedAt": "2026-12-02T09:50:52+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -2159,12 +2159,12 @@
     "title": "[선계약후검증]이천갈산3 국민임대주택 추가 모집",
     "published": "2026-11-24",
     "postingEnd": "2026-12-04",
-    "status": "공고중",
+    "status": "접수중",
     "region": "경기도",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021124&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수중",
    "title": "[선계약후검증]이천갈산3 국민임대주택 추가 모집",
    "units": [
     {
@@ -2240,10 +2240,10 @@
    "end": "2026-12-04",
    "documentResult": "2026-12-09",
    "winnerDate": "2026-12-18",
-   "detailCheckedAt": "2026-12-02T04:01:06+09:00",
-   "sourceTextSha256": "b4860f67041f44b9763c51f82c816656a321bf734dcc74885b4ec9176f34af82",
+   "detailCheckedAt": "2026-12-02T09:50:19+09:00",
+   "sourceTextSha256": "b565ffa56b5414370baa73806632e13f31a5503b5608871c6b72c5755ba830e0",
    "reviewRequired": true,
-   "hash": "450e1cc1bbfe3b232bf84b9385684c0b08f1310875d6f9b5ccf7c762b822919d",
+   "hash": "837072622dc81fc9839dd17a55d2cabf050fc8099d58e4c6a0f65fe1c2ccc3e6",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -2268,6 +2268,12 @@
      "hash": "450e1cc1bbfe3b232bf84b9385684c0b08f1310875d6f9b5ccf7c762b822919d",
      "title": "[선계약후검증]이천갈산3 국민임대주택 추가 모집",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-02T09:50:52+09:00",
+     "hash": "837072622dc81fc9839dd17a55d2cabf050fc8099d58e4c6a0f65fe1c2ccc3e6",
+     "title": "[선계약후검증]이천갈산3 국민임대주택 추가 모집",
+     "status": "접수중"
     }
    ]
   },
@@ -3944,8 +3950,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-02T07:53:32+09:00",
-   "sourceTextSha256": "57865bc20fc89a2bd538825c13f7004ce967abe8648a45ceb9f97da5b9c79fdd",
+   "detailCheckedAt": "2026-12-02T09:50:15+09:00",
+   "sourceTextSha256": "ead6bd7aae19a11125e0e4170a7a8b4ea0013950ed269ac989d60d3f572594ca",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -4827,8 +4833,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-02T07:53:29+09:00",
-   "sourceTextSha256": "23897ae312284dfc2aebe9ff81af848849685d4af09d93fb3e6cb6baa5b030c2",
+   "detailCheckedAt": "2026-12-02T09:50:11+09:00",
+   "sourceTextSha256": "4c9497da7fb5d39f90a5d4e28691163af5af96b8e094db76cd708aefa2aa61e5",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -7613,8 +7619,8 @@
    "end": "2026-11-26",
    "documentResult": "2026-12-22",
    "winnerDate": "2027-03-25",
-   "detailCheckedAt": "2026-11-30T16:48:09+09:00",
-   "sourceTextSha256": "17db33daf981643b2a57a84bf452eff3849dc221ef4348b7f872c456391ba95d",
+   "detailCheckedAt": "2026-12-02T09:50:45+09:00",
+   "sourceTextSha256": "562596d16ebecead9a4d09d0ba41e8519c18da76d5bc9db6a00a3753ce1a30c3",
    "reviewRequired": true,
    "hash": "e79b0e99817e4a987f3caf0f172c24a10d5e830ec4a4d364980773fa220a13c1",
    "history": [
@@ -9765,8 +9771,8 @@
    "end": "2026-11-26",
    "documentResult": "2026-12-16",
    "winnerDate": "2027-04-09",
-   "detailCheckedAt": "2026-11-30T16:48:01+09:00",
-   "sourceTextSha256": "7e81e9fcf80d1e0a4245daba244ccf2cba8621d7cf8c61f678ca7d4d82874b15",
+   "detailCheckedAt": "2026-12-02T09:50:34+09:00",
+   "sourceTextSha256": "aceaf2170c22b989cff5862c8a69eea3b010898ef7318cd3a538bc83abb690c2",
    "reviewRequired": true,
    "hash": "c69eb49225342e72ac92ba03620678a6db702cd62fa9c0a8d0cb43d100573228",
    "history": [
@@ -10150,8 +10156,8 @@
    "end": "2026-12-03",
    "documentResult": "2026-12-22",
    "winnerDate": "2027-02-11",
-   "detailCheckedAt": "2026-11-30T16:48:04+09:00",
-   "sourceTextSha256": "b3d3f2cf03bdfe04b783d71345e0d58b82c27f6c8f38fa8eb974fd9dd38224b4",
+   "detailCheckedAt": "2026-12-02T09:50:37+09:00",
+   "sourceTextSha256": "b17ce2d9ddd1fc4cb292f9efcd7a240347e8084abba2baba872718cd78d0e24b",
    "reviewRequired": true,
    "hash": "f758c84b4c39e21bc88c491dae1923eb094af587504d413924c1610d31537121",
    "history": [
@@ -11145,8 +11151,8 @@
    "end": "2026-12-07",
    "documentResult": "2026-12-23",
    "winnerDate": "2027-03-26",
-   "detailCheckedAt": "2026-11-30T16:47:55+09:00",
-   "sourceTextSha256": "e7fd3b0da76619fe796e4e78345c9ba56b31f3e98a3755ea2466c208b9dd8887",
+   "detailCheckedAt": "2026-12-02T09:50:26+09:00",
+   "sourceTextSha256": "95ae8af3eb8714a35ff9433d34636c77b72c49d139f1a3ad6517d340ab7777f2",
    "reviewRequired": true,
    "hash": "2c84f2ee367fb6d93f944ab0918049106f8db93dfe0a820744c35b7c48c7bc3d",
    "history": [
@@ -11250,8 +11256,8 @@
    "end": "2026-11-27",
    "documentResult": "2026-12-08",
    "winnerDate": "2027-03-03",
-   "detailCheckedAt": "2026-11-30T16:47:58+09:00",
-   "sourceTextSha256": "ae85d37e6e78a6004de87f57be3369faf31b03acf1e7f31664e80e698da8010c",
+   "detailCheckedAt": "2026-12-02T09:50:30+09:00",
+   "sourceTextSha256": "e3cc6b14f19e4982e3b66cdcdda2c5c2d103912080a472a49ec69d32342d8a51",
    "reviewRequired": true,
    "hash": "7e3e363508bf9ae2de79a584039e7a7c730fd47f8b8734b397e96f5732c63c4c",
    "history": [
@@ -11294,12 +11300,12 @@
     "title": "음성군 국민임대 예비입주자 모집",
     "published": "2026-11-16",
     "postingEnd": "2026-12-02",
-    "status": "공고중",
+    "status": "접수중",
     "region": "충청북도",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021090&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수중",
    "title": "음성군 국민임대 예비입주자 모집",
    "units": [
     {
@@ -11504,10 +11510,10 @@
    "end": "2026-12-02",
    "documentResult": "2026-12-23",
    "winnerDate": "2027-03-26",
-   "detailCheckedAt": "2026-12-02T06:09:17+09:00",
-   "sourceTextSha256": "0208d8f46c84da6bcf1a8544120391781a9382b6d50d4f6c0d3544538002bb76",
+   "detailCheckedAt": "2026-12-02T09:50:23+09:00",
+   "sourceTextSha256": "c66d76d4d5c20019d8ab69c8d498a23ba8439e4ed665304035f9dec0b119e274",
    "reviewRequired": true,
-   "hash": "b9dc216710e730775b973e0f7321168aac893d147ae23b4e812a490f10c4e04c",
+   "hash": "e4e3343e548414f833f12d7c000e44cdadb8683c8bcfa905d9516eee2bdfc935",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -11532,6 +11538,12 @@
      "hash": "b9dc216710e730775b973e0f7321168aac893d147ae23b4e812a490f10c4e04c",
      "title": "음성군 국민임대 예비입주자 모집",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-02T09:50:52+09:00",
+     "hash": "e4e3343e548414f833f12d7c000e44cdadb8683c8bcfa905d9516eee2bdfc935",
+     "title": "음성군 국민임대 예비입주자 모집",
+     "status": "접수중"
     }
    ]
   },
@@ -11588,8 +11600,8 @@
    "end": "2026-11-26",
    "documentResult": "2026-12-11",
    "winnerDate": "2027-03-25",
-   "detailCheckedAt": "2026-11-30T16:48:16+09:00",
-   "sourceTextSha256": "3f11be3476b71e87ff61ae16b3c49e24e6acc1f26ff302cadb638d5710af63bf",
+   "detailCheckedAt": "2026-12-02T09:50:52+09:00",
+   "sourceTextSha256": "781a916a9425c73fa01276fa1f6c2e48c48df6dd0108227554b332891e3984c5",
    "reviewRequired": true,
    "hash": "67f8d6b9f1d204c8d5bb1709f06e79cec2d2052c3ae14e3ee61b01d1f7954979",
    "history": [
@@ -12133,8 +12145,8 @@
    "end": "2026-11-25",
    "documentResult": "2026-12-02",
    "winnerDate": "2026-12-16",
-   "detailCheckedAt": "2026-11-30T16:48:07+09:00",
-   "sourceTextSha256": "304714e9cf8df02c0ad9ae6b31c9ede8b96fa30ac22825fd91d0bb7d546ffd75",
+   "detailCheckedAt": "2026-12-02T09:50:41+09:00",
+   "sourceTextSha256": "661223ffedd46931520c3168d9fb7b987a7653303356994eb8c4adbb68c2b02b",
    "reviewRequired": true,
    "hash": "bb7e112d1db6677949ce4a948dc21d880641146fab5e5925039e79916bdf4c2e",
    "history": [
@@ -12322,8 +12334,8 @@
    "end": "2026-11-25",
    "documentResult": "2026-12-02",
    "winnerDate": "2026-12-16",
-   "detailCheckedAt": "2026-11-30T16:48:12+09:00",
-   "sourceTextSha256": "fa9dea0125b32c2f4079b8f3290c315b33f492f34c3668f0f6a255809725973c",
+   "detailCheckedAt": "2026-12-02T09:50:48+09:00",
+   "sourceTextSha256": "bda852734b6c5367a2a6b0371e705109f6e4effadb4df38eef0ab042ebde928e",
    "reviewRequired": true,
    "hash": "cf4e1163218f3bfa7a84f14d2c4ccef462b4696cfc8e62586d86daf86831d712",
    "history": [
