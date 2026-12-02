@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T14:52:13+09:00",
+ "updatedAt": "2026-12-02T17:38:46+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -216,12 +216,12 @@
     "title": "[정정공고]양산시 국민임대주택 예비입주자 완화 모집('26.11.16)_소득, 자산, 무주택 요건 완화 / 계약금 인하",
     "published": "2026-11-30",
     "postingEnd": "2026-12-02",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "경상남도",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021148&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "[정정공고]양산시 국민임대주택 예비입주자 완화 모집('26.11.16)_소득, 자산, 무주택 요건 완화 / 계약금 인하",
    "units": [
     {
@@ -477,10 +477,10 @@
    "end": "2026-12-02",
    "documentResult": "2026-12-24",
    "winnerDate": "2027-02-26",
-   "detailCheckedAt": "2026-12-01T10:59:50+09:00",
-   "sourceTextSha256": "84954a6712185eed8656cec06d7e57520df2369310b6e1ac632552ca0e6c6c61",
+   "detailCheckedAt": "2026-12-02T17:38:22+09:00",
+   "sourceTextSha256": "18ea8913fedfaba40be7d51b7be51241eeaaaff23f60d77899e87de4f1d04350",
    "reviewRequired": true,
-   "hash": "514730e1b27a08c8c48e65f90f7039797562f2cb6f329c17c39459d1d295376c",
+   "hash": "777bca393f03bf7a4da5258f41d807cca05cd92c2ab92e6172df94929247791f",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -511,6 +511,12 @@
      "hash": "514730e1b27a08c8c48e65f90f7039797562f2cb6f329c17c39459d1d295376c",
      "title": "[정정공고]양산시 국민임대주택 예비입주자 완화 모집('26.11.16)_소득, 자산, 무주택 요건 완화 / 계약금 인하",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-02T17:38:46+09:00",
+     "hash": "777bca393f03bf7a4da5258f41d807cca05cd92c2ab92e6172df94929247791f",
+     "title": "[정정공고]양산시 국민임대주택 예비입주자 완화 모집('26.11.16)_소득, 자산, 무주택 요건 완화 / 계약금 인하",
+     "status": "접수마감"
     }
    ]
   },
@@ -527,12 +533,12 @@
     "title": "[정정공고]수원당수 1, 2단지 행복주택 입주자격완화 동호지정 입주자 모집[선계약/후검증]('26.11.18.)",
     "published": "2026-11-26",
     "postingEnd": "2026-12-02",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "경기도",
     "type": "행복주택",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021149&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "[정정공고]수원당수 1, 2단지 행복주택 입주자격완화 동호지정 입주자 모집[선계약/후검증]('26.11.18.)",
    "units": [
     {
@@ -637,10 +643,10 @@
    "start": "2026-11-30",
    "end": "2026-12-02",
    "winnerDate": "2026-12-04",
-   "detailCheckedAt": "2026-12-02T02:01:39+09:00",
-   "sourceTextSha256": "ee2647ede04e2c43c24a60a5eb9caf3cc922bca61eae7f82011147c5eacb8d1e",
+   "detailCheckedAt": "2026-12-02T17:38:33+09:00",
+   "sourceTextSha256": "b140c19ade209ada2adbbc3c16b3fde9a7a2ed90ada718a258bef6e093f9d563",
    "reviewRequired": true,
-   "hash": "9540172f5834b4a6c5183f61c7ee570862987760d4a15cf6f87446bd63e35467",
+   "hash": "fb5c349ae1bc2ea9d9b00a1de03e90fecc2ca16c48318f44b4fcacf8937f2bdf",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -665,6 +671,12 @@
      "hash": "9540172f5834b4a6c5183f61c7ee570862987760d4a15cf6f87446bd63e35467",
      "title": "[정정공고]수원당수 1, 2단지 행복주택 입주자격완화 동호지정 입주자 모집[선계약/후검증]('26.11.18.)",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-02T17:38:46+09:00",
+     "hash": "fb5c349ae1bc2ea9d9b00a1de03e90fecc2ca16c48318f44b4fcacf8937f2bdf",
+     "title": "[정정공고]수원당수 1, 2단지 행복주택 입주자격완화 동호지정 입주자 모집[선계약/후검증]('26.11.18.)",
+     "status": "접수마감"
     }
    ]
   },
@@ -2150,100 +2162,107 @@
    "id": "2015122300021124",
    "agency": "LH",
    "type": "국민임대",
+   "title": "[선계약후검증]이천갈산3 국민임대주택 추가 모집",
    "region": "경기도",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021124&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "published": "2026-11-24",
    "postingEnd": "2026-12-04",
+   "status": "접수마감",
+   "start": null,
+   "end": null,
+   "units": [],
+   "attachments": [],
    "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "lastVerifiedDetail": {
+    "detailCheckedAt": "2026-12-02T09:50:19+09:00",
+    "title": "[선계약후검증]이천갈산3 국민임대주택 추가 모집",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021124&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+    "status": "접수중",
+    "units": [
+     {
+      "complex": "이천갈산3",
+      "address": "경기도 이천시 영창로 315(갈산동,휴먼시아)",
+      "lat": 37.2818816,
+      "lng": 127.4570951,
+      "name": "이천갈산3 46",
+      "unitType": "46",
+      "group": null,
+      "area": 46.9,
+      "floorplan": null,
+      "deposit": null,
+      "rent": null,
+      "count": null,
+      "reserve": null,
+      "combinedCount": 14,
+      "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021124&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+     },
+     {
+      "complex": "이천갈산3",
+      "address": "경기도 이천시 영창로 315(갈산동,휴먼시아)",
+      "lat": 37.2818816,
+      "lng": 127.4570951,
+      "name": "이천갈산3 51",
+      "unitType": "51",
+      "group": null,
+      "area": 51.93,
+      "floorplan": null,
+      "deposit": null,
+      "rent": null,
+      "count": null,
+      "reserve": null,
+      "combinedCount": 8,
+      "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021124&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+     }
+    ],
+    "attachments": [
+     {
+      "title": "(게시용)(20261124_이천갈산3)국민임대주택추가모집공고문.hwpx",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69567776"
+     },
+     {
+      "title": "(게시용)(20261124_이천갈산3)국민임대주택추가모집공고문.pdf",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69567782"
+     },
+     {
+      "title": "[팸플릿]이천갈산3(3단지)국민임대주택.zip",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69566931"
+     },
+     {
+      "title": "[국민임대제출서류양식][첨부1](필수)선계약후검증확약서포함(개인정보수집이용및제3자제공동의서등).pdf",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69566905"
+     },
+     {
+      "title": "[국민임대제출서류양식][첨부2]예비신혼부부신청확인서및세대구성확인서.pdf",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69566911"
+     },
+     {
+      "title": "[마이마이서비스이용하기][첨부4]]고객메뉴얼(V7).pdf",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69566927"
+     },
+     {
+      "title": "[해당자만]위임장(양식).pdf",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69566929"
+     },
+     {
+      "title": "[현장접수용][첨부3]본인행정정보제공요구서.pdf",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69566919"
+     }
+    ],
+    "start": "2026-12-02",
+    "end": "2026-12-04",
+    "hash": "837072622dc81fc9839dd17a55d2cabf050fc8099d58e4c6a0f65fe1c2ccc3e6"
+   },
+   "detailStale": true,
    "listFields": {
     "title": "[선계약후검증]이천갈산3 국민임대주택 추가 모집",
     "published": "2026-11-24",
     "postingEnd": "2026-12-04",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "경기도",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021124&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "접수중",
-   "title": "[선계약후검증]이천갈산3 국민임대주택 추가 모집",
-   "units": [
-    {
-     "complex": "이천갈산3",
-     "address": "경기도 이천시 영창로 315(갈산동,휴먼시아)",
-     "lat": 37.2818816,
-     "lng": 127.4570951,
-     "name": "이천갈산3 46",
-     "unitType": "46",
-     "group": null,
-     "area": 46.9,
-     "floorplan": null,
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 14,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021124&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-    },
-    {
-     "complex": "이천갈산3",
-     "address": "경기도 이천시 영창로 315(갈산동,휴먼시아)",
-     "lat": 37.2818816,
-     "lng": 127.4570951,
-     "name": "이천갈산3 51",
-     "unitType": "51",
-     "group": null,
-     "area": 51.93,
-     "floorplan": null,
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 8,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021124&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-    }
-   ],
-   "attachments": [
-    {
-     "title": "(게시용)(20261124_이천갈산3)국민임대주택추가모집공고문.hwpx",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69567776"
-    },
-    {
-     "title": "(게시용)(20261124_이천갈산3)국민임대주택추가모집공고문.pdf",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69567782"
-    },
-    {
-     "title": "[팸플릿]이천갈산3(3단지)국민임대주택.zip",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69566931"
-    },
-    {
-     "title": "[국민임대제출서류양식][첨부1](필수)선계약후검증확약서포함(개인정보수집이용및제3자제공동의서등).pdf",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69566905"
-    },
-    {
-     "title": "[국민임대제출서류양식][첨부2]예비신혼부부신청확인서및세대구성확인서.pdf",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69566911"
-    },
-    {
-     "title": "[마이마이서비스이용하기][첨부4]]고객메뉴얼(V7).pdf",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69566927"
-    },
-    {
-     "title": "[해당자만]위임장(양식).pdf",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69566929"
-    },
-    {
-     "title": "[현장접수용][첨부3]본인행정정보제공요구서.pdf",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69566919"
-    }
-   ],
-   "start": "2026-12-02",
-   "end": "2026-12-04",
-   "documentResult": "2026-12-09",
-   "winnerDate": "2026-12-18",
-   "detailCheckedAt": "2026-12-02T09:50:19+09:00",
-   "sourceTextSha256": "b565ffa56b5414370baa73806632e13f31a5503b5608871c6b72c5755ba830e0",
-   "reviewRequired": true,
-   "hash": "837072622dc81fc9839dd17a55d2cabf050fc8099d58e4c6a0f65fe1c2ccc3e6",
+   "hash": "740585b671b9d4abdaa47a8802bb8ca86a50a01d492b51f96c26e1ec73ce64fc",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -2274,6 +2293,12 @@
      "hash": "837072622dc81fc9839dd17a55d2cabf050fc8099d58e4c6a0f65fe1c2ccc3e6",
      "title": "[선계약후검증]이천갈산3 국민임대주택 추가 모집",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-02T17:38:46+09:00",
+     "hash": "740585b671b9d4abdaa47a8802bb8ca86a50a01d492b51f96c26e1ec73ce64fc",
+     "title": "[선계약후검증]이천갈산3 국민임대주택 추가 모집",
+     "status": "접수마감"
     }
    ]
   },
@@ -3950,8 +3975,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-02T14:51:35+09:00",
-   "sourceTextSha256": "5fe76851438307b7368884da099b3c19c2a31b606856b19fc2b4ad54b60c98ee",
+   "detailCheckedAt": "2026-12-02T17:38:19+09:00",
+   "sourceTextSha256": "4a9b0e82a05eb078409b9eb004bce8c14c3abcf7d0fc61d40f0a2fec197c07a9",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -4124,7 +4149,7 @@
     "title": "[정정공고]수원당수 1, 2단지 행복주택 입주자격완화 동호지정 입주자 모집[선계약/후검증]('26.11.18.)",
     "published": "2026-11-19",
     "postingEnd": "2026-12-02",
-    "status": "정정공고중",
+    "status": "접수마감",
     "region": "경기도",
     "type": "행복주택",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021119&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
@@ -4162,10 +4187,10 @@
    "end": "2026-12-02",
    "winnerDate": "2026-12-04",
    "supersededBy": "2015122300021149",
-   "detailCheckedAt": "2026-12-02T04:01:13+09:00",
-   "sourceTextSha256": "9eb6f09995c6a30a3188f0a09ba00cdb8f2ab3c6d9cd9fd477869689c31bdd76",
+   "detailCheckedAt": "2026-12-02T17:38:35+09:00",
+   "sourceTextSha256": "8b6f29775a4baa8c1d16f480c4d962cf367b28a3f0d8c58708b0c5e4a675dc69",
    "reviewRequired": true,
-   "hash": "882b73384e00d7fd5afe7a9568823ffcaedcfe7c75f2466a97fb98737b3b9223",
+   "hash": "9fc8ec260e4009b84e542035067bc3cbab610c9e8c6bebd0a8e007766094094b",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -4194,6 +4219,12 @@
     {
      "at": "2026-11-30T12:13:31+09:00",
      "hash": "882b73384e00d7fd5afe7a9568823ffcaedcfe7c75f2466a97fb98737b3b9223",
+     "title": "[정정공고]수원당수 1, 2단지 행복주택 입주자격완화 동호지정 입주자 모집[선계약/후검증]('26.11.18.)",
+     "status": "대체공고 있음"
+    },
+    {
+     "at": "2026-12-02T17:38:46+09:00",
+     "hash": "9fc8ec260e4009b84e542035067bc3cbab610c9e8c6bebd0a8e007766094094b",
      "title": "[정정공고]수원당수 1, 2단지 행복주택 입주자격완화 동호지정 입주자 모집[선계약/후검증]('26.11.18.)",
      "status": "대체공고 있음"
     }
@@ -4833,8 +4864,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-02T14:51:31+09:00",
-   "sourceTextSha256": "ba8b92e84d1f8cac62d708a5db9f1b090388fdd84ab346acc6acff033dee74cc",
+   "detailCheckedAt": "2026-12-02T17:38:16+09:00",
+   "sourceTextSha256": "2812f9c08367907d7816ac78b6ff897cb53e584691ce09110720c9f5753be3c0",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -5077,7 +5108,7 @@
     "title": "수원당수 1, 2단지 행복주택 입주자격완화 동호지정 입주자 모집[선계약/후검증]('26.11.18.)",
     "published": "2026-11-18",
     "postingEnd": "2026-12-02",
-    "status": "정정공고중",
+    "status": "접수마감",
     "region": "경기도",
     "type": "행복주택",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021108&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
@@ -5115,10 +5146,10 @@
    "end": "2026-12-02",
    "winnerDate": "2026-12-04",
    "supersededBy": "2015122300021149",
-   "detailCheckedAt": "2026-12-02T06:09:00+09:00",
-   "sourceTextSha256": "dd1d01670408986da5e5202a9487796ca08fd36d04406b193becad9f2e929c08",
+   "detailCheckedAt": "2026-12-02T17:38:44+09:00",
+   "sourceTextSha256": "28e61cb131837013722595809dbfc826a059044d301862dfc8010d2af2912fde",
    "reviewRequired": true,
-   "hash": "fcc9e5812b72d615efce8ea74ef42bb8bfc86187194f3361540cab205549e047",
+   "hash": "864feba62a63aa1f09578eddc04a110970554276842061ac3bfbaee3692f5982",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -5149,6 +5180,12 @@
      "hash": "fcc9e5812b72d615efce8ea74ef42bb8bfc86187194f3361540cab205549e047",
      "title": "수원당수 1, 2단지 행복주택 입주자격완화 동호지정 입주자 모집[선계약/후검증]('26.11.18.)",
      "status": "대체공고 있음"
+    },
+    {
+     "at": "2026-12-02T17:38:46+09:00",
+     "hash": "864feba62a63aa1f09578eddc04a110970554276842061ac3bfbaee3692f5982",
+     "title": "수원당수 1, 2단지 행복주택 입주자격완화 동호지정 입주자 모집[선계약/후검증]('26.11.18.)",
+     "status": "대체공고 있음"
     }
    ]
   },
@@ -5165,12 +5202,12 @@
     "title": "[정정공고][정정공고] 아산 · 천안지역 국민임대주택 자격완화 예비입주자 모집(2026.11.16.)",
     "published": "2026-11-18",
     "postingEnd": "2026-12-02",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "충청남도",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021115&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "[정정공고][정정공고] 아산 · 천안지역 국민임대주택 자격완화 예비입주자 모집(2026.11.16.)",
    "units": [
     {
@@ -5498,10 +5535,10 @@
    "end": "2026-12-02",
    "documentResult": "2026-12-29",
    "winnerDate": "2027-02-23",
-   "detailCheckedAt": "2026-12-02T04:01:19+09:00",
-   "sourceTextSha256": "8deb10dbcc200b4a72d2fab54992af021ac6808f4e6d5a6365c15dd5039ae8ab",
+   "detailCheckedAt": "2026-12-02T17:38:38+09:00",
+   "sourceTextSha256": "1c85ca085c378933d94325d64864493147fe11ad5dea886d82f924025b9a8ec6",
    "reviewRequired": true,
-   "hash": "8d3d6fedbb9db6761dd1bce9f930ad156e39560e402112e064150af5d8b72b9c",
+   "hash": "3a32b80c78718631ff96624162752ed35a14afa83b8ec7ecb5408b1c5e21f627",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -5526,6 +5563,12 @@
      "hash": "8d3d6fedbb9db6761dd1bce9f930ad156e39560e402112e064150af5d8b72b9c",
      "title": "[정정공고][정정공고] 아산 · 천안지역 국민임대주택 자격완화 예비입주자 모집(2026.11.16.)",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-02T17:38:46+09:00",
+     "hash": "3a32b80c78718631ff96624162752ed35a14afa83b8ec7ecb5408b1c5e21f627",
+     "title": "[정정공고][정정공고] 아산 · 천안지역 국민임대주택 자격완화 예비입주자 모집(2026.11.16.)",
+     "status": "접수마감"
     }
    ]
   },
@@ -5736,7 +5779,7 @@
     "title": "[정정공고]양산시 국민임대주택 예비입주자 완화 모집('26.11.16)_소득, 자산, 무주택 요건 완화 / 계약금 인하",
     "published": "2026-11-18",
     "postingEnd": "2026-12-02",
-    "status": "정정공고중",
+    "status": "접수마감",
     "region": "경상남도",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021110&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
@@ -5759,10 +5802,10 @@
    "documentResult": "2026-12-24",
    "winnerDate": "2027-02-26",
    "supersededBy": "2015122300021148",
-   "detailCheckedAt": "2026-12-02T04:01:25+09:00",
-   "sourceTextSha256": "ce6915c6d162557bf037b78fdeccbcc4551f9883328cb52c2f7925d821b596eb",
+   "detailCheckedAt": "2026-12-02T17:38:41+09:00",
+   "sourceTextSha256": "f3751bf3299900138bedd41ba63e5b167bf28343e943e44c29b879d5fd61df93",
    "reviewRequired": true,
-   "hash": "f90b037ea7c67f88842bba001bff22e1a20cff6d2c2499de52bb1299bae67667",
+   "hash": "ec70cf60a6a2a0164e5fe9d29e79fc53db76922265893ce2bc2195c8f14d1866",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -5791,6 +5834,12 @@
     {
      "at": "2026-11-30T12:17:56+09:00",
      "hash": "f90b037ea7c67f88842bba001bff22e1a20cff6d2c2499de52bb1299bae67667",
+     "title": "[정정공고]양산시 국민임대주택 예비입주자 완화 모집('26.11.16)_소득, 자산, 무주택 요건 완화 / 계약금 인하",
+     "status": "대체공고 있음"
+    },
+    {
+     "at": "2026-12-02T17:38:46+09:00",
+     "hash": "ec70cf60a6a2a0164e5fe9d29e79fc53db76922265893ce2bc2195c8f14d1866",
      "title": "[정정공고]양산시 국민임대주택 예비입주자 완화 모집('26.11.16)_소득, 자산, 무주택 요건 완화 / 계약금 인하",
      "status": "대체공고 있음"
     }
@@ -5973,12 +6022,12 @@
     "title": "[정정공고]부산광역시 국민임대주택 예비입주자 정례모집 공고(2026.11.16.)",
     "published": "2026-11-17",
     "postingEnd": "2026-12-02",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "부산광역시",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021100&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "[정정공고]부산광역시 국민임대주택 예비입주자 정례모집 공고(2026.11.16.)",
    "units": [
     {
@@ -6138,10 +6187,10 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-02T06:09:08+09:00",
-   "sourceTextSha256": "83786938d1a32465933e78966ffb3907753b5b53a9cae6d577d719911d5c11e8",
+   "detailCheckedAt": "2026-12-02T17:38:46+09:00",
+   "sourceTextSha256": "aabf05547706464d21a96fa561f4eb26ca517cee2b43660c007d1f6f0f19c809",
    "reviewRequired": true,
-   "hash": "8fb03d3f2c4a0831b7ae3ed2fac43eab53643b0220daef4f3f554fe458325d89",
+   "hash": "613354b4085e5339dd119c45c02687d769ba890bbc2b12ee1fa93ed79f5729b3",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -6166,6 +6215,12 @@
      "hash": "8fb03d3f2c4a0831b7ae3ed2fac43eab53643b0220daef4f3f554fe458325d89",
      "title": "[정정공고]부산광역시 국민임대주택 예비입주자 정례모집 공고(2026.11.16.)",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-02T17:38:46+09:00",
+     "hash": "613354b4085e5339dd119c45c02687d769ba890bbc2b12ee1fa93ed79f5729b3",
+     "title": "[정정공고]부산광역시 국민임대주택 예비입주자 정례모집 공고(2026.11.16.)",
+     "status": "접수마감"
     }
    ]
   },
@@ -6577,42 +6632,48 @@
    "id": "2015122300021069",
    "agency": "LH",
    "type": "국민임대",
+   "title": "양산시 국민임대주택 예비입주자 완화 모집('26.11.16)_소득, 자산, 무주택 요건 완화 / 계약금 인하",
    "region": "경상남도",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021069&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "published": "2026-11-16",
    "postingEnd": "2026-12-02",
+   "status": "접수마감",
+   "start": null,
+   "end": null,
+   "units": [],
+   "attachments": [],
    "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "lastVerifiedDetail": {
+    "detailCheckedAt": "2026-12-02T07:53:54+09:00",
+    "title": "양산시 국민임대주택 예비입주자 완화 모집('26.11.16)_소득, 자산, 무주택 요건 완화 / 계약금 인하",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021069&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+    "status": "대체공고 있음",
+    "units": [],
+    "attachments": [
+     {
+      "title": "양산시국민임대예비입주자완화모집(26.11.16).hwpx",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69416179"
+     },
+     {
+      "title": "양산시국민임대예비입주자완화모집(26.11.16).pdf",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69416180"
+     }
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-02",
+    "hash": "52778fb6f737f8918d3ae78c9482f475d59fba0127e7800d770452250a6eb18c"
+   },
+   "detailStale": true,
    "listFields": {
     "title": "양산시 국민임대주택 예비입주자 완화 모집('26.11.16)_소득, 자산, 무주택 요건 완화 / 계약금 인하",
     "published": "2026-11-16",
     "postingEnd": "2026-12-02",
-    "status": "정정공고중",
+    "status": "접수마감",
     "region": "경상남도",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021069&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "대체공고 있음",
-   "title": "양산시 국민임대주택 예비입주자 완화 모집('26.11.16)_소득, 자산, 무주택 요건 완화 / 계약금 인하",
-   "units": [],
-   "attachments": [
-    {
-     "title": "양산시국민임대예비입주자완화모집(26.11.16).hwpx",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69416179"
-    },
-    {
-     "title": "양산시국민임대예비입주자완화모집(26.11.16).pdf",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69416180"
-    }
-   ],
-   "start": "2026-12-01",
-   "end": "2026-12-02",
-   "documentResult": "2026-12-24",
-   "winnerDate": "2027-02-26",
-   "supersededBy": "2015122300021148",
-   "detailCheckedAt": "2026-12-02T07:53:54+09:00",
-   "sourceTextSha256": "6fc95ae7130cba85582725cad8c0d639fbc3f68448510ae8ee14c7be74e65591",
-   "reviewRequired": true,
-   "hash": "52778fb6f737f8918d3ae78c9482f475d59fba0127e7800d770452250a6eb18c",
+   "hash": "4bd9ce8820ab8f43d3adf5546e8cdae677fb442ba1a04dc1408badadfffdb9ea",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -6643,6 +6704,12 @@
      "hash": "52778fb6f737f8918d3ae78c9482f475d59fba0127e7800d770452250a6eb18c",
      "title": "양산시 국민임대주택 예비입주자 완화 모집('26.11.16)_소득, 자산, 무주택 요건 완화 / 계약금 인하",
      "status": "대체공고 있음"
+    },
+    {
+     "at": "2026-12-02T17:38:46+09:00",
+     "hash": "4bd9ce8820ab8f43d3adf5546e8cdae677fb442ba1a04dc1408badadfffdb9ea",
+     "title": "양산시 국민임대주택 예비입주자 완화 모집('26.11.16)_소득, 자산, 무주택 요건 완화 / 계약금 인하",
+     "status": "접수마감"
     }
    ]
   },
@@ -6650,42 +6717,48 @@
    "id": "2015122300021094",
    "agency": "LH",
    "type": "국민임대",
+   "title": "[정정공고]양산시 국민임대주택 예비입주자 완화 모집('26.11.16)_소득, 자산, 무주택 요건 완화 / 계약금 인하",
    "region": "경상남도",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021094&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "published": "2026-11-16",
    "postingEnd": "2026-12-02",
+   "status": "접수마감",
+   "start": null,
+   "end": null,
+   "units": [],
+   "attachments": [],
    "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "lastVerifiedDetail": {
+    "detailCheckedAt": "2026-12-02T06:09:14+09:00",
+    "title": "[정정공고]양산시 국민임대주택 예비입주자 완화 모집('26.11.16)_소득, 자산, 무주택 요건 완화 / 계약금 인하",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021094&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+    "status": "대체공고 있음",
+    "units": [],
+    "attachments": [
+     {
+      "title": "양산시국민임대예비입주자완화모집(26.11.16).hwpx",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69442219"
+     },
+     {
+      "title": "양산시국민임대예비입주자완화모집(26.11.16).pdf",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69442221"
+     }
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-02",
+    "hash": "36d74b19c8957d8d629681a8bcfe6c73290702138757887a6bcdfe2e4b40fa7c"
+   },
+   "detailStale": true,
    "listFields": {
     "title": "[정정공고]양산시 국민임대주택 예비입주자 완화 모집('26.11.16)_소득, 자산, 무주택 요건 완화 / 계약금 인하",
     "published": "2026-11-16",
     "postingEnd": "2026-12-02",
-    "status": "정정공고중",
+    "status": "접수마감",
     "region": "경상남도",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021094&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "대체공고 있음",
-   "title": "[정정공고]양산시 국민임대주택 예비입주자 완화 모집('26.11.16)_소득, 자산, 무주택 요건 완화 / 계약금 인하",
-   "units": [],
-   "attachments": [
-    {
-     "title": "양산시국민임대예비입주자완화모집(26.11.16).hwpx",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69442219"
-    },
-    {
-     "title": "양산시국민임대예비입주자완화모집(26.11.16).pdf",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69442221"
-    }
-   ],
-   "start": "2026-12-01",
-   "end": "2026-12-02",
-   "documentResult": "2026-12-24",
-   "winnerDate": "2027-02-26",
-   "supersededBy": "2015122300021148",
-   "detailCheckedAt": "2026-12-02T06:09:14+09:00",
-   "sourceTextSha256": "c542562665090f9de04352218d7d6840224298e7dbc821e940dc0f66ec665012",
-   "reviewRequired": true,
-   "hash": "36d74b19c8957d8d629681a8bcfe6c73290702138757887a6bcdfe2e4b40fa7c",
+   "hash": "1d14390a12b3383f9dffdf3fe55601d94c8313736ef1e033d969365f8d610cb8",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -6716,6 +6789,12 @@
      "hash": "36d74b19c8957d8d629681a8bcfe6c73290702138757887a6bcdfe2e4b40fa7c",
      "title": "[정정공고]양산시 국민임대주택 예비입주자 완화 모집('26.11.16)_소득, 자산, 무주택 요건 완화 / 계약금 인하",
      "status": "대체공고 있음"
+    },
+    {
+     "at": "2026-12-02T17:38:46+09:00",
+     "hash": "1d14390a12b3383f9dffdf3fe55601d94c8313736ef1e033d969365f8d610cb8",
+     "title": "[정정공고]양산시 국민임대주택 예비입주자 완화 모집('26.11.16)_소득, 자산, 무주택 요건 완화 / 계약금 인하",
+     "status": "접수마감"
     }
    ]
   },
@@ -7094,12 +7173,12 @@
     "title": "김해시 지역 국민임대주택 예비입주자 모집(2026.11.16.공고)",
     "published": "2026-11-16",
     "postingEnd": "2026-12-02",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "경상남도",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021034&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "김해시 지역 국민임대주택 예비입주자 모집(2026.11.16.공고)",
    "units": [
     {
@@ -7218,10 +7297,10 @@
    "end": "2026-12-02",
    "documentResult": "2026-12-15",
    "winnerDate": "2027-03-11",
-   "detailCheckedAt": "2026-12-01T13:14:14+09:00",
-   "sourceTextSha256": "152a2fde0419de42ff17e70683a9fc271916bc8da588d010a6aa9e9dae64f91c",
+   "detailCheckedAt": "2026-12-02T17:38:27+09:00",
+   "sourceTextSha256": "443e2328a201ab624e668a0270de1aa13fe83f98e23935bb1e8c0c3d72ca4139",
    "reviewRequired": true,
-   "hash": "44f2d0ee01a728e5105004247140162b78ef1a1be2f517168dbc3bf478952e19",
+   "hash": "43cfd3c455dfeec2212cad1191bd21be6b821162917454eb6f92c1c0bc7b0ab6",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -7258,6 +7337,12 @@
      "hash": "44f2d0ee01a728e5105004247140162b78ef1a1be2f517168dbc3bf478952e19",
      "title": "김해시 지역 국민임대주택 예비입주자 모집(2026.11.16.공고)",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-02T17:38:46+09:00",
+     "hash": "43cfd3c455dfeec2212cad1191bd21be6b821162917454eb6f92c1c0bc7b0ab6",
+     "title": "김해시 지역 국민임대주택 예비입주자 모집(2026.11.16.공고)",
+     "status": "접수마감"
     }
    ]
   },
@@ -8284,46 +8369,52 @@
    "id": "2015122300021048",
    "agency": "LH",
    "type": "국민임대",
+   "title": "아산 · 천안지역 국민임대주택 자격완화 예비입주자 모집(2026.11.16.)",
    "region": "충청남도",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021048&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "published": "2026-11-16",
    "postingEnd": "2026-12-02",
+   "status": "접수마감",
+   "start": null,
+   "end": null,
+   "units": [],
+   "attachments": [],
    "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "lastVerifiedDetail": {
+    "detailCheckedAt": "2026-12-02T14:51:48+09:00",
+    "title": "아산 · 천안지역 국민임대주택 자격완화 예비입주자 모집(2026.11.16.)",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021048&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+    "status": "대체공고 있음",
+    "units": [],
+    "attachments": [
+     {
+      "title": "게시용_아산,천안지역국민임대주택입주자격완화예비입주자모집공고(2026.11.16).hwpx",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69386356"
+     },
+     {
+      "title": "게시용_아산,천안지역국민임대주택입주자격완화예비입주자모집공고(2026.11.16).pdf",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69386349"
+     },
+     {
+      "title": "게시용_현장작성용공급신청서(2026.11.16공고).pdf",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69386368"
+     }
+    ],
+    "start": "2026-11-30",
+    "end": "2026-12-02",
+    "hash": "623f0ed1f19e2d25f1b2bfa6072397b548f8ddb61cd5818e8b97c44d87eeeb66"
+   },
+   "detailStale": true,
    "listFields": {
     "title": "아산 · 천안지역 국민임대주택 자격완화 예비입주자 모집(2026.11.16.)",
     "published": "2026-11-16",
     "postingEnd": "2026-12-02",
-    "status": "정정공고중",
+    "status": "접수마감",
     "region": "충청남도",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021048&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "대체공고 있음",
-   "title": "아산 · 천안지역 국민임대주택 자격완화 예비입주자 모집(2026.11.16.)",
-   "units": [],
-   "attachments": [
-    {
-     "title": "게시용_아산,천안지역국민임대주택입주자격완화예비입주자모집공고(2026.11.16).hwpx",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69386356"
-    },
-    {
-     "title": "게시용_아산,천안지역국민임대주택입주자격완화예비입주자모집공고(2026.11.16).pdf",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69386349"
-    },
-    {
-     "title": "게시용_현장작성용공급신청서(2026.11.16공고).pdf",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69386368"
-    }
-   ],
-   "start": "2026-11-30",
-   "end": "2026-12-02",
-   "documentResult": "2026-12-29",
-   "winnerDate": "2027-02-23",
-   "supersededBy": "2015122300021115",
-   "detailCheckedAt": "2026-12-02T14:51:48+09:00",
-   "sourceTextSha256": "47c00cc61911b402fcf7a1d89489519e450ad35e8583c45df6a5233bb52768a3",
-   "reviewRequired": true,
-   "hash": "623f0ed1f19e2d25f1b2bfa6072397b548f8ddb61cd5818e8b97c44d87eeeb66",
+   "hash": "06b49cc3fae4935576f27661c4d33db5f94f8d44dbc3552689dfdbec0ae063ba",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -8354,6 +8445,12 @@
      "hash": "623f0ed1f19e2d25f1b2bfa6072397b548f8ddb61cd5818e8b97c44d87eeeb66",
      "title": "아산 · 천안지역 국민임대주택 자격완화 예비입주자 모집(2026.11.16.)",
      "status": "대체공고 있음"
+    },
+    {
+     "at": "2026-12-02T17:38:46+09:00",
+     "hash": "06b49cc3fae4935576f27661c4d33db5f94f8d44dbc3552689dfdbec0ae063ba",
+     "title": "아산 · 천안지역 국민임대주택 자격완화 예비입주자 모집(2026.11.16.)",
+     "status": "접수마감"
     }
    ]
   },
@@ -8898,63 +8995,70 @@
    "id": "2015122300021039",
    "agency": "LH",
    "type": "국민임대",
+   "title": "영광도동 국민임대주택 예비입주자 모집(2026.11.16. 공고)",
    "region": "전남광주통합특별시",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021039&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "published": "2026-11-16",
    "postingEnd": "2026-12-03",
+   "status": "접수마감",
+   "start": null,
+   "end": null,
+   "units": [],
+   "attachments": [],
    "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "lastVerifiedDetail": {
+    "detailCheckedAt": "2026-12-02T12:30:08+09:00",
+    "title": "영광도동 국민임대주택 예비입주자 모집(2026.11.16. 공고)",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021039&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+    "status": "접수중",
+    "units": [
+     {
+      "complex": "영광도동 국민임대",
+      "address": "전남광주통합특별시 영광군 영광읍 물무로 227 영광도동휴먼시아",
+      "lat": 35.2698471,
+      "lng": 126.5153986,
+      "name": "영광도동 국민임대 46",
+      "unitType": "46",
+      "group": null,
+      "area": 46.53,
+      "floorplan": null,
+      "deposit": null,
+      "rent": null,
+      "count": null,
+      "reserve": null,
+      "combinedCount": 20,
+      "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021039&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+     }
+    ],
+    "attachments": [
+     {
+      "title": "(`26.11.16.)전남광주통합특별시(영광도동)국민임대주택예비입주자모집공고문(최종).hwpx",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69439768"
+     },
+     {
+      "title": "(`26.11.16.)전남광주통합특별시(영광도동)국민임대주택예비입주자모집공고문(최종).pdf",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69439761"
+     },
+     {
+      "title": "(요약)261116영광도동국민임대주택예비입주자모집공고.hwpx",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69387648"
+     }
+    ],
+    "start": "2026-12-02",
+    "end": "2026-12-03",
+    "hash": "b8c11c98172d13e1abec81115579d4dfb9296b09e310b45ba1aa6f806dbca5ba"
+   },
+   "detailStale": true,
    "listFields": {
     "title": "영광도동 국민임대주택 예비입주자 모집(2026.11.16. 공고)",
     "published": "2026-11-16",
     "postingEnd": "2026-12-03",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "전남광주통합특별시",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021039&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "접수중",
-   "title": "영광도동 국민임대주택 예비입주자 모집(2026.11.16. 공고)",
-   "units": [
-    {
-     "complex": "영광도동 국민임대",
-     "address": "전남광주통합특별시 영광군 영광읍 물무로 227 영광도동휴먼시아",
-     "lat": 35.2698471,
-     "lng": 126.5153986,
-     "name": "영광도동 국민임대 46",
-     "unitType": "46",
-     "group": null,
-     "area": 46.53,
-     "floorplan": null,
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 20,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021039&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-    }
-   ],
-   "attachments": [
-    {
-     "title": "(`26.11.16.)전남광주통합특별시(영광도동)국민임대주택예비입주자모집공고문(최종).hwpx",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69439768"
-    },
-    {
-     "title": "(`26.11.16.)전남광주통합특별시(영광도동)국민임대주택예비입주자모집공고문(최종).pdf",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69439761"
-    },
-    {
-     "title": "(요약)261116영광도동국민임대주택예비입주자모집공고.hwpx",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69387648"
-    }
-   ],
-   "start": "2026-12-02",
-   "end": "2026-12-03",
-   "documentResult": "2026-12-17",
-   "winnerDate": "2027-03-31",
-   "detailCheckedAt": "2026-12-02T12:30:08+09:00",
-   "sourceTextSha256": "b345fcc3bf8c62823e98aded1fa903fac44eb58c302b5c405dc07481f0675a3c",
-   "reviewRequired": true,
-   "hash": "b8c11c98172d13e1abec81115579d4dfb9296b09e310b45ba1aa6f806dbca5ba",
+   "hash": "28c3022d250bb5db38f1794b90d3a422550e16a77f59ea07e7c40c2c8e49c8da",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -8985,6 +9089,12 @@
      "hash": "b8c11c98172d13e1abec81115579d4dfb9296b09e310b45ba1aa6f806dbca5ba",
      "title": "영광도동 국민임대주택 예비입주자 모집(2026.11.16. 공고)",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-02T17:38:46+09:00",
+     "hash": "28c3022d250bb5db38f1794b90d3a422550e16a77f59ea07e7c40c2c8e49c8da",
+     "title": "영광도동 국민임대주택 예비입주자 모집(2026.11.16. 공고)",
+     "status": "접수마감"
     }
    ]
   },
@@ -9482,63 +9592,70 @@
    "id": "2015122300021042",
    "agency": "LH",
    "type": "국민임대",
+   "title": "강원고성군 국민임대주택 예비입주자 모집",
    "region": "강원특별자치도",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021042&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "published": "2026-11-16",
    "postingEnd": "2026-12-02",
+   "status": "접수마감",
+   "start": null,
+   "end": null,
+   "units": [],
+   "attachments": [],
    "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "lastVerifiedDetail": {
+    "detailCheckedAt": "2026-12-02T14:52:03+09:00",
+    "title": "강원고성군 국민임대주택 예비입주자 모집",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021042&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+    "status": "접수중",
+    "units": [
+     {
+      "complex": "강원고성 마을정비형 임대주택(국민임대)",
+      "address": "강원특별자치도 고성군 거진읍 거탄진로 50-5",
+      "lat": 38.439556,
+      "lng": 128.4530722,
+      "name": "강원고성 마을정비형 임대주택(국민임대) 29A",
+      "unitType": "29A",
+      "group": null,
+      "area": 29.73,
+      "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=54505393",
+      "deposit": null,
+      "rent": null,
+      "count": null,
+      "reserve": null,
+      "combinedCount": 10,
+      "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021042&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+     }
+    ],
+    "attachments": [
+     {
+      "title": "261116_고성군국민임대주택예비입주자모집공고문(안).hwpx",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69365059"
+     },
+     {
+      "title": "261116_고성군국민임대주택예비입주자모집공고문(안).pdf",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69365064"
+     },
+     {
+      "title": "국민임대신청서류양식.zip",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69370366"
+     }
+    ],
+    "start": "2026-11-30",
+    "end": "2026-12-02",
+    "hash": "ef06729ebda0321d9fb367bb6908efe6be0eb4737ff04c9ed5246aefb203c32c"
+   },
+   "detailStale": true,
    "listFields": {
     "title": "강원고성군 국민임대주택 예비입주자 모집",
     "published": "2026-11-16",
     "postingEnd": "2026-12-02",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "강원특별자치도",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021042&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "접수중",
-   "title": "강원고성군 국민임대주택 예비입주자 모집",
-   "units": [
-    {
-     "complex": "강원고성 마을정비형 임대주택(국민임대)",
-     "address": "강원특별자치도 고성군 거진읍 거탄진로 50-5",
-     "lat": 38.439556,
-     "lng": 128.4530722,
-     "name": "강원고성 마을정비형 임대주택(국민임대) 29A",
-     "unitType": "29A",
-     "group": null,
-     "area": 29.73,
-     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=54505393",
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 10,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021042&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-    }
-   ],
-   "attachments": [
-    {
-     "title": "261116_고성군국민임대주택예비입주자모집공고문(안).hwpx",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69365059"
-    },
-    {
-     "title": "261116_고성군국민임대주택예비입주자모집공고문(안).pdf",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69365064"
-    },
-    {
-     "title": "국민임대신청서류양식.zip",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69370366"
-    }
-   ],
-   "start": "2026-11-30",
-   "end": "2026-12-02",
-   "documentResult": "2026-12-15",
-   "winnerDate": "2027-03-16",
-   "detailCheckedAt": "2026-12-02T14:52:03+09:00",
-   "sourceTextSha256": "3caaa147d3ae3ef4c925a96d5a8c0959f450202f4ff53f2f8f4df17f48dc2c6c",
-   "reviewRequired": true,
-   "hash": "ef06729ebda0321d9fb367bb6908efe6be0eb4737ff04c9ed5246aefb203c32c",
+   "hash": "5977f204d1061da1748119eca115d703e9b24bbf64b040d1bca591e98164c567",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -9563,6 +9680,12 @@
      "hash": "ef06729ebda0321d9fb367bb6908efe6be0eb4737ff04c9ed5246aefb203c32c",
      "title": "강원고성군 국민임대주택 예비입주자 모집",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-02T17:38:46+09:00",
+     "hash": "5977f204d1061da1748119eca115d703e9b24bbf64b040d1bca591e98164c567",
+     "title": "강원고성군 국민임대주택 예비입주자 모집",
+     "status": "접수마감"
     }
    ]
   },
@@ -9957,116 +10080,125 @@
    "id": "2015122300021044",
    "agency": "LH",
    "type": "국민임대",
+   "title": "영암,해남지역 국민임대주택 예비입주자 모집(2026.11.16.)",
    "region": "전남광주통합특별시",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021044&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "published": "2026-11-16",
    "postingEnd": "2026-12-02",
+   "status": "접수마감",
+   "start": null,
+   "end": null,
+   "units": [],
+   "attachments": [],
    "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "lastVerifiedDetail": {
+    "detailCheckedAt": "2026-12-02T14:51:55+09:00",
+    "title": "영암,해남지역 국민임대주택 예비입주자 모집(2026.11.16.)",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021044&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+    "status": "접수중",
+    "units": [
+     {
+      "complex": "영암용앙2",
+      "address": "전남광주통합특별시 영암군 삼호읍 삼호중앙로 222(영암용앙2휴먼시아, 201동)",
+      "lat": 34.7451471,
+      "lng": 126.4752906,
+      "name": "영암용앙2 36",
+      "unitType": "36",
+      "group": null,
+      "area": 36.52,
+      "floorplan": null,
+      "deposit": null,
+      "rent": null,
+      "count": null,
+      "reserve": null,
+      "combinedCount": 60,
+      "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021044&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+     },
+     {
+      "complex": "해남해리2 국민임대",
+      "address": "전남광주통합특별시 해남군 해남읍 교육청길 87-24",
+      "lat": 34.5668502,
+      "lng": 126.609732,
+      "name": "해남해리2 국민임대 29A",
+      "unitType": "29A",
+      "group": null,
+      "area": 29.71,
+      "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=57762418",
+      "deposit": null,
+      "rent": null,
+      "count": null,
+      "reserve": null,
+      "combinedCount": 30,
+      "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021044&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+     },
+     {
+      "complex": "영암용앙1 국민임대주택",
+      "address": "전남광주통합특별시 영암군 삼호읍 삼호중앙로 214(용앙휴먼시아)",
+      "lat": 34.7445593,
+      "lng": 126.4738897,
+      "name": "영암용앙1 국민임대주택 36",
+      "unitType": "36",
+      "group": null,
+      "area": 36.52,
+      "floorplan": null,
+      "deposit": null,
+      "rent": null,
+      "count": null,
+      "reserve": null,
+      "combinedCount": 50,
+      "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021044&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+     },
+     {
+      "complex": "영암용앙1 국민임대주택",
+      "address": "전남광주통합특별시 영암군 삼호읍 삼호중앙로 214(용앙휴먼시아)",
+      "lat": 34.7445593,
+      "lng": 126.4738897,
+      "name": "영암용앙1 국민임대주택 46",
+      "unitType": "46",
+      "group": null,
+      "area": 46.56,
+      "floorplan": null,
+      "deposit": null,
+      "rent": null,
+      "count": null,
+      "reserve": null,
+      "combinedCount": 30,
+      "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021044&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+     }
+    ],
+    "attachments": [
+     {
+      "title": "(261116)영암용앙1국민임대예비입주자표준모집공고문.hwpx",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69371367"
+     },
+     {
+      "title": "(261116)영암용앙1국민임대예비입주자표준모집공고문.pdf",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69371368"
+     },
+     {
+      "title": "영암,해남지역_국민임대_예비입주자_모집공고문(20261116공고).hwpx",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69412068"
+     },
+     {
+      "title": "영암,해남지역_국민임대_예비입주자_모집공고문(20261116공고).pdf",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69412069"
+     }
+    ],
+    "start": null,
+    "end": null,
+    "hash": "f4c08d73fd7efcfe4a05e15bb3b8aab244d59daf8aa324a223e0fec5765a0807"
+   },
+   "detailStale": true,
    "listFields": {
     "title": "영암,해남지역 국민임대주택 예비입주자 모집(2026.11.16.)",
     "published": "2026-11-16",
     "postingEnd": "2026-12-02",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "전남광주통합특별시",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021044&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "접수중",
-   "title": "영암,해남지역 국민임대주택 예비입주자 모집(2026.11.16.)",
-   "units": [
-    {
-     "complex": "영암용앙2",
-     "address": "전남광주통합특별시 영암군 삼호읍 삼호중앙로 222(영암용앙2휴먼시아, 201동)",
-     "lat": 34.7451471,
-     "lng": 126.4752906,
-     "name": "영암용앙2 36",
-     "unitType": "36",
-     "group": null,
-     "area": 36.52,
-     "floorplan": null,
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 60,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021044&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-    },
-    {
-     "complex": "해남해리2 국민임대",
-     "address": "전남광주통합특별시 해남군 해남읍 교육청길 87-24",
-     "lat": 34.5668502,
-     "lng": 126.609732,
-     "name": "해남해리2 국민임대 29A",
-     "unitType": "29A",
-     "group": null,
-     "area": 29.71,
-     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=57762418",
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 30,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021044&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-    },
-    {
-     "complex": "영암용앙1 국민임대주택",
-     "address": "전남광주통합특별시 영암군 삼호읍 삼호중앙로 214(용앙휴먼시아)",
-     "lat": 34.7445593,
-     "lng": 126.4738897,
-     "name": "영암용앙1 국민임대주택 36",
-     "unitType": "36",
-     "group": null,
-     "area": 36.52,
-     "floorplan": null,
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 50,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021044&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-    },
-    {
-     "complex": "영암용앙1 국민임대주택",
-     "address": "전남광주통합특별시 영암군 삼호읍 삼호중앙로 214(용앙휴먼시아)",
-     "lat": 34.7445593,
-     "lng": 126.4738897,
-     "name": "영암용앙1 국민임대주택 46",
-     "unitType": "46",
-     "group": null,
-     "area": 46.56,
-     "floorplan": null,
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 30,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021044&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-    }
-   ],
-   "attachments": [
-    {
-     "title": "(261116)영암용앙1국민임대예비입주자표준모집공고문.hwpx",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69371367"
-    },
-    {
-     "title": "(261116)영암용앙1국민임대예비입주자표준모집공고문.pdf",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69371368"
-    },
-    {
-     "title": "영암,해남지역_국민임대_예비입주자_모집공고문(20261116공고).hwpx",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69412068"
-    },
-    {
-     "title": "영암,해남지역_국민임대_예비입주자_모집공고문(20261116공고).pdf",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69412069"
-    }
-   ],
-   "start": null,
-   "end": null,
-   "detailCheckedAt": "2026-12-02T14:51:55+09:00",
-   "sourceTextSha256": "14010deef32bc33e19ce472e0018a654b490c96457d6d374996d42b9543a01b7",
-   "reviewRequired": true,
-   "hash": "f4c08d73fd7efcfe4a05e15bb3b8aab244d59daf8aa324a223e0fec5765a0807",
+   "hash": "d2f7af92aebd78834287da057d9516d85aa1db2c1b4bb63169334fd568a69e52",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -10091,6 +10223,12 @@
      "hash": "f4c08d73fd7efcfe4a05e15bb3b8aab244d59daf8aa324a223e0fec5765a0807",
      "title": "영암,해남지역 국민임대주택 예비입주자 모집(2026.11.16.)",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-02T17:38:46+09:00",
+     "hash": "d2f7af92aebd78834287da057d9516d85aa1db2c1b4bb63169334fd568a69e52",
+     "title": "영암,해남지역 국민임대주택 예비입주자 모집(2026.11.16.)",
+     "status": "접수마감"
     }
    ]
   },
@@ -10212,12 +10350,12 @@
     "title": "원주시지역 국민임대주택 예비입주자 모집",
     "published": "2026-11-16",
     "postingEnd": "2026-12-02",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "강원특별자치도",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021053&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "원주시지역 국민임대주택 예비입주자 모집",
    "units": [
     {
@@ -10337,10 +10475,10 @@
    "end": "2026-12-02",
    "documentResult": "2026-12-15",
    "winnerDate": "2027-03-16",
-   "detailCheckedAt": "2026-12-01T11:00:14+09:00",
-   "sourceTextSha256": "e41e1217025011183cb6b9b0d52023a564f57fd396a6126a33aa37ca94c7bfdf",
+   "detailCheckedAt": "2026-12-02T17:38:25+09:00",
+   "sourceTextSha256": "5f4d4d4136200423d598a42d5db472e2d8ca7de01b03cbc4ff0941822b1c9145",
    "reviewRequired": true,
-   "hash": "a0cb985785375a79cd026d26e8fc6e87d0dde7a3fd7f16112bd2699eb55e0649",
+   "hash": "4e5b8d8fd8b5771cf512aa2bcd3dc6af7f012928d399cd1d20814082b200cd3d",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -10371,6 +10509,12 @@
      "hash": "a0cb985785375a79cd026d26e8fc6e87d0dde7a3fd7f16112bd2699eb55e0649",
      "title": "원주시지역 국민임대주택 예비입주자 모집",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-02T17:38:46+09:00",
+     "hash": "4e5b8d8fd8b5771cf512aa2bcd3dc6af7f012928d399cd1d20814082b200cd3d",
+     "title": "원주시지역 국민임대주택 예비입주자 모집",
+     "status": "접수마감"
     }
    ]
   },
@@ -11303,229 +11447,236 @@
    "id": "2015122300021090",
    "agency": "LH",
    "type": "국민임대",
+   "title": "음성군 국민임대 예비입주자 모집",
    "region": "충청북도",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021090&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "published": "2026-11-16",
    "postingEnd": "2026-12-02",
+   "status": "접수마감",
+   "start": null,
+   "end": null,
+   "units": [],
+   "attachments": [],
    "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "lastVerifiedDetail": {
+    "detailCheckedAt": "2026-12-02T09:50:23+09:00",
+    "title": "음성군 국민임대 예비입주자 모집",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021090&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+    "status": "접수중",
+    "units": [
+     {
+      "complex": "음성감곡 휴먼시아 국민임대",
+      "address": "충청북도 음성군 감곡면 오향로 31(음성감곡휴먼시아)",
+      "lat": 37.1097449,
+      "lng": 127.6465044,
+      "name": "음성감곡 휴먼시아 국민임대 39㎡형",
+      "unitType": "39㎡형",
+      "group": null,
+      "area": 39.57,
+      "floorplan": null,
+      "deposit": null,
+      "rent": null,
+      "count": null,
+      "reserve": null,
+      "combinedCount": 50,
+      "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021090&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+     },
+     {
+      "complex": "음성삼성",
+      "address": "충청북도 음성군 삼성면 덕정로 29-7(음성삼성휴먼시아)",
+      "lat": 37.0195549,
+      "lng": 127.4943824,
+      "name": "음성삼성 36",
+      "unitType": "36",
+      "group": null,
+      "area": 36.55,
+      "floorplan": null,
+      "deposit": null,
+      "rent": null,
+      "count": null,
+      "reserve": null,
+      "combinedCount": 30,
+      "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021090&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+     },
+     {
+      "complex": "음성삼성",
+      "address": "충청북도 음성군 삼성면 덕정로 29-7(음성삼성휴먼시아)",
+      "lat": 37.0195549,
+      "lng": 127.4943824,
+      "name": "음성삼성 51",
+      "unitType": "51",
+      "group": null,
+      "area": 51.88,
+      "floorplan": null,
+      "deposit": null,
+      "rent": null,
+      "count": null,
+      "reserve": null,
+      "combinedCount": 20,
+      "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021090&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+     },
+     {
+      "complex": "음성금석A2 국민임대",
+      "address": "충청북도 음성군 금왕읍 금석택지길 34",
+      "lat": 36.990618,
+      "lng": 127.6052606,
+      "name": "음성금석A2 국민임대 29",
+      "unitType": "29",
+      "group": null,
+      "area": 29.25,
+      "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=44540484",
+      "deposit": null,
+      "rent": null,
+      "count": null,
+      "reserve": null,
+      "combinedCount": 30,
+      "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021090&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+     },
+     {
+      "complex": "음성금석A2 국민임대",
+      "address": "충청북도 음성군 금왕읍 금석택지길 34",
+      "lat": 36.990618,
+      "lng": 127.6052606,
+      "name": "음성금석A2 국민임대 29",
+      "unitType": "29",
+      "group": "주거약자",
+      "area": 29.23,
+      "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=44540484",
+      "deposit": null,
+      "rent": null,
+      "count": null,
+      "reserve": null,
+      "combinedCount": 10,
+      "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021090&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+     },
+     {
+      "complex": "음성금석 국민임대주택",
+      "address": "충청북도 음성군 금왕읍 대금로 1557-13(음성금석엘에이치아파트)",
+      "lat": 36.9916151,
+      "lng": 127.6024978,
+      "name": "음성금석 국민임대주택 33",
+      "unitType": "33",
+      "group": null,
+      "area": 33.48,
+      "floorplan": null,
+      "deposit": null,
+      "rent": null,
+      "count": null,
+      "reserve": null,
+      "combinedCount": 30,
+      "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021090&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+     },
+     {
+      "complex": "음성금석 국민임대주택",
+      "address": "충청북도 음성군 금왕읍 대금로 1557-13(음성금석엘에이치아파트)",
+      "lat": 36.9916151,
+      "lng": 127.6024978,
+      "name": "음성금석 국민임대주택 51",
+      "unitType": "51",
+      "group": null,
+      "area": 51.93,
+      "floorplan": null,
+      "deposit": null,
+      "rent": null,
+      "count": null,
+      "reserve": null,
+      "combinedCount": 30,
+      "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021090&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+     },
+     {
+      "complex": "음성맹동 국민임대주택",
+      "address": "충청북도 음성군 맹동면 대동로 26(음성맹동휴먼시아)",
+      "lat": 36.9289003,
+      "lng": 127.5645779,
+      "name": "음성맹동 국민임대주택 36",
+      "unitType": "36",
+      "group": null,
+      "area": 36.55,
+      "floorplan": null,
+      "deposit": null,
+      "rent": null,
+      "count": null,
+      "reserve": null,
+      "combinedCount": 20,
+      "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021090&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+     },
+     {
+      "complex": "음성맹동 국민임대주택",
+      "address": "충청북도 음성군 맹동면 대동로 26(음성맹동휴먼시아)",
+      "lat": 36.9289003,
+      "lng": 127.5645779,
+      "name": "음성맹동 국민임대주택 46",
+      "unitType": "46",
+      "group": null,
+      "area": 46.9,
+      "floorplan": null,
+      "deposit": null,
+      "rent": null,
+      "count": null,
+      "reserve": null,
+      "combinedCount": 20,
+      "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021090&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+     },
+     {
+      "complex": "충북혁신 A1블록",
+      "address": "충청북도 음성군 맹동면 이수로 31 (충북혁신 천년나무 1단지)",
+      "lat": 36.9158715,
+      "lng": 127.5451507,
+      "name": "충북혁신 A1블록 36",
+      "unitType": "36",
+      "group": null,
+      "area": 36.71,
+      "floorplan": null,
+      "deposit": null,
+      "rent": null,
+      "count": null,
+      "reserve": null,
+      "combinedCount": 100,
+      "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021090&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+     },
+     {
+      "complex": "충북혁신 A1블록",
+      "address": "충청북도 음성군 맹동면 이수로 31 (충북혁신 천년나무 1단지)",
+      "lat": 36.9158715,
+      "lng": 127.5451507,
+      "name": "충북혁신 A1블록 46",
+      "unitType": "46",
+      "group": null,
+      "area": 46.38,
+      "floorplan": null,
+      "deposit": null,
+      "rent": null,
+      "count": null,
+      "reserve": null,
+      "combinedCount": 100,
+      "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021090&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+     }
+    ],
+    "attachments": [
+     {
+      "title": "261116-음성군국민임대예비입주자모집공고문.hwpx",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69432917"
+     },
+     {
+      "title": "261116-음성군국민임대예비입주자모집공고문.pdf",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69432918"
+     }
+    ],
+    "start": "2026-12-02",
+    "end": "2026-12-02",
+    "hash": "e4e3343e548414f833f12d7c000e44cdadb8683c8bcfa905d9516eee2bdfc935"
+   },
+   "detailStale": true,
    "listFields": {
     "title": "음성군 국민임대 예비입주자 모집",
     "published": "2026-11-16",
     "postingEnd": "2026-12-02",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "충청북도",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021090&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "접수중",
-   "title": "음성군 국민임대 예비입주자 모집",
-   "units": [
-    {
-     "complex": "음성감곡 휴먼시아 국민임대",
-     "address": "충청북도 음성군 감곡면 오향로 31(음성감곡휴먼시아)",
-     "lat": 37.1097449,
-     "lng": 127.6465044,
-     "name": "음성감곡 휴먼시아 국민임대 39㎡형",
-     "unitType": "39㎡형",
-     "group": null,
-     "area": 39.57,
-     "floorplan": null,
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 50,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021090&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-    },
-    {
-     "complex": "음성삼성",
-     "address": "충청북도 음성군 삼성면 덕정로 29-7(음성삼성휴먼시아)",
-     "lat": 37.0195549,
-     "lng": 127.4943824,
-     "name": "음성삼성 36",
-     "unitType": "36",
-     "group": null,
-     "area": 36.55,
-     "floorplan": null,
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 30,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021090&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-    },
-    {
-     "complex": "음성삼성",
-     "address": "충청북도 음성군 삼성면 덕정로 29-7(음성삼성휴먼시아)",
-     "lat": 37.0195549,
-     "lng": 127.4943824,
-     "name": "음성삼성 51",
-     "unitType": "51",
-     "group": null,
-     "area": 51.88,
-     "floorplan": null,
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 20,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021090&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-    },
-    {
-     "complex": "음성금석A2 국민임대",
-     "address": "충청북도 음성군 금왕읍 금석택지길 34",
-     "lat": 36.990618,
-     "lng": 127.6052606,
-     "name": "음성금석A2 국민임대 29",
-     "unitType": "29",
-     "group": null,
-     "area": 29.25,
-     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=44540484",
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 30,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021090&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-    },
-    {
-     "complex": "음성금석A2 국민임대",
-     "address": "충청북도 음성군 금왕읍 금석택지길 34",
-     "lat": 36.990618,
-     "lng": 127.6052606,
-     "name": "음성금석A2 국민임대 29",
-     "unitType": "29",
-     "group": "주거약자",
-     "area": 29.23,
-     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=44540484",
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 10,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021090&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-    },
-    {
-     "complex": "음성금석 국민임대주택",
-     "address": "충청북도 음성군 금왕읍 대금로 1557-13(음성금석엘에이치아파트)",
-     "lat": 36.9916151,
-     "lng": 127.6024978,
-     "name": "음성금석 국민임대주택 33",
-     "unitType": "33",
-     "group": null,
-     "area": 33.48,
-     "floorplan": null,
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 30,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021090&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-    },
-    {
-     "complex": "음성금석 국민임대주택",
-     "address": "충청북도 음성군 금왕읍 대금로 1557-13(음성금석엘에이치아파트)",
-     "lat": 36.9916151,
-     "lng": 127.6024978,
-     "name": "음성금석 국민임대주택 51",
-     "unitType": "51",
-     "group": null,
-     "area": 51.93,
-     "floorplan": null,
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 30,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021090&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-    },
-    {
-     "complex": "음성맹동 국민임대주택",
-     "address": "충청북도 음성군 맹동면 대동로 26(음성맹동휴먼시아)",
-     "lat": 36.9289003,
-     "lng": 127.5645779,
-     "name": "음성맹동 국민임대주택 36",
-     "unitType": "36",
-     "group": null,
-     "area": 36.55,
-     "floorplan": null,
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 20,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021090&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-    },
-    {
-     "complex": "음성맹동 국민임대주택",
-     "address": "충청북도 음성군 맹동면 대동로 26(음성맹동휴먼시아)",
-     "lat": 36.9289003,
-     "lng": 127.5645779,
-     "name": "음성맹동 국민임대주택 46",
-     "unitType": "46",
-     "group": null,
-     "area": 46.9,
-     "floorplan": null,
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 20,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021090&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-    },
-    {
-     "complex": "충북혁신 A1블록",
-     "address": "충청북도 음성군 맹동면 이수로 31 (충북혁신 천년나무 1단지)",
-     "lat": 36.9158715,
-     "lng": 127.5451507,
-     "name": "충북혁신 A1블록 36",
-     "unitType": "36",
-     "group": null,
-     "area": 36.71,
-     "floorplan": null,
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 100,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021090&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-    },
-    {
-     "complex": "충북혁신 A1블록",
-     "address": "충청북도 음성군 맹동면 이수로 31 (충북혁신 천년나무 1단지)",
-     "lat": 36.9158715,
-     "lng": 127.5451507,
-     "name": "충북혁신 A1블록 46",
-     "unitType": "46",
-     "group": null,
-     "area": 46.38,
-     "floorplan": null,
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 100,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021090&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-    }
-   ],
-   "attachments": [
-    {
-     "title": "261116-음성군국민임대예비입주자모집공고문.hwpx",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69432917"
-    },
-    {
-     "title": "261116-음성군국민임대예비입주자모집공고문.pdf",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69432918"
-    }
-   ],
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "documentResult": "2026-12-23",
-   "winnerDate": "2027-03-26",
-   "detailCheckedAt": "2026-12-02T09:50:23+09:00",
-   "sourceTextSha256": "c66d76d4d5c20019d8ab69c8d498a23ba8439e4ed665304035f9dec0b119e274",
-   "reviewRequired": true,
-   "hash": "e4e3343e548414f833f12d7c000e44cdadb8683c8bcfa905d9516eee2bdfc935",
+   "hash": "962562f0d5d7b01d81b08c8bed468df872a96979d835014529d7dc4880313116",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -11556,6 +11707,12 @@
      "hash": "e4e3343e548414f833f12d7c000e44cdadb8683c8bcfa905d9516eee2bdfc935",
      "title": "음성군 국민임대 예비입주자 모집",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-02T17:38:46+09:00",
+     "hash": "962562f0d5d7b01d81b08c8bed468df872a96979d835014529d7dc4880313116",
+     "title": "음성군 국민임대 예비입주자 모집",
+     "status": "접수마감"
     }
    ]
   },
@@ -11752,48 +11909,56 @@
    "id": "2015122300021070",
    "agency": "LH",
    "type": "국민임대",
+   "title": "부산광역시 국민임대주택 예비입주자 정례모집 공고(2026.11.16.)",
    "region": "부산광역시",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021070&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "published": "2026-11-16",
    "postingEnd": "2026-12-02",
+   "status": "접수마감",
+   "start": null,
+   "end": null,
+   "units": [],
+   "attachments": [],
    "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "lastVerifiedDetail": {
+    "detailCheckedAt": "2026-12-02T07:53:51+09:00",
+    "title": "부산광역시 국민임대주택 예비입주자 정례모집 공고(2026.11.16.)",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021070&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+    "status": "대체공고 있음",
+    "units": [],
+    "attachments": [
+     {
+      "title": "부산광역시국민임대예비입주자모집공고문(26.11.16).hwpx",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69424732"
+     },
+     {
+      "title": "부산광역시국민임대예비입주자모집공고문(26.11.16).pdf",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69424731"
+     },
+     {
+      "title": "(기장교리_별도양식)장애인고령자편의증진시설설치신청서및위임장.pdf",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69424745"
+     },
+     {
+      "title": "마이마이서비스고객매뉴얼(v6).pdf",
+      "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69416774"
+     }
+    ],
+    "start": null,
+    "end": null,
+    "hash": "cd2806554c3b09137816c37b486c6659fb0170640ccbf83e0451183bf54230ab"
+   },
+   "detailStale": true,
    "listFields": {
     "title": "부산광역시 국민임대주택 예비입주자 정례모집 공고(2026.11.16.)",
     "published": "2026-11-16",
     "postingEnd": "2026-12-02",
-    "status": "정정공고중",
+    "status": "접수마감",
     "region": "부산광역시",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021070&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "대체공고 있음",
-   "title": "부산광역시 국민임대주택 예비입주자 정례모집 공고(2026.11.16.)",
-   "units": [],
-   "attachments": [
-    {
-     "title": "부산광역시국민임대예비입주자모집공고문(26.11.16).hwpx",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69424732"
-    },
-    {
-     "title": "부산광역시국민임대예비입주자모집공고문(26.11.16).pdf",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69424731"
-    },
-    {
-     "title": "(기장교리_별도양식)장애인고령자편의증진시설설치신청서및위임장.pdf",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69424745"
-    },
-    {
-     "title": "마이마이서비스고객매뉴얼(v6).pdf",
-     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69416774"
-    }
-   ],
-   "start": null,
-   "end": null,
-   "supersededBy": "2015122300021100",
-   "detailCheckedAt": "2026-12-02T07:53:51+09:00",
-   "sourceTextSha256": "138776212c40b9ab66435281d0c63ea6bf6caab4e7f8282cbd20e557ecb3911f",
-   "reviewRequired": true,
-   "hash": "cd2806554c3b09137816c37b486c6659fb0170640ccbf83e0451183bf54230ab",
+   "hash": "413d5dd92bd11f72a969a2a56288b0f2f11a6c80ab9d9e659d8e6646aa00b61a",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -11818,6 +11983,12 @@
      "hash": "cd2806554c3b09137816c37b486c6659fb0170640ccbf83e0451183bf54230ab",
      "title": "부산광역시 국민임대주택 예비입주자 정례모집 공고(2026.11.16.)",
      "status": "대체공고 있음"
+    },
+    {
+     "at": "2026-12-02T17:38:46+09:00",
+     "hash": "413d5dd92bd11f72a969a2a56288b0f2f11a6c80ab9d9e659d8e6646aa00b61a",
+     "title": "부산광역시 국민임대주택 예비입주자 정례모집 공고(2026.11.16.)",
+     "status": "접수마감"
     }
    ]
   },
@@ -12814,12 +12985,12 @@
     "title": "대구신서13,14, 경산삼주봉황1,2 국민임대주택 입주자격완화 선계약 후검증 동호지정 입주자 모집",
     "published": "2026-11-11",
     "postingEnd": "2026-12-02",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "대구광역시 외",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021018&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "대구신서13,14, 경산삼주봉황1,2 국민임대주택 입주자격완화 선계약 후검증 동호지정 입주자 모집",
    "units": [
     {
@@ -12997,10 +13168,10 @@
    "start": "2026-12-01",
    "end": "2026-12-02",
    "winnerDate": "2026-12-09",
-   "detailCheckedAt": "2026-12-01T13:14:20+09:00",
-   "sourceTextSha256": "fc7dce2c7a9a6ca2be07f7956c687f721ed3cd1c4eb5553ff31b199cce97c813",
+   "detailCheckedAt": "2026-12-02T17:38:30+09:00",
+   "sourceTextSha256": "90441c4e58c5ef9ea3e0645bcaa69e2c66fceec058cab607ede983acddba5739",
    "reviewRequired": true,
-   "hash": "4440969eb76e6f91181421df9759966470633310dcfdd4617aac9fe4d3dbc5ef",
+   "hash": "1e0a5200ac583ad6f1bc32988ab9f019aa2df09b960410e8777c69783fa6a258",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -13037,6 +13208,12 @@
      "hash": "4440969eb76e6f91181421df9759966470633310dcfdd4617aac9fe4d3dbc5ef",
      "title": "대구신서13,14, 경산삼주봉황1,2 국민임대주택 입주자격완화 선계약 후검증 동호지정 입주자 모집",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-02T17:38:46+09:00",
+     "hash": "1e0a5200ac583ad6f1bc32988ab9f019aa2df09b960410e8777c69783fa6a258",
+     "title": "대구신서13,14, 경산삼주봉황1,2 국민임대주택 입주자격완화 선계약 후검증 동호지정 입주자 모집",
+     "status": "접수마감"
     }
    ]
   },
