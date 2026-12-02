@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T22:21:27+09:00",
+ "updatedAt": "2026-12-03T00:58:09+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -3974,8 +3974,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-02T22:20:56+09:00",
-   "sourceTextSha256": "8b08d0179e00b8655702dc9de73103e9440d7af9f6915b674e83a6bfa39ab614",
+   "detailCheckedAt": "2026-12-03T00:57:43+09:00",
+   "sourceTextSha256": "fb8f7667225af81a045b98b446645c826c42b3fbf6611ddb56a98435445789af",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -4018,12 +4018,12 @@
     "title": "부산수영구 고령자형 매입임대주택 예비입주자 모집 공고",
     "published": "2026-11-20",
     "postingEnd": "2026-12-02",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "전국",
     "type": "매입임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020998&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "부산수영구 고령자형 매입임대주택 예비입주자 모집 공고",
    "units": [],
    "attachments": [
@@ -4042,10 +4042,10 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-01T00:20:59+09:00",
-   "sourceTextSha256": "07da4bce7c040a894230450553f0af9198628412272a660ee65f293b3bb6848b",
+   "detailCheckedAt": "2026-12-03T00:57:45+09:00",
+   "sourceTextSha256": "88f99b6335e45bcd5da64fe6664a63652cf55666d44462835563caddec6cf65e",
    "reviewRequired": true,
-   "hash": "bcef3919af5a94af7740385643f088451408415d4523760287188531c7919329",
+   "hash": "e5b37ed162089dd9fc3029ac812bae43bef09cbff3b6a9a19c85febc19bd3d3c",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -4064,6 +4064,12 @@
      "hash": "bcef3919af5a94af7740385643f088451408415d4523760287188531c7919329",
      "title": "부산수영구 고령자형 매입임대주택 예비입주자 모집 공고",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-03T00:58:09+09:00",
+     "hash": "e5b37ed162089dd9fc3029ac812bae43bef09cbff3b6a9a19c85febc19bd3d3c",
+     "title": "부산수영구 고령자형 매입임대주택 예비입주자 모집 공고",
+     "status": "접수마감"
     }
    ]
   },
@@ -4242,12 +4248,12 @@
     "title": "인천논현 LH16단지 (인천논현4 1블록) 창업지원주택 입주자 모집[인정업종 확대, 선착순동호지정, 선계약후검증](입주자모집공고일 : 2026.11.19.)",
     "published": "2026-11-19",
     "postingEnd": "2026-12-02",
-    "status": "공고중",
+    "status": "접수마감",
     "region": "인천광역시",
     "type": "행복주택",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021121&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수마감",
    "title": "인천논현 LH16단지 (인천논현4 1블록) 창업지원주택 입주자 모집[인정업종 확대, 선착순동호지정, 선계약후검증](입주자모집공고일 : 2026.11.19.)",
    "units": [
     {
@@ -4359,10 +4365,10 @@
    "start": "2026-12-02",
    "end": "2026-12-02",
    "winnerDate": "2027-03-31",
-   "detailCheckedAt": "2026-12-02T04:01:09+09:00",
-   "sourceTextSha256": "d29a644ff80d8f57332a086ac0617cbb058f88f7cb56dd509d51eb3ed44d3289",
+   "detailCheckedAt": "2026-12-03T00:57:48+09:00",
+   "sourceTextSha256": "a6332b1410d2222451c8a617784919f8489ce8f8961db9bb677a4746f21f9525",
    "reviewRequired": true,
-   "hash": "ee0b1aa07ba9f4eb795ef604ef1abed5ade6996e9bb4a88f9c707ac42a368428",
+   "hash": "6326f2e845d5835a3179e9b308a5c262ef57ea7697e49225e54258e9450fa283",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -4387,6 +4393,12 @@
      "hash": "ee0b1aa07ba9f4eb795ef604ef1abed5ade6996e9bb4a88f9c707ac42a368428",
      "title": "인천논현 LH16단지 (인천논현4 1블록) 창업지원주택 입주자 모집[인정업종 확대, 선착순동호지정, 선계약후검증](입주자모집공고일 : 2026.11.19.)",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-03T00:58:09+09:00",
+     "hash": "6326f2e845d5835a3179e9b308a5c262ef57ea7697e49225e54258e9450fa283",
+     "title": "인천논현 LH16단지 (인천논현4 1블록) 창업지원주택 입주자 모집[인정업종 확대, 선착순동호지정, 선계약후검증](입주자모집공고일 : 2026.11.19.)",
+     "status": "접수마감"
     }
    ]
   },
@@ -4863,8 +4875,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-02T22:20:53+09:00",
-   "sourceTextSha256": "1affbf88f0cc2b7ee639ad6053e35b0b6f41de28ee1f05b1806f8b1ce0924b9d",
+   "detailCheckedAt": "2026-12-03T00:57:40+09:00",
+   "sourceTextSha256": "0a59e837c8d2057130e55f2391ee1bf35e3945536960c75373e3002f6c0ce554",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -6275,8 +6287,8 @@
    "start": "2026-11-26",
    "end": "2026-11-27",
    "winnerDate": "2027-02-26",
-   "detailCheckedAt": "2026-12-01T00:20:52+09:00",
-   "sourceTextSha256": "4a54730d0c35322bd740c2f1305c4d57633415155874106b2177300b4f70df8b",
+   "detailCheckedAt": "2026-12-03T00:58:01+09:00",
+   "sourceTextSha256": "ca8edbfccaccf4e80a47c44aa20b64af42e24e27b8dc70c757fda4621d8edaa5",
    "reviewRequired": true,
    "hash": "7cff9130a5a25b9f04655aa49f2e3cad513ade1b3251a8ffef619950587a025c",
    "history": [
@@ -7954,8 +7966,8 @@
    "end": null,
    "documentResult": "2026-12-23",
    "winnerDate": "2027-04-08",
-   "detailCheckedAt": "2026-11-30T23:05:39+09:00",
-   "sourceTextSha256": "f263cec28f61b1a8b58ef88ecfd60b4d2e8f2a472cf7f36c3c371ca65b72ff62",
+   "detailCheckedAt": "2026-12-03T00:57:59+09:00",
+   "sourceTextSha256": "f9d7c725753964c2fbe0945254852a1b36fa77202a11d4575ba89fa4d5d8d57b",
    "reviewRequired": true,
    "hash": "f0021d67274103f5b45a8f9d25d18efe759aa63c5d1a14561154d5eea99fe66e",
    "history": [
@@ -11144,12 +11156,12 @@
     "title": "서귀포동홍3 영구임대주택 예비입주자 모집 공고(공고일 `26.11.16)",
     "published": "2026-11-16",
     "postingEnd": "2026-12-02",
-    "status": "공고중",
+    "status": "접수마감",
     "region": "제주특별자치도",
     "type": "영구임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021084&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수마감",
    "title": "서귀포동홍3 영구임대주택 예비입주자 모집 공고(공고일 `26.11.16)",
    "units": [
     {
@@ -11183,10 +11195,10 @@
    "start": "2026-11-30",
    "end": "2026-12-02",
    "winnerDate": "2027-03-24",
-   "detailCheckedAt": "2026-12-02T07:53:37+09:00",
-   "sourceTextSha256": "580fb97659ce08eadfd551b8bc18ea1e66c0211af7d01dddefd89f2b6ae43b85",
+   "detailCheckedAt": "2026-12-03T00:57:50+09:00",
+   "sourceTextSha256": "843940ce3a8b5c5ad083ce968081f6e7dac14315ff6a3c561d5584b56b31b91b",
    "reviewRequired": true,
-   "hash": "c374387f5b85d4c44dbc38323923b5ad8d27bd774edf63005b85a1346a7a390f",
+   "hash": "399447d6d20390611637223da7c2e9376c8883956a84059ba2c53f02738feafb",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -11211,6 +11223,12 @@
      "hash": "c374387f5b85d4c44dbc38323923b5ad8d27bd774edf63005b85a1346a7a390f",
      "title": "서귀포동홍3 영구임대주택 예비입주자 모집 공고(공고일 `26.11.16)",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-03T00:58:09+09:00",
+     "hash": "399447d6d20390611637223da7c2e9376c8883956a84059ba2c53f02738feafb",
+     "title": "서귀포동홍3 영구임대주택 예비입주자 모집 공고(공고일 `26.11.16)",
+     "status": "접수마감"
     }
    ]
   },
@@ -12102,8 +12120,8 @@
    "end": "2026-11-26",
    "documentResult": "2026-12-08",
    "winnerDate": "2027-02-04",
-   "detailCheckedAt": "2026-11-30T23:05:34+09:00",
-   "sourceTextSha256": "d93036c4ac1a439c4e4cf26ea75a96d6aa52be3b482f15f611cece8a94e1aab3",
+   "detailCheckedAt": "2026-12-03T00:57:53+09:00",
+   "sourceTextSha256": "49fe42dc79c6d58237e225755c0a5f286608abcdbf69d1faf9bfde3bdd8f253a",
    "reviewRequired": true,
    "hash": "8e495b905c2328488f79638b36225164f0803fa6b145c807ff0533938c9130e5",
    "history": [
@@ -13345,8 +13363,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-01T00:21:02+09:00",
-   "sourceTextSha256": "09fc687f743303e896808254ca090c953ca15c4838ac333f15b2f4d7e4277e30",
+   "detailCheckedAt": "2026-12-03T00:58:06+09:00",
+   "sourceTextSha256": "f0ef070198d9836080c5ab9355338caa18367ee23c04a649daceb4cc89147cbc",
    "reviewRequired": true,
    "hash": "79039e05e04a14c9f2888e8610183444c428744cacff374e7f7229dd8ebc7b9d",
    "history": [
@@ -14254,8 +14272,8 @@
    "start": "2026-11-25",
    "end": "2026-11-27",
    "winnerDate": "2027-03-10",
-   "detailCheckedAt": "2026-11-30T23:05:36+09:00",
-   "sourceTextSha256": "3f7c5a86a69575f70b92ee5631606c1a72e9ab2e05aa1daa5da239f806975dfe",
+   "detailCheckedAt": "2026-12-03T00:57:56+09:00",
+   "sourceTextSha256": "d3b759af578c916a531d791b2b802dcd7dbbdb2768700dee591cc89344d6ac33",
    "reviewRequired": true,
    "hash": "feb6f4c1b4e05d054014161e8ac39293cfcfd0a81870c0a2b147eac1843abcd0",
    "history": [
@@ -15404,8 +15422,8 @@
    "end": "2026-11-17",
    "documentResult": "2026-12-07",
    "winnerDate": "2027-03-26",
-   "detailCheckedAt": "2026-12-01T00:21:06+09:00",
-   "sourceTextSha256": "f176b4f4549d53a42dea4f73bd2678bfa0ad64596a9ca469c4cba31a61e87a42",
+   "detailCheckedAt": "2026-12-03T00:58:09+09:00",
+   "sourceTextSha256": "158223efac27ae1194abeafc2caeb62aafd81c7bc6516c76c124191c96f14e6c",
    "reviewRequired": true,
    "hash": "a76c7fe12c940d91d4a15889d34199ea748fe6ad8e8eeffb1bb72a9482c73f23",
    "history": [
@@ -15546,8 +15564,8 @@
    "start": "2026-11-05",
    "end": "2026-11-17",
    "winnerDate": "2026-12-10",
-   "detailCheckedAt": "2026-12-01T00:20:56+09:00",
-   "sourceTextSha256": "a086e2f50c5e31837378db51990d6105f041402e750d09f0465fc741f4407db3",
+   "detailCheckedAt": "2026-12-03T00:58:03+09:00",
+   "sourceTextSha256": "c1f13e1bfcc2b8364356baa22c93fed856d4b1660cc1b1f5b74653e8a31c9a57",
    "reviewRequired": true,
    "hash": "9f94ee4f3a4640db948ffe79e81f1a2fe42809b6026d59524d78ea821175e46a",
    "history": [
