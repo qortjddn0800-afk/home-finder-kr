@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T13:55:02+09:00",
+ "updatedAt": "2026-12-03T16:36:17+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -2444,12 +2444,12 @@
     "title": "[정정공고][경기북부] 2026년 3차 신혼·신생아 매입임대Ⅰ예비입주자 모집 공고",
     "published": "2026-11-24",
     "postingEnd": "2026-12-03",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "경기도",
     "type": "매입임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021134&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "[정정공고][경기북부] 2026년 3차 신혼·신생아 매입임대Ⅰ예비입주자 모집 공고",
    "units": [],
    "attachments": [
@@ -2472,10 +2472,10 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-01T10:59:53+09:00",
-   "sourceTextSha256": "2c89d382c011dc2ae29913f8b789d718b8aea3c7fbfd440aff088530bcd05a65",
+   "detailCheckedAt": "2026-12-03T16:35:48+09:00",
+   "sourceTextSha256": "a3e551dbe69be8fb916b4bddba4e2749a1b9400cff4481b254f3a6b12cc51795",
    "reviewRequired": true,
-   "hash": "35e0bfedda3cb454e7da67894166357de052ab4e8b3606a38be6f190f2089605",
+   "hash": "9f2adb8cafd92540899d3da7b2411f9c86b11c3eb83c6d4f8a39751298733b97",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -2500,6 +2500,12 @@
      "hash": "35e0bfedda3cb454e7da67894166357de052ab4e8b3606a38be6f190f2089605",
      "title": "[정정공고][경기북부] 2026년 3차 신혼·신생아 매입임대Ⅰ예비입주자 모집 공고",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-03T16:36:17+09:00",
+     "hash": "9f2adb8cafd92540899d3da7b2411f9c86b11c3eb83c6d4f8a39751298733b97",
+     "title": "[정정공고][경기북부] 2026년 3차 신혼·신생아 매입임대Ⅰ예비입주자 모집 공고",
+     "status": "접수마감"
     }
    ]
   },
@@ -3980,8 +3986,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-03T13:54:34+09:00",
-   "sourceTextSha256": "f421009ebd96741f162df9b5e202809fd7ed9376699fd8465d91cedc0cbb52b8",
+   "detailCheckedAt": "2026-12-03T16:35:41+09:00",
+   "sourceTextSha256": "10efbc0a9d546303f66be58bdc1651df290a5313c1073364a89a71b801679fde",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -4516,12 +4522,12 @@
     "title": "'26년 11월 인천시(남동구) 행복주택 입주자격완화 예비입주자 모집",
     "published": "2026-11-19",
     "postingEnd": "2026-12-03",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "인천광역시",
     "type": "행복주택",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021099&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "'26년 11월 인천시(남동구) 행복주택 입주자격완화 예비입주자 모집",
    "units": [
     {
@@ -4643,10 +4649,10 @@
    "end": "2026-12-03",
    "documentResult": "2026-12-07",
    "winnerDate": "2027-03-11",
-   "detailCheckedAt": "2026-12-01T11:00:02+09:00",
-   "sourceTextSha256": "0b2c5c0ba6767db89205983d4d841f034b974918837eed458783d887c3eb6d09",
+   "detailCheckedAt": "2026-12-03T16:35:51+09:00",
+   "sourceTextSha256": "ea5b4f3d3c3fa96111ff28064b4e280794eb5805dd7a8386d216a71e275b5aba",
    "reviewRequired": true,
-   "hash": "f628fa40dd5275dc86845afaebdd41ddc07a5233d501449abd38c427eda1470b",
+   "hash": "8ee9bae9c1ebfedc8dc31bfa64262e0c952ea695879ad875222ed872c97f0909",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -4677,6 +4683,12 @@
      "hash": "f628fa40dd5275dc86845afaebdd41ddc07a5233d501449abd38c427eda1470b",
      "title": "'26년 11월 인천시(남동구) 행복주택 입주자격완화 예비입주자 모집",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-03T16:36:17+09:00",
+     "hash": "8ee9bae9c1ebfedc8dc31bfa64262e0c952ea695879ad875222ed872c97f0909",
+     "title": "'26년 11월 인천시(남동구) 행복주택 입주자격완화 예비입주자 모집",
+     "status": "접수마감"
     }
    ]
   },
@@ -4693,7 +4705,7 @@
     "title": "[경기북부] 2026년 3차 신혼·신생아 매입임대Ⅰ예비입주자 모집 공고",
     "published": "2026-11-19",
     "postingEnd": "2026-12-03",
-    "status": "정정공고중",
+    "status": "접수마감",
     "region": "경기도",
     "type": "매입임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021072&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
@@ -4722,10 +4734,10 @@
    "start": null,
    "end": null,
    "supersededBy": "2015122300021134",
-   "detailCheckedAt": "2026-12-02T07:53:45+09:00",
-   "sourceTextSha256": "e1cd46da00178f64fa6e3ad6c0d82e69aa9a14a664973b31d7f7196966c9629e",
+   "detailCheckedAt": "2026-12-03T16:36:00+09:00",
+   "sourceTextSha256": "435d7a1a0494266f5c352ec9fb5cba0e156941860175f78766daea038b269345",
    "reviewRequired": true,
-   "hash": "c09308e4bd3f422d19099d295ace586481cb7b1701979af9b3037d50c170fac8",
+   "hash": "4df0c4229309107eb17b697d87c12ac9443056a8ecf37646c2402ff9590cfc67",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -4750,6 +4762,12 @@
      "hash": "c09308e4bd3f422d19099d295ace586481cb7b1701979af9b3037d50c170fac8",
      "title": "[경기북부] 2026년 3차 신혼·신생아 매입임대Ⅰ예비입주자 모집 공고",
      "status": "대체공고 있음"
+    },
+    {
+     "at": "2026-12-03T16:36:17+09:00",
+     "hash": "4df0c4229309107eb17b697d87c12ac9443056a8ecf37646c2402ff9590cfc67",
+     "title": "[경기북부] 2026년 3차 신혼·신생아 매입임대Ⅰ예비입주자 모집 공고",
+     "status": "대체공고 있음"
     }
    ]
   },
@@ -4766,12 +4784,12 @@
     "title": "[경기북부] 2026년 3차 신혼·신생아 매입임대Ⅱ(전세형) 예비입주자 모집 공고",
     "published": "2026-11-19",
     "postingEnd": "2026-12-03",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "경기도",
     "type": "매입임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021074&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "[경기북부] 2026년 3차 신혼·신생아 매입임대Ⅱ(전세형) 예비입주자 모집 공고",
    "units": [],
    "attachments": [
@@ -4794,10 +4812,10 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-01T11:00:08+09:00",
-   "sourceTextSha256": "fb724ad1f7e499607455c745f8ceaabd7afb90c6d251c92122ab3e3e0b65025e",
+   "detailCheckedAt": "2026-12-03T16:35:55+09:00",
+   "sourceTextSha256": "c8975e0eacb9a6f06d0cda0801417e1408eece276916c543d58abb72b9e7a379",
    "reviewRequired": true,
-   "hash": "576f3882ae4b3845c71de00c2574f92b67d8a977c1456826c64363f8ded2620a",
+   "hash": "58b54ebad6f6c18da473fccf0aded160929ea7fbb9755451ef8377232567d946",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -4822,6 +4840,12 @@
      "hash": "576f3882ae4b3845c71de00c2574f92b67d8a977c1456826c64363f8ded2620a",
      "title": "[경기북부] 2026년 3차 신혼·신생아 매입임대Ⅱ(전세형) 예비입주자 모집 공고",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-03T16:36:17+09:00",
+     "hash": "58b54ebad6f6c18da473fccf0aded160929ea7fbb9755451ef8377232567d946",
+     "title": "[경기북부] 2026년 3차 신혼·신생아 매입임대Ⅱ(전세형) 예비입주자 모집 공고",
+     "status": "접수마감"
     }
    ]
   },
@@ -4881,8 +4905,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-03T13:54:31+09:00",
-   "sourceTextSha256": "3e5e86a5f49c0eb449221973ff4151195146e8bcf6bb80ef25273213dee7b7b8",
+   "detailCheckedAt": "2026-12-03T16:35:38+09:00",
+   "sourceTextSha256": "3693190c87da6559b2bc0b5bac4a5a3c09ccfe66504e562afc1d58bc0228355f",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -4994,12 +5018,12 @@
     "title": "대구금호5 국민임대주택 입주자격 완화 동호지정 입주자모집",
     "published": "2026-11-18",
     "postingEnd": "2026-12-03",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "대구광역시",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021103&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "대구금호5 국민임대주택 입주자격 완화 동호지정 입주자모집",
    "units": [
     {
@@ -5075,10 +5099,10 @@
    "start": "2026-12-02",
    "end": "2026-12-03",
    "winnerDate": "2026-12-08",
-   "detailCheckedAt": "2026-12-02T12:30:10+09:00",
-   "sourceTextSha256": "a3124e4e47f60664a2e4de98a2f32262ba56f88ccfcb3bddcfdc45c241508df8",
+   "detailCheckedAt": "2026-12-03T16:36:03+09:00",
+   "sourceTextSha256": "53da278e7bcf27bb68e3460c3c379ff213e2951f7c71a842466d88f09be72d71",
    "reviewRequired": true,
-   "hash": "97b37a011231f8d2b3f15d52da26c3ba629c03eda4202956d3fba409f2830213",
+   "hash": "8e98d865782d5b116a052fedb1b670bfa96b9e37808dc342df5053e711b15b40",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -5109,6 +5133,12 @@
      "hash": "97b37a011231f8d2b3f15d52da26c3ba629c03eda4202956d3fba409f2830213",
      "title": "대구금호5 국민임대주택 입주자격 완화 동호지정 입주자모집",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-03T16:36:17+09:00",
+     "hash": "8e98d865782d5b116a052fedb1b670bfa96b9e37808dc342df5053e711b15b40",
+     "title": "대구금호5 국민임대주택 입주자격 완화 동호지정 입주자모집",
+     "status": "접수마감"
     }
    ]
   },
@@ -7771,12 +7801,12 @@
     "title": "경북서부지역(구미시, 김천시, 의성군) 국민임대 예비입주자 모집",
     "published": "2026-11-16",
     "postingEnd": "2026-12-03",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "경상북도",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021008&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "경북서부지역(구미시, 김천시, 의성군) 국민임대 예비입주자 모집",
    "units": [
     {
@@ -7972,10 +8002,10 @@
    "end": null,
    "documentResult": "2026-12-23",
    "winnerDate": "2027-04-08",
-   "detailCheckedAt": "2026-12-03T00:57:59+09:00",
-   "sourceTextSha256": "f9d7c725753964c2fbe0945254852a1b36fa77202a11d4575ba89fa4d5d8d57b",
+   "detailCheckedAt": "2026-12-03T16:36:10+09:00",
+   "sourceTextSha256": "c138a8834a1b8d7f97eda5366bc69a8504dc9fad58489c4fc9a63c9183eca047",
    "reviewRequired": true,
-   "hash": "f0021d67274103f5b45a8f9d25d18efe759aa63c5d1a14561154d5eea99fe66e",
+   "hash": "f2c24ae2bac204233bf3388f79e8174b1193fda8d9d7261fe7f90031f3542315",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -8000,6 +8030,12 @@
      "hash": "f0021d67274103f5b45a8f9d25d18efe759aa63c5d1a14561154d5eea99fe66e",
      "title": "경북서부지역(구미시, 김천시, 의성군) 국민임대 예비입주자 모집",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-03T16:36:17+09:00",
+     "hash": "f2c24ae2bac204233bf3388f79e8174b1193fda8d9d7261fe7f90031f3542315",
+     "title": "경북서부지역(구미시, 김천시, 의성군) 국민임대 예비입주자 모집",
+     "status": "접수마감"
     }
    ]
   },
@@ -9311,12 +9347,12 @@
     "title": "전남광주통합특별시(남구,광산구) 국민임대주택 예비입주자 모집(2026.11.16.공고)",
     "published": "2026-11-16",
     "postingEnd": "2026-12-03",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "전남광주통합특별시",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021056&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "전남광주통합특별시(남구,광산구) 국민임대주택 예비입주자 모집(2026.11.16.공고)",
    "units": [
     {
@@ -9489,10 +9525,10 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-02T12:30:21+09:00",
-   "sourceTextSha256": "bd45c15e18697211ce42db0e07e57700593ad5d4d86da36f937b32451385309e",
+   "detailCheckedAt": "2026-12-03T16:36:06+09:00",
+   "sourceTextSha256": "4acbd0bc21e03dc9f21cb2be4542559202105d6f4602d4a0e5687d3d9496ce90",
    "reviewRequired": true,
-   "hash": "0e589eab3742bc33e2a2a8596a2b2e767891e4b5bc0e5b0de278b1b951766d08",
+   "hash": "9c8647e717c671200379494809b9275354d895622b7e1df76231d17a9aa2fabf",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -9517,6 +9553,12 @@
      "hash": "0e589eab3742bc33e2a2a8596a2b2e767891e4b5bc0e5b0de278b1b951766d08",
      "title": "전남광주통합특별시(남구,광산구) 국민임대주택 예비입주자 모집(2026.11.16.공고)",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-03T16:36:17+09:00",
+     "hash": "9c8647e717c671200379494809b9275354d895622b7e1df76231d17a9aa2fabf",
+     "title": "전남광주통합특별시(남구,광산구) 국민임대주택 예비입주자 모집(2026.11.16.공고)",
+     "status": "접수마감"
     }
    ]
   },
@@ -16554,8 +16596,8 @@
    "end": "2026-11-17",
    "documentResult": "2026-11-19",
    "winnerDate": "2027-02-18",
-   "detailCheckedAt": "2026-12-01T07:51:19+09:00",
-   "sourceTextSha256": "33624c741d322c2626565e80692660f4f1ab66e7b2961e0fc8f7766e30f6cf6a",
+   "detailCheckedAt": "2026-12-03T16:36:14+09:00",
+   "sourceTextSha256": "b05743c24c4cec3daaacc3880e9d3feb9f823fe22fff43d0d78d80ff7f8ccbad",
    "reviewRequired": true,
    "hash": "1272a11992cbcd6d3d085ee6f49b39065560fe5977cf156c452ad5f9b6c69fe6",
    "history": [
@@ -24670,8 +24712,8 @@
    "documentResult": "2026-11-02",
    "winnerDate": "2027-01-14",
    "supersededBy": "2015122300020937",
-   "detailCheckedAt": "2026-12-01T07:51:22+09:00",
-   "sourceTextSha256": "dcf25b2fac4cb9d0f029501d40f4ec69ecf8c73ea76fb2c3fddda8e18ae8db83",
+   "detailCheckedAt": "2026-12-03T16:36:17+09:00",
+   "sourceTextSha256": "7d61cf1b1969308b202d909caad33e24df783ed1b9ad967ed938fd6bbb3cd13f",
    "reviewRequired": true,
    "hash": "967424d16627584ab1bc50d7178eadbed0019d60ce96e16407316acd03e86474",
    "history": [
@@ -28854,6 +28896,138 @@
      "at": "2026-12-03T11:35:46+09:00",
      "hash": "7ec588080a4851e2ade93180f1b085cfcced868f3a790b8a9d6d5c8f30cdc2db",
      "title": "구미황상3 영구임대주택 예비입주자 모집",
+     "status": "공고중"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021116",
+   "agency": "LH",
+   "type": "통합공공임대",
+   "region": "전남광주통합특별시",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021116&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
+   "published": "2026-12-03",
+   "postingEnd": "2026-12-23",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "고흥도양 통합공공임대(고령자복지주택) 최초 입주자모집(2026.12.03.공고)",
+    "published": "2026-12-03",
+    "postingEnd": "2026-12-23",
+    "status": "공고중",
+    "region": "전남광주통합특별시",
+    "type": "통합공공임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021116&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
+   },
+   "status": "공고중",
+   "title": "고흥도양 통합공공임대(고령자복지주택) 최초 입주자모집(2026.12.03.공고)",
+   "units": [
+    {
+     "complex": "고흥도양 통합공공임대",
+     "address": "전남광주통합특별시 고흥군 도양읍 용정리 1164-1",
+     "lat": 34.5429545,
+     "lng": 127.1390568,
+     "name": "고흥도양 통합공공임대 31AS",
+     "unitType": "31AS",
+     "group": null,
+     "area": 31.74,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69674891",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021116&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
+    },
+    {
+     "complex": "고흥도양 통합공공임대",
+     "address": "전남광주통합특별시 고흥군 도양읍 용정리 1164-1",
+     "lat": 34.5429545,
+     "lng": 127.1390568,
+     "name": "고흥도양 통합공공임대 31BS",
+     "unitType": "31BS",
+     "group": null,
+     "area": 31.74,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69674892",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021116&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
+    },
+    {
+     "complex": "고흥도양 통합공공임대",
+     "address": "전남광주통합특별시 고흥군 도양읍 용정리 1164-1",
+     "lat": 34.5429545,
+     "lng": 127.1390568,
+     "name": "고흥도양 통합공공임대 41AS",
+     "unitType": "41AS",
+     "group": null,
+     "area": 41.62,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69674893",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021116&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "고흥도양_통합공공임대주택(고령자복지주택)_공고문요약_최종.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69740119"
+    },
+    {
+     "title": "고흥도양_통합공공임대주택(고령자복지주택)_공고문요약_최종.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69740110"
+    },
+    {
+     "title": "고흥도양_통합공공임대주택(고령자복지주택)_최초_입주자_모집공고(안)(2026.12.03.공고)_최종.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69740098"
+    },
+    {
+     "title": "고흥도양_통합공공임대주택(고령자복지주택)_최초_입주자_모집공고(안)(2026.12.03.공고)_최종.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69740100"
+    },
+    {
+     "title": "고흥도양통합공공임대주택팸플릿최종.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69701556"
+    },
+    {
+     "title": "[양식1-필수]개인정보수집이용및제3자제공동의서.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69701568"
+    },
+    {
+     "title": "[양식2-필수]금융정보등제공동의서.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69701569"
+    },
+    {
+     "title": "[양식3-필수]자산보유사실확인서.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69701570"
+    },
+    {
+     "title": "[양식4-필수]예비입주자중복선정불가사항확인서.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69701571"
+    },
+    {
+     "title": "[양식5-해당자]위임장.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69701573"
+    }
+   ],
+   "start": "2026-12-18",
+   "end": "2026-12-23",
+   "documentResult": "2027-01-05",
+   "winnerDate": "2027-04-20",
+   "detailCheckedAt": "2026-12-03T16:35:45+09:00",
+   "sourceTextSha256": "4fc27e1d8959f2860d366fb0a797d36f9500ce0599192a1c591b2e1d66100f07",
+   "reviewRequired": true,
+   "hash": "1ebe9851e3784399d22965f65a183e8edc9554e62db351be0db32ba2e4eadac3",
+   "history": [
+    {
+     "at": "2026-12-03T16:36:17+09:00",
+     "hash": "1ebe9851e3784399d22965f65a183e8edc9554e62db351be0db32ba2e4eadac3",
+     "title": "고흥도양 통합공공임대(고령자복지주택) 최초 입주자모집(2026.12.03.공고)",
      "status": "공고중"
     }
    ]
