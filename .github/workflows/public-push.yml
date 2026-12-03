@@ -1,0 +1,36 @@
+name: Dispatch personalized browser notifications
+on:
+  workflow_run:
+    workflows: ["Collect official housing notices"]
+    types: [completed]
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/public-push.yml']
+permissions:
+  contents: read
+  id-token: write
+concurrency:
+  group: public-push-delivery
+  cancel-in-progress: false
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Match and deliver new official notices
+        env:
+          SITE: https://home-finder-kr-1130.blitheserval4.chatgpt.site
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          revision=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)
+          for ((page=0;page<2000;page++)); do
+            token=$(curl -fsS -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=$SITE" | jq -er .value)
+            result=$(curl -fsS --max-time 60 -H "Authorization: Bearer $token" -H 'Content-Type: application/json' --data "{\"revision\":\"$revision\"}" "$SITE/api/sync")
+            echo "$result" | jq -e 'has("more")' >/dev/null
+            echo "$result"
+            if [ "$(echo "$result" | jq .more)" = false ]; then exit 0; fi
+          done
+          exit 1
+
