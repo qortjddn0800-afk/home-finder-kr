@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T22:01:50+09:00",
+ "updatedAt": "2026-12-04T00:44:20+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -3986,8 +3986,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-03T22:01:18+09:00",
-   "sourceTextSha256": "0ae90c53d8b0f13756cc3e80de8906f9e537341467d10edd477057f5d003e030",
+   "detailCheckedAt": "2026-12-04T00:43:39+09:00",
+   "sourceTextSha256": "c05092396907e5a0d3f5c5f7a78e94abe88d66a42912c67486d638e0d6b2500a",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -4427,12 +4427,12 @@
     "title": "학익 SK VIEW(학익 1구역 주택재개발정비사업) 국민임대주택 입주자 모집 공고(당해 사업지구 철거민)",
     "published": "2026-11-19",
     "postingEnd": "2026-12-03",
-    "status": "공고중",
+    "status": "접수마감",
     "region": "인천광역시",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021117&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수마감",
    "title": "학익 SK VIEW(학익 1구역 주택재개발정비사업) 국민임대주택 입주자 모집 공고(당해 사업지구 철거민)",
    "units": [
     {
@@ -4478,10 +4478,10 @@
    "start": "2026-12-01",
    "end": "2026-12-03",
    "winnerDate": "2027-01-13",
-   "detailCheckedAt": "2026-12-02T04:01:15+09:00",
-   "sourceTextSha256": "b04f1bc8952cf459a8aa0c194b208bdf86f1e8cc209a742a4cc2bffa6fcde37f",
+   "detailCheckedAt": "2026-12-04T00:43:45+09:00",
+   "sourceTextSha256": "b9afe240f697c6d5bc5a8efa8fed01bb92f0b12199bbfc967c90a3831afa3bce",
    "reviewRequired": true,
-   "hash": "86058ec7f1552189a6af1b1cb2fefb0473450cc641f43b33623953c8d27403d4",
+   "hash": "7efe2c539591b75dd1a91623480d6b8d4b02b6a6b4e1ead08cfd63a9c8df4c11",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -4506,6 +4506,12 @@
      "hash": "86058ec7f1552189a6af1b1cb2fefb0473450cc641f43b33623953c8d27403d4",
      "title": "학익 SK VIEW(학익 1구역 주택재개발정비사업) 국민임대주택 입주자 모집 공고(당해 사업지구 철거민)",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-04T00:44:20+09:00",
+     "hash": "7efe2c539591b75dd1a91623480d6b8d4b02b6a6b4e1ead08cfd63a9c8df4c11",
+     "title": "학익 SK VIEW(학익 1구역 주택재개발정비사업) 국민임대주택 입주자 모집 공고(당해 사업지구 철거민)",
+     "status": "접수마감"
     }
    ]
   },
@@ -4905,8 +4911,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-03T22:01:14+09:00",
-   "sourceTextSha256": "7424a8986e9664dacd4750daa61a3fe2e68a8945e13addfb3086d3c261ba357d",
+   "detailCheckedAt": "2026-12-04T00:43:35+09:00",
+   "sourceTextSha256": "547d89009ca4ac5956cb90398ba80d6f0b392bb55acdc78adbc452e73c93458f",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -8052,12 +8058,12 @@
     "title": "('26.11.16.) 고창무장, 고창황산, 김제검산3, 김제교동, 김제대검산, 순창경천, 순창풍산, 정읍농소 국민임대 예비자 모집 공고",
     "published": "2026-11-16",
     "postingEnd": "2026-12-03",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "전북특별자치도",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021089&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "('26.11.16.) 고창무장, 고창황산, 김제검산3, 김제교동, 김제대검산, 순창경천, 순창풍산, 정읍농소 국민임대 예비자 모집 공고",
    "units": [
     {
@@ -8381,10 +8387,10 @@
    "end": null,
    "documentResult": "2026-12-21",
    "winnerDate": "2027-03-10",
-   "detailCheckedAt": "2026-12-01T11:00:05+09:00",
-   "sourceTextSha256": "1d462b57df26375a7ea1b79e7cfaf61b1f931ad2784bc162a7ab6776d30db542",
+   "detailCheckedAt": "2026-12-04T00:43:43+09:00",
+   "sourceTextSha256": "6d6925b683720456347efdea9bcfa91a841e771c4de574cd1d4772d88c4d6563",
    "reviewRequired": true,
-   "hash": "733dff530dc9e70fc12f27c96773c2c38776a317e5cd29d03ce22ee0313f1639",
+   "hash": "3a72a986e8a145da444b9f778b228ccf882726dfa62aa97e2ae07be8f565bfa9",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -8415,6 +8421,12 @@
      "hash": "733dff530dc9e70fc12f27c96773c2c38776a317e5cd29d03ce22ee0313f1639",
      "title": "('26.11.16.) 고창무장, 고창황산, 김제검산3, 김제교동, 김제대검산, 순창경천, 순창풍산, 정읍농소 국민임대 예비자 모집 공고",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-04T00:44:20+09:00",
+     "hash": "3a72a986e8a145da444b9f778b228ccf882726dfa62aa97e2ae07be8f565bfa9",
+     "title": "('26.11.16.) 고창무장, 고창황산, 김제검산3, 김제교동, 김제대검산, 순창경천, 순창풍산, 정읍농소 국민임대 예비자 모집 공고",
+     "status": "접수마감"
     }
    ]
   },
@@ -24639,8 +24651,8 @@
    "end": "2026-10-29",
    "documentResult": "2026-11-09",
    "winnerDate": "2026-12-29",
-   "detailCheckedAt": "2026-12-01T13:14:28+09:00",
-   "sourceTextSha256": "eec36f0cda91f75a81150e3b5f3f18c047ca0a587322707b882cc277f56af3c1",
+   "detailCheckedAt": "2026-12-04T00:43:55+09:00",
+   "sourceTextSha256": "cde2376ba19f657cd40abac0ae56c84a870da30f864a47ce43540d544a0117ea",
    "reviewRequired": true,
    "hash": "2883ec59dec129163835550ab5f57329c5a6371ab4ab4769851f28cd9ea8aaaf",
    "history": [
@@ -25669,8 +25681,8 @@
    "start": "2026-10-20",
    "end": "2026-10-22",
    "winnerDate": "2027-02-26",
-   "detailCheckedAt": "2026-12-01T13:14:23+09:00",
-   "sourceTextSha256": "626b08b26c1f802ddaeee3a4ffc8856cdbb4959ea5022030f22fc10a90facc80",
+   "detailCheckedAt": "2026-12-04T00:43:49+09:00",
+   "sourceTextSha256": "d12bb78acd426dc3e1fbcd17fc78d214fa24b85e6c51ef99e2fa24c14271c6ae",
    "reviewRequired": true,
    "hash": "ef2a081624051fb46b29af94528d80d9f3a1904558c4befe222d71860ef3f664",
    "history": [
@@ -25741,8 +25753,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-01T13:14:26+09:00",
-   "sourceTextSha256": "156f91661051258d2f674624f263f1c90d5461de0d334c1d0ddc859fe06774b1",
+   "detailCheckedAt": "2026-12-04T00:43:52+09:00",
+   "sourceTextSha256": "53a2712c212921c5c27900f97ce5edc92eaad6135480824b26b3707d77b42e18",
    "reviewRequired": true,
    "hash": "b9d428623f63db6bd87f7ff860d1ca791ba5559bfdd330a1726d480b0c63f748",
    "history": [
@@ -25962,8 +25974,8 @@
    "start": null,
    "end": null,
    "supersededBy": "2015122300020877",
-   "detailCheckedAt": "2026-12-01T15:56:45+09:00",
-   "sourceTextSha256": "e75914ad6d0f43eddb98c7a0b15172114fef22615460c0ffc07087461e739552",
+   "detailCheckedAt": "2026-12-04T00:44:17+09:00",
+   "sourceTextSha256": "3ff73c09f98f71d678e549582a6235f3587ed1d2b0cf908d002bf5698ce41d36",
    "reviewRequired": true,
    "hash": "638de184bd53e757bac837bb288432cb62871657c09070df70d9af6dab06e5ce",
    "history": [
@@ -26030,8 +26042,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-01T13:14:38+09:00",
-   "sourceTextSha256": "242628357a9c77b6c6dfeca1cd208e71c7f04dd6f7420ef9dd5adb2171204135",
+   "detailCheckedAt": "2026-12-04T00:44:06+09:00",
+   "sourceTextSha256": "4de9972a8c7c5cb90ace3fbcb303787cbf663213cb90d5aee0c052d59962b702",
    "reviewRequired": true,
    "hash": "94fe1980a3d64d560bcb1be79fee2e10ea5a2872a618b9a34d3ffe435fef6bc7",
    "history": [
@@ -26268,8 +26280,8 @@
    "end": "2026-10-16",
    "documentResult": "2026-11-10",
    "winnerDate": "2027-04-02",
-   "detailCheckedAt": "2026-12-01T13:14:31+09:00",
-   "sourceTextSha256": "2b8d583ae4509af18307bb5aa6a04f1a9b99545baa542379aaf7042518d1ea83",
+   "detailCheckedAt": "2026-12-04T00:43:58+09:00",
+   "sourceTextSha256": "207f83778a33a8182f777e160ac807a3feb8eacab79ba21fa6947891c4f1e23d",
    "reviewRequired": true,
    "hash": "f54509d26967695f3038542c8f8a8077b7fe275469fa6abb33c7c6d475c89a64",
    "history": [
@@ -26516,8 +26528,8 @@
    "start": "2026-10-27",
    "end": "2026-10-29",
    "winnerDate": "2027-02-26",
-   "detailCheckedAt": "2026-12-01T15:56:47+09:00",
-   "sourceTextSha256": "fa7a62f70e858666dab3df3e4f1cbc243595de31c7ef5fe1afb2a6faae1afd5a",
+   "detailCheckedAt": "2026-12-04T00:44:20+09:00",
+   "sourceTextSha256": "0e6251d2abc1e5c897b7eb7ba79103dea8a584462db25a6b380a09e828947f5f",
    "reviewRequired": true,
    "hash": "70be1a205ae6645fb5222826bd53a71b6d516e1733a0871b152fd5cadbb6bff6",
    "history": [
@@ -26588,8 +26600,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-01T13:14:41+09:00",
-   "sourceTextSha256": "a94e4d8d49fc7330d3e7ddc6a803137a5b22f49c660274064012a257194e0474",
+   "detailCheckedAt": "2026-12-04T00:44:09+09:00",
+   "sourceTextSha256": "79050b0e1d481c38c4fdfefbfbe4ae0e504ab3208d875bbbaeba247dd16d4640",
    "reviewRequired": true,
    "hash": "3315a7b722fd875ad408eae869fb614bd4433ec6bff8d58353fb0e5ddd49ea80",
    "history": [
