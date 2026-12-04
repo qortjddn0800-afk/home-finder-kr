@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T22:56:54+09:00",
+ "updatedAt": "2026-12-05T00:22:40+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -3998,8 +3998,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-04T22:56:28+09:00",
-   "sourceTextSha256": "c7fd88bfd3a6e3d5219cd544d9f2ee61a26929fd02aec8f4a41f603641cb3ec2",
+   "detailCheckedAt": "2026-12-05T00:22:06+09:00",
+   "sourceTextSha256": "5c7c0710bc4c2fb14cc9a14424c4582b856cdc6070f734ef325d34d67c77efa4",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -4923,8 +4923,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-04T22:56:25+09:00",
-   "sourceTextSha256": "d1282b5d82bad0a8f8bbaf5b87a0ec16fb8267e4a52b99d5a0382d4787eb1de6",
+   "detailCheckedAt": "2026-12-05T00:22:02+09:00",
+   "sourceTextSha256": "61be1970eadd731ccd49cbaa05d4a5cfb6a974056bc90f578e5c59744a3d15c6",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -4967,12 +4967,12 @@
     "title": "2026년 서울특별시 영구임대주택 예비입주자 모집",
     "published": "2026-11-19",
     "postingEnd": "2026-12-04",
-    "status": "공고중",
+    "status": "접수마감",
     "region": "서울특별시",
     "type": "영구임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021109&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수마감",
    "title": "2026년 서울특별시 영구임대주택 예비입주자 모집",
    "units": [],
    "attachments": [
@@ -4992,10 +4992,10 @@
    "start": "2026-11-30",
    "end": "2026-12-04",
    "winnerDate": "2027-03-25",
-   "detailCheckedAt": "2026-12-04T11:30:32+09:00",
-   "sourceTextSha256": "5cb4ed443b82bde07b9959cdc1f9e434be85bb0e2dd92b5f9d15c00c2864e5c5",
+   "detailCheckedAt": "2026-12-05T00:22:09+09:00",
+   "sourceTextSha256": "1dee9a8dba51575580a85e6a94ff1dd8dc35113379f62edfd123530b3823ac3c",
    "reviewRequired": true,
-   "hash": "5768534865c9dc2f830a0d9343fabc6aec2d1d559409bc38c99b068eaf6bbc4c",
+   "hash": "a5ffcaa966a00e28292afd274246527be83c31f82d059117cacc7760392323f0",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -5020,6 +5020,12 @@
      "hash": "5768534865c9dc2f830a0d9343fabc6aec2d1d559409bc38c99b068eaf6bbc4c",
      "title": "2026년 서울특별시 영구임대주택 예비입주자 모집",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-05T00:22:40+09:00",
+     "hash": "a5ffcaa966a00e28292afd274246527be83c31f82d059117cacc7760392323f0",
+     "title": "2026년 서울특별시 영구임대주택 예비입주자 모집",
+     "status": "접수마감"
     }
    ]
   },
@@ -15355,8 +15361,8 @@
    "end": "2026-11-27",
    "documentResult": "2026-12-11",
    "winnerDate": "2027-04-02",
-   "detailCheckedAt": "2026-12-03T05:06:10+09:00",
-   "sourceTextSha256": "8c614acaac83d36eaca7a1f7f2219a7e924566d033970b1d4ef5387eb3862ea8",
+   "detailCheckedAt": "2026-12-05T00:22:13+09:00",
+   "sourceTextSha256": "0012ae002998f12cabc6ad915a42cc5ab97d8abee285ce69471d14fcbc6d7965",
    "reviewRequired": true,
    "hash": "3d3050c0135111a797d38f95a867fb1c7507058a346a3c29d5d79e95d2c2a471",
    "history": [
@@ -16501,8 +16507,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-03T05:06:14+09:00",
-   "sourceTextSha256": "7de0e2add27b475d68670f3e3f2927ecc9549fbe77fbd8beca4c98a4ac1e6bcb",
+   "detailCheckedAt": "2026-12-05T00:22:17+09:00",
+   "sourceTextSha256": "2b1ed385cb1b3c795b0af7a516c09b3757734c9f3724f6c396a1ada7d6278162",
    "reviewRequired": true,
    "hash": "96c2452d55011a56496442eabb846a8df73aa2b3739009bdae3a41ad696fc168",
    "history": [
@@ -16799,8 +16805,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-03T07:06:38+09:00",
-   "sourceTextSha256": "b11fe844966ba9e48cc02814a6ee8646915c436f0d9f4b506510cb4028f297d8",
+   "detailCheckedAt": "2026-12-05T00:22:40+09:00",
+   "sourceTextSha256": "76c99cc8c8618f2dfd4a6df6816118b735288f54dd3cd93096bbcc326339c51e",
    "reviewRequired": true,
    "hash": "0f2e83fb8890133feaa2e1892b23ac44d367a221300e1ba0af7a879f49943438",
    "history": [
@@ -19480,8 +19486,8 @@
    "end": "2026-11-13",
    "winnerDate": "2027-05-21",
    "supersededBy": "2015122300020979",
-   "detailCheckedAt": "2026-12-03T05:06:17+09:00",
-   "sourceTextSha256": "6680b7e63f7cdbb33be0aa02394d91367ce57229066c62465f490106ef39862a",
+   "detailCheckedAt": "2026-12-05T00:22:21+09:00",
+   "sourceTextSha256": "001b3a444edf5ba602e7d9e24f929674288357f38808dc7f89bc342bda524655",
    "reviewRequired": true,
    "hash": "c400fc552392b42d1c31621e1e5dbf2837703f96ac9e0608eb8262d1aece83b2",
    "history": [
@@ -19668,8 +19674,8 @@
    "end": "2026-11-13",
    "winnerDate": "2027-05-21",
    "supersededBy": "2015122300020980",
-   "detailCheckedAt": "2026-12-03T05:06:20+09:00",
-   "sourceTextSha256": "83bc05b75564aa784537b8bf06156f77ebad34e7027ca3994e0e58bfa7a6c542",
+   "detailCheckedAt": "2026-12-05T00:22:24+09:00",
+   "sourceTextSha256": "86fcaa50aedd190dc9ec3b56aea9407b39e70d163fe56cc321464caa2bc3103b",
    "reviewRequired": true,
    "hash": "f20d89c64291e69db14799b4f4a9643896148028dbc7e0a6335b770a02180194",
    "history": [
@@ -19740,8 +19746,8 @@
    "end": "2026-11-13",
    "winnerDate": "2027-05-21",
    "supersededBy": "2015122300020976",
-   "detailCheckedAt": "2026-12-03T07:06:36+09:00",
-   "sourceTextSha256": "30887147589935a6fad74df31b6de626d277c6afc639ce2c6a4e17a2835652a4",
+   "detailCheckedAt": "2026-12-05T00:22:37+09:00",
+   "sourceTextSha256": "ddcfdefcb98ef944045cd30b7030419e245332f106be007bd2be4bdbe6a3dbac",
    "reviewRequired": true,
    "hash": "f26948337b83b8c3548c33d6529d623157b4d45ca5a411b7b65488d7cad86d72",
    "history": [
@@ -19812,8 +19818,8 @@
    "end": "2026-11-13",
    "winnerDate": "2027-05-21",
    "supersededBy": "2015122300020981",
-   "detailCheckedAt": "2026-12-03T05:06:29+09:00",
-   "sourceTextSha256": "c96f74503e0d223581bc84776448d38e0b0f743048d35be5b294a8898b4729bd",
+   "detailCheckedAt": "2026-12-05T00:22:34+09:00",
+   "sourceTextSha256": "5618b89ba7e5bc9f629d8ccbaf008e5d626e0240337a7e9539388b2e3ba4fca5",
    "reviewRequired": true,
    "hash": "9d5c14f35f60ac7d1dbdbe07131cbbfd6cafa23ff656be1ba8db33c0c3313a6b",
    "history": [
@@ -19884,8 +19890,8 @@
    "end": "2026-11-13",
    "winnerDate": "2027-05-21",
    "supersededBy": "2015122300020978",
-   "detailCheckedAt": "2026-12-03T05:06:26+09:00",
-   "sourceTextSha256": "f4a0dbbd8dfb607ac9ad684bd12a06ee0b0afb3dd8710ce4f6d452cc398458b6",
+   "detailCheckedAt": "2026-12-05T00:22:31+09:00",
+   "sourceTextSha256": "80489e3b1b98194bd5e1f5a9244144a685b48c7eb8cecf1059ec3428df98c739",
    "reviewRequired": true,
    "hash": "251a978294d5426cd88a6933cac0868ebbdb14bcf7fb4f438e663cc3444215b6",
    "history": [
@@ -19956,8 +19962,8 @@
    "end": "2026-11-13",
    "winnerDate": "2027-05-21",
    "supersededBy": "2015122300020977",
-   "detailCheckedAt": "2026-12-03T05:06:23+09:00",
-   "sourceTextSha256": "41457ab687d67d4d00abf51ef0d5e317a68f372e234798a8b3d8737858db090d",
+   "detailCheckedAt": "2026-12-05T00:22:28+09:00",
+   "sourceTextSha256": "2470250e2b4f4103f88a495cdb245633f76f90cffcf2b31d87459766611a8526",
    "reviewRequired": true,
    "hash": "0649c934fc046843d0cc52ca539b3e069edbbf67e4d216dc8c491581cc662208",
    "history": [
