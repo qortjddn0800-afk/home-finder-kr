@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T13:01:11+09:00",
+ "updatedAt": "2026-12-04T14:25:44+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -1650,8 +1650,8 @@
    "start": "2026-12-08",
    "end": "2026-12-09",
    "winnerDate": "2027-02-24",
-   "detailCheckedAt": "2026-12-02T12:30:27+09:00",
-   "sourceTextSha256": "d119ad510c605c6198ffcae1f710fecb3e1c8e7c957cba62ee9b74e2586bd586",
+   "detailCheckedAt": "2026-12-04T14:25:38+09:00",
+   "sourceTextSha256": "17befa78c0d532ccd003435f34d1c77bee71888d14a2cb9237bca756ec148ced",
    "reviewRequired": true,
    "hash": "1bc43eef6d3b3abfb666ac8a7159a255fc0dc7df90b534031c63a265c62bc50a",
    "history": [
@@ -1761,8 +1761,8 @@
    "start": "2026-12-08",
    "end": "2026-12-09",
    "winnerDate": "2027-02-24",
-   "detailCheckedAt": "2026-12-02T12:30:24+09:00",
-   "sourceTextSha256": "5b56e3c93e965c05ff39218de79b503017547d23e0faf5c48cfa4633a7d7b2c2",
+   "detailCheckedAt": "2026-12-04T14:25:35+09:00",
+   "sourceTextSha256": "1add6dd200a86c535dea5334a058620bc3753cd82ea4bd22a89058f45dfa687f",
    "reviewRequired": true,
    "hash": "00ac9004958c44659ce1068d6c324bdbfdfe7f2b917593b878631bcafbc2c166",
    "history": [
@@ -3986,8 +3986,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-04T13:00:40+09:00",
-   "sourceTextSha256": "884f5e5907ff8f7247f44a2aeffb687bff760d41b05bdb6c29e7a5abe729b83d",
+   "detailCheckedAt": "2026-12-04T14:25:14+09:00",
+   "sourceTextSha256": "621de0f9149e6452aa2a96b3d1042fa8d7fa8cc72d895609831d0956014a0cab",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -4911,8 +4911,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-04T13:00:36+09:00",
-   "sourceTextSha256": "138888fe9dc13c6b90ced71063b2a19905010d1de3dc1e8e5ad498885bdf85b3",
+   "detailCheckedAt": "2026-12-04T14:25:10+09:00",
+   "sourceTextSha256": "fac71f2f90762f31c379639ae400b0b5b5fa56d860a47eb8eab410ffde6a013c",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -8656,8 +8656,8 @@
    "end": "2026-11-30",
    "documentResult": "2026-12-09",
    "winnerDate": "2027-03-25",
-   "detailCheckedAt": "2026-12-02T12:30:18+09:00",
-   "sourceTextSha256": "9ada92debfca0bde0162cbde2da3210f284e8930768ad6f7be2b50cf241daddb",
+   "detailCheckedAt": "2026-12-04T14:25:32+09:00",
+   "sourceTextSha256": "a8d595884a267e94e259ab942149d45e29eac2910196289e33a2162a46fd39eb",
    "reviewRequired": true,
    "hash": "2e59993d7dcba7a6857c8c15cda9c9163f55c45e38c02f4ad8bae48571da6404",
    "history": [
@@ -9232,8 +9232,8 @@
    "end": "2026-11-30",
    "documentResult": "2026-12-18",
    "winnerDate": "2027-03-04",
-   "detailCheckedAt": "2026-12-02T12:30:16+09:00",
-   "sourceTextSha256": "4bb3c10648ab5d6bb8f82554832ee12f53eb2c9b2cb6de8bc3fbdd67814b70f4",
+   "detailCheckedAt": "2026-12-04T14:25:29+09:00",
+   "sourceTextSha256": "1692144741ff19e5bac3a8cb56c9b4eefabb67c83db449be5b2a182d52b29f41",
    "reviewRequired": true,
    "hash": "f700e2aa619bce3876819bd00061014c2c29bdd1cd014232fa2900f2668e5ab8",
    "history": [
@@ -11846,8 +11846,8 @@
    "end": "2026-11-26",
    "documentResult": "2026-12-11",
    "winnerDate": "2027-03-25",
-   "detailCheckedAt": "2026-12-02T09:50:52+09:00",
-   "sourceTextSha256": "781a916a9425c73fa01276fa1f6c2e48c48df6dd0108227554b332891e3984c5",
+   "detailCheckedAt": "2026-12-04T14:25:20+09:00",
+   "sourceTextSha256": "e8552e4677cd7f9e7fbfb90fd74713108493e07dff39592d9af8be547c198813",
    "reviewRequired": true,
    "hash": "67f8d6b9f1d204c8d5bb1709f06e79cec2d2052c3ae14e3ee61b01d1f7954979",
    "history": [
@@ -13016,8 +13016,8 @@
    "start": "2026-11-25",
    "end": "2026-11-27",
    "winnerDate": "2027-03-10",
-   "detailCheckedAt": "2026-12-02T14:51:38+09:00",
-   "sourceTextSha256": "fac512239e459a03efa07a78cf6b468ddbb75416c770ee50b2505d0d6e6d21fc",
+   "detailCheckedAt": "2026-12-04T14:25:44+09:00",
+   "sourceTextSha256": "c20734ef58de0a3ea38e173d6162d55c7dbdfb93773ce0142cb15d495c96cd69",
    "reviewRequired": true,
    "hash": "63f4597051c952407259c52d36697e1d8ba89a3e932f2056159b6495bac943d8",
    "history": [
@@ -13361,8 +13361,8 @@
    "end": "2026-11-25",
    "documentResult": "2026-12-07",
    "winnerDate": "2027-04-15",
-   "detailCheckedAt": "2026-12-02T12:30:29+09:00",
-   "sourceTextSha256": "61158b3a3cdcaa878fdb5a14f6ed064f90c16eba1fa21621d73c176ccda60739",
+   "detailCheckedAt": "2026-12-04T14:25:41+09:00",
+   "sourceTextSha256": "239432d4c76ec57a2b04908e42a093f4e7b107afc680e6fe75ba6401890d3fec",
    "reviewRequired": true,
    "hash": "c25d93e793ee8e7044d2924c662663c45d830c15d4569526400328f62ead2a1a",
    "history": [
@@ -28774,8 +28774,8 @@
    "start": "2026-12-14",
    "end": "2026-12-15",
    "winnerDate": "2027-03-31",
-   "detailCheckedAt": "2026-12-02T12:30:13+09:00",
-   "sourceTextSha256": "f6a02dc9a8c0cf40a74436abf5820043ffc63da0ca3eb34790b9393bfd237035",
+   "detailCheckedAt": "2026-12-04T14:25:26+09:00",
+   "sourceTextSha256": "6b3dd408c77ff64eb84f862260d2ea625da72bf06c993ab13f7887847ae30262",
    "reviewRequired": true,
    "hash": "29d2eadec6320efc5d1f49028596b4706a9dfecc314d2c9efe6acd098eb25117",
    "history": [
@@ -28840,8 +28840,8 @@
    "end": "2026-12-16",
    "documentResult": "2026-12-23",
    "winnerDate": "2027-03-16",
-   "detailCheckedAt": "2026-12-02T12:30:05+09:00",
-   "sourceTextSha256": "ad603f4da6029123662be5582585007a2ac1e2aa730da89525f47d7083e85ddd",
+   "detailCheckedAt": "2026-12-04T14:25:23+09:00",
+   "sourceTextSha256": "a322b753535f3b35dd67e634d6473e1df8d403b7a35162bee8eb3822d35ca902",
    "reviewRequired": true,
    "hash": "b60bdcc91d744a2aadf43088562b24e8acce044b03e27a4b50802a0b0724b6ef",
    "history": [
@@ -29478,6 +29478,72 @@
      "at": "2026-12-04T11:30:53+09:00",
      "hash": "901c7e50b15660a7fedd07cf4b9485c221e4155dd3ca99e807d570aff4f11011",
      "title": "구미인의 50년 공공임대주택 예비입주자 모집 공고",
+     "status": "공고중"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021161",
+   "agency": "LH",
+   "type": "국민임대",
+   "region": "경기도",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021161&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+   "published": "2026-12-04",
+   "postingEnd": "2026-12-16",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "하남풍산3단지 국민임대 예비입주자 모집",
+    "published": "2026-12-04",
+    "postingEnd": "2026-12-16",
+    "status": "공고중",
+    "region": "경기도",
+    "type": "국민임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021161&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+   },
+   "status": "공고중",
+   "title": "하남풍산3단지 국민임대 예비입주자 모집",
+   "units": [
+    {
+     "complex": "하남풍산3 (A-3블럭) 국민임대주택",
+     "address": "경기도 하남시 덕풍동로 90(덕풍동,휴먼시아 새뜰마을)",
+     "lat": 37.5496639,
+     "lng": 127.2086735,
+     "name": "하남풍산3 (A-3블럭) 국민임대주택 39.48",
+     "unitType": "39.48",
+     "group": null,
+     "area": 39.48,
+     "floorplan": null,
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 20,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021161&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "첨부1.국민임대예비입주자모집공고문하남풍산3.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69763954"
+    },
+    {
+     "title": "첨부2.국민임대예비입주자모집공고문하남풍산3.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69763955"
+    }
+   ],
+   "start": "2026-12-15",
+   "end": "2026-12-16",
+   "documentResult": "2026-12-29",
+   "winnerDate": "2027-05-07",
+   "detailCheckedAt": "2026-12-04T14:25:17+09:00",
+   "sourceTextSha256": "c58f5e1ade981329dc3b2ee9f0d3d0719d9497f3e3732057779cda73fd149591",
+   "reviewRequired": true,
+   "hash": "f9d8c81a9e93dd3d802a2e803744b3300160f280e3882e9cc1ff8161955ffbf7",
+   "history": [
+    {
+     "at": "2026-12-04T14:25:44+09:00",
+     "hash": "f9d8c81a9e93dd3d802a2e803744b3300160f280e3882e9cc1ff8161955ffbf7",
+     "title": "하남풍산3단지 국민임대 예비입주자 모집",
      "status": "공고중"
     }
    ]
