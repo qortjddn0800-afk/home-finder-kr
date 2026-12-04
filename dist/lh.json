@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T08:57:39+09:00",
+ "updatedAt": "2026-12-04T11:30:53+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -2344,8 +2344,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-02T06:09:03+09:00",
-   "sourceTextSha256": "aaa7f8698712301dfb3f56465abe8d550752d76e7d19ccc7378609fdfbd6eec7",
+   "detailCheckedAt": "2026-12-04T11:30:35+09:00",
+   "sourceTextSha256": "15eb4bb397aa2e1cd41432908a397e4d960dfcac3c2846025936b9ba730788b1",
    "reviewRequired": true,
    "hash": "5bc07888aa4a4dfbf6b8d0c399c9614cce2df535445116a8c322671305bdf6c1",
    "history": [
@@ -2406,8 +2406,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-02T07:53:34+09:00",
-   "sourceTextSha256": "743f5d31a8726f45b0fcfd61f72b07cc4df2dbe02c606ba6d881ca61b7bd1338",
+   "detailCheckedAt": "2026-12-04T11:30:49+09:00",
+   "sourceTextSha256": "5efc92ef92dc1e8c3e8fd9a1ae4379342c8add10ef0dd76b3794a2d2e2a79a07",
    "reviewRequired": true,
    "hash": "b73b39e6e9b0072c29f9f906be54173cc2f488b41f306555f645c1c60b46334f",
    "history": [
@@ -3986,8 +3986,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-04T08:57:11+09:00",
-   "sourceTextSha256": "66a96adccd556eead0fb152349441d4dc90fdb36a8b13aced47ccd60839eab44",
+   "detailCheckedAt": "2026-12-04T11:30:17+09:00",
+   "sourceTextSha256": "943d12cd9e59edf79a96372c81c16a3d55f8ce73fce7ed55a1e18e9a8c7013f6",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -4911,8 +4911,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-04T08:57:08+09:00",
-   "sourceTextSha256": "d10e06a51f86249857fbcf7d58451f1a6b0f607fce4b7611e793c712a6dbf8f3",
+   "detailCheckedAt": "2026-12-04T11:30:13+09:00",
+   "sourceTextSha256": "802915ce6666f91672747edec136f0d58016fdb1af367c782ba6a2755f174006",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -4980,8 +4980,8 @@
    "start": "2026-11-30",
    "end": "2026-12-04",
    "winnerDate": "2027-03-25",
-   "detailCheckedAt": "2026-12-02T06:08:58+09:00",
-   "sourceTextSha256": "711d246f7d891b3c5309d75e1f131fce4efad73f8ac9a98a26089e9635bfcbe9",
+   "detailCheckedAt": "2026-12-04T11:30:32+09:00",
+   "sourceTextSha256": "5cb4ed443b82bde07b9959cdc1f9e434be85bb0e2dd92b5f9d15c00c2864e5c5",
    "reviewRequired": true,
    "hash": "5768534865c9dc2f830a0d9343fabc6aec2d1d559409bc38c99b068eaf6bbc4c",
    "history": [
@@ -8572,8 +8572,8 @@
    "end": "2026-11-26",
    "documentResult": "2026-12-10",
    "winnerDate": "2027-03-12",
-   "detailCheckedAt": "2026-12-02T06:09:20+09:00",
-   "sourceTextSha256": "79e7b37efed2d60c42b50417cf530170b558e67170c2fada18b879ffe4972910",
+   "detailCheckedAt": "2026-12-04T11:30:42+09:00",
+   "sourceTextSha256": "72b5c44950071f5d002bae68d0467af44273b8f3ea21aee63aaff1c9ec0e2e6a",
    "reviewRequired": true,
    "hash": "fda68f9bf63f4eac2b13bbc15ae272e9a04f41df7ec5bd8b7baace83d1abe47f",
    "history": [
@@ -8848,8 +8848,8 @@
    "end": "2026-11-26",
    "documentResult": "2026-12-11",
    "winnerDate": "2027-03-19",
-   "detailCheckedAt": "2026-12-02T06:09:11+09:00",
-   "sourceTextSha256": "32f9f1469e1b0918b1e9541a0de5ccec4154efbfdf78df2ebe1c288b512f6e88",
+   "detailCheckedAt": "2026-12-04T11:30:39+09:00",
+   "sourceTextSha256": "a39a6fe0e4811a4a44659f8f8e261b16347b45fe4117040e8ca6560a241e9d56",
    "reviewRequired": true,
    "hash": "d9ef3c714c21b410db8ec5fc76a8bacc43b3e95ff71fed453c5ecff7bc5529b9",
    "history": [
@@ -11951,8 +11951,8 @@
    "end": "2026-11-27",
    "documentResult": "2026-12-10",
    "winnerDate": "2027-03-04",
-   "detailCheckedAt": "2026-12-02T06:09:23+09:00",
-   "sourceTextSha256": "8b2eeab65a9d52d1a7f4457aacb24d30826c8ef003f2ab86a9953fae72b99572",
+   "detailCheckedAt": "2026-12-04T11:30:46+09:00",
+   "sourceTextSha256": "48999c655ff4ceb4e99ddc0fc05151c9e3c0f12fdde6ab3fb86e11571ecc2c77",
    "reviewRequired": true,
    "hash": "eff8933f75fc592cc025f648dc827b600c19590abef4026570e4f3ee4e49e3a9",
    "history": [
@@ -12108,8 +12108,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-02T07:53:40+09:00",
-   "sourceTextSha256": "c33ba1148c39611fec118edcbff1773a18be8b7f676e7baa5c946024a291ee75",
+   "detailCheckedAt": "2026-12-04T11:30:53+09:00",
+   "sourceTextSha256": "4af8cb9af2fc6abeb5733b8fd37a220b3442ad06b53dfdb45ae5937e860bfca0",
    "reviewRequired": true,
    "hash": "9fc681d4648949311e5a843ac8492fbb226435916448fdcf6cf7229c8253af68",
    "history": [
@@ -29266,6 +29266,218 @@
      "at": "2026-12-03T22:01:50+09:00",
      "hash": "89f889edc4f2be002be7388ef5c9e18d54d4f74971e5a7c050520efc1649ca5b",
      "title": "[서울지역본부] 26년 4차 청년 매입임대주택 예비입주자 모집공고",
+     "status": "공고중"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021166",
+   "agency": "LH",
+   "type": "집주인임대",
+   "region": "경기도",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021166&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=36&mi=1026",
+   "published": "2026-12-04",
+   "postingEnd": "2026-12-22",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "[경기남부] 집주인 임대주택 예비입주자 모집공고",
+    "published": "2026-12-04",
+    "postingEnd": "2026-12-22",
+    "status": "공고중",
+    "region": "경기도",
+    "type": "집주인임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021166&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=36&mi=1026"
+   },
+   "status": "공고중",
+   "title": "[경기남부] 집주인 임대주택 예비입주자 모집공고",
+   "units": [],
+   "attachments": [
+    {
+     "title": "경기남부집주인임대주택입주자모집공고문(2026.12.04).hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69761237"
+    },
+    {
+     "title": "경기남부집주인임대주택입주자모집공고문(2026.12.04).pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69761239"
+    }
+   ],
+   "start": null,
+   "end": null,
+   "detailCheckedAt": "2026-12-04T11:30:20+09:00",
+   "sourceTextSha256": "0f44f224cccbacde038aad77047a7a0ef1e60e4b05ebaaad46b4c66cd21cc36d",
+   "reviewRequired": true,
+   "hash": "10844925f14fab1b2952072f11bde0dbfaa7b9dff91bc0fcf2abc0a4f3f78068",
+   "history": [
+    {
+     "at": "2026-12-04T11:30:53+09:00",
+     "hash": "10844925f14fab1b2952072f11bde0dbfaa7b9dff91bc0fcf2abc0a4f3f78068",
+     "title": "[경기남부] 집주인 임대주택 예비입주자 모집공고",
+     "status": "공고중"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021155",
+   "agency": "LH",
+   "type": "영구임대",
+   "region": "전북특별자치도",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021155&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
+   "published": "2026-12-04",
+   "postingEnd": "2026-12-15",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "군산나운4 영구임대주택 입주자격완화 예비입주자 모집 공고",
+    "published": "2026-12-04",
+    "postingEnd": "2026-12-15",
+    "status": "공고중",
+    "region": "전북특별자치도",
+    "type": "영구임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021155&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
+   },
+   "status": "공고중",
+   "title": "군산나운4 영구임대주택 입주자격완화 예비입주자 모집 공고",
+   "units": [
+    {
+     "complex": "군산나운4단지",
+     "address": "전북특별자치도 군산시 문화로 36(나운동,군산 나운 영구임대아파트)",
+     "lat": 35.9688408,
+     "lng": 126.7097936,
+     "name": "군산나운4단지 26.37",
+     "unitType": "26.37",
+     "group": null,
+     "area": 26.37,
+     "floorplan": null,
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 500,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021155&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
+    },
+    {
+     "complex": "군산나운4단지",
+     "address": "전북특별자치도 군산시 문화로 36(나운동,군산 나운 영구임대아파트)",
+     "lat": 35.9688408,
+     "lng": 126.7097936,
+     "name": "군산나운4단지 A형",
+     "unitType": "A형",
+     "group": null,
+     "area": 26.37,
+     "floorplan": null,
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 15,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021155&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
+    },
+    {
+     "complex": "군산나운4단지",
+     "address": "전북특별자치도 군산시 문화로 36(나운동,군산 나운 영구임대아파트)",
+     "lat": 35.9688408,
+     "lng": 126.7097936,
+     "name": "군산나운4단지 B형",
+     "unitType": "B형",
+     "group": null,
+     "area": 26.37,
+     "floorplan": null,
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 10,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021155&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "군산시(군산나운4)영구임대주택입주자격2차완화예비입주자모집공고문(모집공고일2026.12.04.).hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69765582"
+    },
+    {
+     "title": "군산시(군산나운4)영구임대주택입주자격2차완화예비입주자모집공고문(모집공고일2026.12.04.).pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69765584"
+    }
+   ],
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "documentResult": "2026-12-16",
+   "winnerDate": "2027-03-12",
+   "detailCheckedAt": "2026-12-04T11:30:28+09:00",
+   "sourceTextSha256": "4e05f6725c0af406f4635ff18edab7d749183b7c90d773010bd65c77b0ef3b0d",
+   "reviewRequired": true,
+   "hash": "356c774a6c5f026d2d8e86f6fe7d646792dba234a87f86030cfeb6598b9fd4b9",
+   "history": [
+    {
+     "at": "2026-12-04T11:30:53+09:00",
+     "hash": "356c774a6c5f026d2d8e86f6fe7d646792dba234a87f86030cfeb6598b9fd4b9",
+     "title": "군산나운4 영구임대주택 입주자격완화 예비입주자 모집 공고",
+     "status": "공고중"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021164",
+   "agency": "LH",
+   "type": "공공임대",
+   "region": "경상북도",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021164&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+   "published": "2026-12-04",
+   "postingEnd": "2026-12-22",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "구미인의 50년 공공임대주택 예비입주자 모집 공고",
+    "published": "2026-12-04",
+    "postingEnd": "2026-12-22",
+    "status": "공고중",
+    "region": "경상북도",
+    "type": "공공임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021164&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026"
+   },
+   "status": "공고중",
+   "title": "구미인의 50년 공공임대주택 예비입주자 모집 공고",
+   "units": [
+    {
+     "complex": "구미인의",
+     "address": "경상북도 구미시 인동16길 48-1(진평동,구미인의주공아파트)",
+     "lat": 36.0971448,
+     "lng": 128.4203853,
+     "name": "구미인의 39",
+     "unitType": "39",
+     "group": null,
+     "area": 39.64,
+     "floorplan": null,
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 50,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021164&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "구미인의50년공공임대주택예비입주자모집공고(2026.12.04.공고).pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69731860"
+    },
+    {
+     "title": "구미인의50년공공임대주택예비입주자모집공고(2026.12.04.공고).pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69731857"
+    }
+   ],
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "documentResult": "2026-12-29",
+   "winnerDate": "2027-02-19",
+   "detailCheckedAt": "2026-12-04T11:30:24+09:00",
+   "sourceTextSha256": "f66239b339ae1c99bc884e524f364e56260c05c1c0c962153145e12dbb806e88",
+   "reviewRequired": true,
+   "hash": "901c7e50b15660a7fedd07cf4b9485c221e4155dd3ca99e807d570aff4f11011",
+   "history": [
+    {
+     "at": "2026-12-04T11:30:53+09:00",
+     "hash": "901c7e50b15660a7fedd07cf4b9485c221e4155dd3ca99e807d570aff4f11011",
+     "title": "구미인의 50년 공공임대주택 예비입주자 모집 공고",
      "status": "공고중"
     }
    ]
