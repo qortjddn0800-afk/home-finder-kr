@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T17:36:58+09:00",
+ "updatedAt": "2026-12-05T18:37:32+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -1656,8 +1656,8 @@
    "start": "2026-12-08",
    "end": "2026-12-09",
    "winnerDate": "2027-02-24",
-   "detailCheckedAt": "2026-12-04T14:25:38+09:00",
-   "sourceTextSha256": "17befa78c0d532ccd003435f34d1c77bee71888d14a2cb9237bca756ec148ced",
+   "detailCheckedAt": "2026-12-05T18:37:09+09:00",
+   "sourceTextSha256": "0ac556c8dd7a333a44df118bf22eb1bd4684c4de32f525305e7f6169dada9796",
    "reviewRequired": true,
    "hash": "1bc43eef6d3b3abfb666ac8a7159a255fc0dc7df90b534031c63a265c62bc50a",
    "history": [
@@ -1767,8 +1767,8 @@
    "start": "2026-12-08",
    "end": "2026-12-09",
    "winnerDate": "2027-02-24",
-   "detailCheckedAt": "2026-12-04T14:25:35+09:00",
-   "sourceTextSha256": "1add6dd200a86c535dea5334a058620bc3753cd82ea4bd22a89058f45dfa687f",
+   "detailCheckedAt": "2026-12-05T18:37:06+09:00",
+   "sourceTextSha256": "5886f777615e6996b3d1f3ffd7fa4e017244ad3d1b5a670f483a64654b25ba89",
    "reviewRequired": true,
    "hash": "00ac9004958c44659ce1068d6c324bdbfdfe7f2b917593b878631bcafbc2c166",
    "history": [
@@ -3998,8 +3998,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-05T17:36:31+09:00",
-   "sourceTextSha256": "d921884636d17a77df519c70f7c1cabb6d538523dab43c1a08b6e37351bb861f",
+   "detailCheckedAt": "2026-12-05T18:37:00+09:00",
+   "sourceTextSha256": "968c744a856e049df8c8f41455ca8b55cec3f48e671f1d0602ed5d17866f0061",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -4923,8 +4923,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-05T17:36:28+09:00",
-   "sourceTextSha256": "8c317462ad0c1d28c79fd098e9c4bccb2226c80cb3edfdd869c3ab64c705f266",
+   "detailCheckedAt": "2026-12-05T18:36:56+09:00",
+   "sourceTextSha256": "ea7e870aaf06a1ce16d26614ebced055b095ef943978d8d5f5905c89d2a163f6",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -8674,8 +8674,8 @@
    "end": "2026-11-30",
    "documentResult": "2026-12-09",
    "winnerDate": "2027-03-25",
-   "detailCheckedAt": "2026-12-04T14:25:32+09:00",
-   "sourceTextSha256": "a8d595884a267e94e259ab942149d45e29eac2910196289e33a2162a46fd39eb",
+   "detailCheckedAt": "2026-12-05T18:37:03+09:00",
+   "sourceTextSha256": "65f5af209818ce640c8b7b0da380537f8a0c1c876be17f2ad9a788c337988ce4",
    "reviewRequired": true,
    "hash": "2e59993d7dcba7a6857c8c15cda9c9163f55c45e38c02f4ad8bae48571da6404",
    "history": [
@@ -11038,8 +11038,8 @@
    "end": "2026-11-26",
    "documentResult": "2026-12-11",
    "winnerDate": "2027-03-25",
-   "detailCheckedAt": "2026-12-04T15:42:13+09:00",
-   "sourceTextSha256": "465a1d9612de83046635eeef7e0db8472e31802749b924ed85e3bb4b2df1c0fb",
+   "detailCheckedAt": "2026-12-05T18:37:32+09:00",
+   "sourceTextSha256": "39ffe601ae61f9bd99357a480faf904ee1f0b26495513f47ab76cacc10d7ff06",
    "reviewRequired": true,
    "hash": "2b329cb11032939c7c8825597cd7867e26777a3deabc1c211bafc79992516e68",
    "history": [
@@ -12304,8 +12304,8 @@
    "start": "2026-11-23",
    "end": "2026-11-27",
    "winnerDate": "2027-04-06",
-   "detailCheckedAt": "2026-12-04T15:42:09+09:00",
-   "sourceTextSha256": "4caec1f88c87b00b2ae5f594217f0249cfe81e82f90b214a4287a65e8574ada8",
+   "detailCheckedAt": "2026-12-05T18:37:29+09:00",
+   "sourceTextSha256": "78a12dd438d629c763ad53a4548adb61e7db39a9bd681025f8126f811102941b",
    "reviewRequired": true,
    "hash": "00b14dbad8fe982ad2d95a2f552b38511681e1455d27a3b5bf242ae59e3e24df",
    "history": [
@@ -12817,8 +12817,8 @@
    "end": "2026-11-27",
    "documentResult": "2026-12-10",
    "winnerDate": "2027-04-06",
-   "detailCheckedAt": "2026-12-04T15:42:03+09:00",
-   "sourceTextSha256": "535c4c16ad9450b1e34b33952d99b4224dab30e2aafbf489122d8cbd76a19a22",
+   "detailCheckedAt": "2026-12-05T18:37:22+09:00",
+   "sourceTextSha256": "8563a1034a37a0f750ac685dff0664e907dffb3cb4dd87b2f4dabf0fea6e69e4",
    "reviewRequired": true,
    "hash": "641800b93fbb97182f05e98de52d7bf7a0e0588702e551b5776bba026ebef769",
    "history": [
@@ -13034,8 +13034,8 @@
    "start": "2026-11-25",
    "end": "2026-11-27",
    "winnerDate": "2027-03-10",
-   "detailCheckedAt": "2026-12-04T14:25:44+09:00",
-   "sourceTextSha256": "c20734ef58de0a3ea38e173d6162d55c7dbdfb93773ce0142cb15d495c96cd69",
+   "detailCheckedAt": "2026-12-05T18:37:15+09:00",
+   "sourceTextSha256": "5dcbda71ad17f92d007c61fc8ff43b44b1f024e86416a7c5ad83d9ba5194d5a2",
    "reviewRequired": true,
    "hash": "63f4597051c952407259c52d36697e1d8ba89a3e932f2056159b6495bac943d8",
    "history": [
@@ -13379,8 +13379,8 @@
    "end": "2026-11-25",
    "documentResult": "2026-12-07",
    "winnerDate": "2027-04-15",
-   "detailCheckedAt": "2026-12-04T14:25:41+09:00",
-   "sourceTextSha256": "239432d4c76ec57a2b04908e42a093f4e7b107afc680e6fe75ba6401890d3fec",
+   "detailCheckedAt": "2026-12-05T18:37:12+09:00",
+   "sourceTextSha256": "df1a4d1099bfdac579529483116704e993965dc660ffeb8c13a6f52c12cedfeb",
    "reviewRequired": true,
    "hash": "c25d93e793ee8e7044d2924c662663c45d830c15d4569526400328f62ead2a1a",
    "history": [
@@ -13541,8 +13541,8 @@
    "start": "2026-11-23",
    "end": "2026-11-25",
    "winnerDate": "2027-04-30",
-   "detailCheckedAt": "2026-12-04T15:41:59+09:00",
-   "sourceTextSha256": "cae5c63add86c9143da2b6414c5bdf44ae16c1b95cf2886da157a13fb1ba20a0",
+   "detailCheckedAt": "2026-12-05T18:37:19+09:00",
+   "sourceTextSha256": "6dcceed3fb0a61074811aee3e652631342b0929e18876dfb17fc6f398214e855",
    "reviewRequired": true,
    "hash": "0d6f2231a413c6020a74ee5ee60aa23f114dcc90b5b6b11fc3148532439326da",
    "history": [
@@ -13916,8 +13916,8 @@
    "start": "2026-10-15",
    "end": "2026-11-12",
    "winnerDate": "2026-11-12",
-   "detailCheckedAt": "2026-12-04T15:42:06+09:00",
-   "sourceTextSha256": "adda900ea1d80d354e24e18225ae303f7002f76f1715df16ecbc20f31cc2bd29",
+   "detailCheckedAt": "2026-12-05T18:37:26+09:00",
+   "sourceTextSha256": "70693b7478ac5cefd860396d72e257cfb14a1262a6d3a896fc2aa0dd39b4c637",
    "reviewRequired": true,
    "hash": "c0d9cda0386c4647238a75dfe3291da116ccdacaf4071cdd2e82867e89a5f51d",
    "history": [
