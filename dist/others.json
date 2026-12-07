@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T04:39:53+09:00",
+  "updatedAt": "2026-12-08T05:48:11+09:00",
   "verifiedAt": "2026-11-30T11:57:48+09:00",
   "notices": [
     {
@@ -4675,7 +4675,7 @@
       "winnerDate": "2027-03-18",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "aff7b3f523f90584823ef509041218a647a8e2783868df3f0e4d3b297da2a318",
-      "lastSeenAt": "2026-12-08T04:39:40+09:00",
+      "lastSeenAt": "2026-12-08T05:47:55+09:00",
       "version": 2,
       "history": [
         {
@@ -4702,7 +4702,7 @@
       "winnerDate": "2027-03-25",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "c7afb0cfee6240e11ad5a9f6be26db4595a42bf42824e79c1f301a4cd055c640",
-      "lastSeenAt": "2026-12-08T04:39:40+09:00",
+      "lastSeenAt": "2026-12-08T05:47:55+09:00",
       "version": 2,
       "history": [
         {
@@ -4837,7 +4837,7 @@
       "winnerDate": "2027-01-26",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "737117321aa75b6fb448e12a67897419f6db95db12828ab93755dbdfe621ddde",
-      "lastSeenAt": "2026-12-08T04:39:40+09:00",
+      "lastSeenAt": "2026-12-08T05:47:55+09:00",
       "version": 2,
       "history": [
         {
@@ -4864,7 +4864,7 @@
       "winnerDate": null,
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "a720b893d9985501f0e90093ec7c6d2a90ef206e2eefce4acddab068ef129790",
-      "lastSeenAt": "2026-12-08T04:39:40+09:00",
+      "lastSeenAt": "2026-12-08T05:47:55+09:00",
       "version": 2,
       "history": [
         {
@@ -4891,7 +4891,7 @@
       "winnerDate": "2027-01-27",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "7f7759cb830f0b171fe48abc9681fe993634ab39e7175c2b3560ef61f35dedf8",
-      "lastSeenAt": "2026-12-08T04:39:40+09:00",
+      "lastSeenAt": "2026-12-08T05:47:55+09:00",
       "version": 2,
       "history": [
         {
@@ -4918,7 +4918,7 @@
       "winnerDate": "2027-01-27",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "fffb5858b5fa8774b33996501477c123d40a61942eb8e66daa02e3acb05c35ee",
-      "lastSeenAt": "2026-12-08T04:39:40+09:00",
+      "lastSeenAt": "2026-12-08T05:47:55+09:00",
       "version": 2,
       "history": [
         {
@@ -4954,7 +4954,7 @@
       "totalSupply": 900,
       "supplySource": "https://www.khug.or.kr/hug/homepage_file_upload/jeonse_notice_260930.pdf#page=2",
       "digest": "bbfbccd4e2204d7a47ad3b3abdab461ce3067015a29bf7b8d3daf4689675ffa8",
-      "lastSeenAt": "2026-12-08T04:39:53+09:00",
+      "lastSeenAt": "2026-12-08T05:48:11+09:00",
       "version": 1,
       "history": []
     },
@@ -4974,7 +4974,7 @@
       "winnerDate": "2027-03-16",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "3f258a0d1fcceb19fed497dd13644bfa90a229633f76301a2f09b94eefb2a1ab",
-      "lastSeenAt": "2026-12-08T04:39:40+09:00",
+      "lastSeenAt": "2026-12-08T05:47:55+09:00",
       "version": 1,
       "history": []
     },
@@ -4994,7 +4994,7 @@
       "winnerDate": "2027-02-19",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "f9dd16fc017d1bf6fcb342e5aa2cc4fc06830fa00657fa0cbbcf9d7ae9061880",
-      "lastSeenAt": "2026-12-08T04:39:40+09:00",
+      "lastSeenAt": "2026-12-08T05:47:55+09:00",
       "version": 1,
       "history": []
     },
@@ -5014,7 +5014,7 @@
       "winnerDate": null,
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "bfc422c2ce067005392bc39b7b643d0fa4aeca70c5c48a8c1e004c2f7ea878fd",
-      "lastSeenAt": "2026-12-08T04:39:40+09:00",
+      "lastSeenAt": "2026-12-08T05:47:55+09:00",
       "version": 1,
       "history": []
     },
@@ -5153,7 +5153,7 @@
       "applyUrl": "https://naver.me/FWTZtUJF",
       "applyLinkKind": "공고 지정 신청 경로",
       "digest": "17709f89c69e379dd1bcbcbe3b802022e48529a5a927ad3d86b07e695b007d27",
-      "lastSeenAt": "2026-12-08T04:38:47+09:00",
+      "lastSeenAt": "2026-12-08T05:47:15+09:00",
       "version": 2,
       "history": [
         {
@@ -5241,7 +5241,7 @@
       "documentResult": "2026-12-09T13:00:00+09:00",
       "scheduleSource": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6928&menuNo=400008&optn1=2026-12-03",
       "digest": "6d7564b5c12634beb2da2c6e25fbc62aba61a8db394a2cf2e73ce697d1c130e0",
-      "lastSeenAt": "2026-12-08T04:38:47+09:00",
+      "lastSeenAt": "2026-12-08T05:47:15+09:00",
       "version": 3,
       "history": [
         {
@@ -5333,7 +5333,7 @@
       "applyUrl": "https://naver.me/xF4dALkS",
       "applyLinkKind": "공고 지정 신청 경로",
       "digest": "815fa25ee4efa27ca456a0723d706fc63133142cf775aee49ffd2af7ace15be5",
-      "lastSeenAt": "2026-12-08T04:38:47+09:00",
+      "lastSeenAt": "2026-12-08T05:47:15+09:00",
       "version": 2,
       "history": [
         {
@@ -5369,7 +5369,7 @@
       "documentResult": "2026-12-08T16:00:00+09:00",
       "scheduleSource": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6926&menuNo=400008&optn1=2026-12-03",
       "digest": "fe4e4525b334b2a77d1744035ddb6eb9b1e9dc663e2aa07c2a1beb126b91d68b",
-      "lastSeenAt": "2026-12-08T04:38:47+09:00",
+      "lastSeenAt": "2026-12-08T05:47:15+09:00",
       "version": 3,
       "history": [
         {
@@ -5461,7 +5461,7 @@
       "applyUrl": "https://www.dg-summit.co.kr/",
       "applyLinkKind": "사업자 홈페이지",
       "digest": "7a8f416d0eeef285ce8f28312b5c41c9eb92db2a31109ba3b4d4ce8c2af14877",
-      "lastSeenAt": "2026-12-08T04:38:47+09:00",
+      "lastSeenAt": "2026-12-08T05:47:15+09:00",
       "version": 3,
       "history": [
         {
@@ -5545,7 +5545,7 @@
       "applyUrl": "https://naver.me/xCjHihhk",
       "applyLinkKind": "공고 지정 신청 경로",
       "digest": "5fb8e635a3cb35455eb5ca23c4650f6b4674e356eb32659d29d1525682fae399",
-      "lastSeenAt": "2026-12-08T04:38:47+09:00",
+      "lastSeenAt": "2026-12-08T05:47:15+09:00",
       "version": 1,
       "history": []
     },
@@ -5628,7 +5628,7 @@
       "applyUrl": "https://www.cvweston.com/",
       "applyLinkKind": "사업자 홈페이지",
       "digest": "7543fad3719b7c29223f41b331f9d99da48bd9b4e9aa68da07ed13a86c36f3ef",
-      "lastSeenAt": "2026-12-08T04:38:47+09:00",
+      "lastSeenAt": "2026-12-08T05:47:15+09:00",
       "version": 2,
       "history": [
         {
@@ -5710,7 +5710,7 @@
       "applyUrl": "https://naver.me/x9VbLhfT",
       "applyLinkKind": "공고 지정 신청 경로",
       "digest": "30c68455428d35196464c8f691e5f2b98b1733522eeadacb8474e2b97e818228",
-      "lastSeenAt": "2026-12-08T04:38:47+09:00",
+      "lastSeenAt": "2026-12-08T05:47:15+09:00",
       "version": 2,
       "history": [
         {
@@ -5792,7 +5792,7 @@
       "applyUrl": "https://naver.me/GtYK1AOl",
       "applyLinkKind": "공고 지정 신청 경로",
       "digest": "d95cabba10d09a97e8b2d10cecf1fb33740d342190c8630e4411e636222f6f1d",
-      "lastSeenAt": "2026-12-08T04:38:47+09:00",
+      "lastSeenAt": "2026-12-08T05:47:15+09:00",
       "version": 2,
       "history": [
         {
@@ -5874,7 +5874,7 @@
       "applyUrl": "https://naver.me/xM53fBr2",
       "applyLinkKind": "공고 지정 신청 경로",
       "digest": "08f024bdd8a99fd80591261e578cd2ae04e9ccdabd9ab23056c938c498bae34b",
-      "lastSeenAt": "2026-12-08T04:38:47+09:00",
+      "lastSeenAt": "2026-12-08T05:47:15+09:00",
       "version": 3,
       "history": [
         {
@@ -6005,7 +6005,7 @@
       "winnerDate": "2026-12-28",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "389141ee6232ba85c6c9abce9be7277f7b647b40db9a4515714db3f0813f2ca6",
-      "lastSeenAt": "2026-12-08T04:39:40+09:00",
+      "lastSeenAt": "2026-12-08T05:47:55+09:00",
       "version": 1,
       "history": []
     }
@@ -6014,35 +6014,36 @@
     {
       "agency": "서울시 청년안심주택",
       "status": "수집 성공",
-      "updatedAt": "2026-12-08T04:38:47+09:00",
-      "attemptedAt": "2026-12-08T04:38:06+09:00",
+      "updatedAt": "2026-12-08T05:47:15+09:00",
+      "attemptedAt": "2026-12-08T05:46:14+09:00",
       "count": 10
     },
     {
       "agency": "GH",
-      "status": "수집 성공",
+      "status": "수집 실패",
       "updatedAt": "2026-12-08T04:39:39+09:00",
-      "attemptedAt": "2026-12-08T04:38:47+09:00",
-      "count": 20
+      "attemptedAt": "2026-12-08T05:47:15+09:00",
+      "count": 20,
+      "error": "공식 서버 연결 실패"
     },
     {
       "agency": "마이홈",
       "status": "인증키 필요",
       "updatedAt": null,
-      "attemptedAt": "2026-12-08T04:39:53+09:00"
+      "attemptedAt": "2026-12-08T05:48:11+09:00"
     },
     {
       "agency": "HUG",
       "status": "수집 성공",
-      "updatedAt": "2026-12-08T04:39:53+09:00",
-      "attemptedAt": "2026-12-08T04:39:40+09:00",
+      "updatedAt": "2026-12-08T05:48:11+09:00",
+      "attemptedAt": "2026-12-08T05:47:55+09:00",
       "count": 1
     },
     {
       "agency": "SH",
       "status": "수집 성공",
-      "updatedAt": "2026-12-08T04:39:40+09:00",
-      "attemptedAt": "2026-12-08T04:39:39+09:00",
+      "updatedAt": "2026-12-08T05:47:55+09:00",
+      "attemptedAt": "2026-12-08T05:47:53+09:00",
       "count": 10
     },
     {
