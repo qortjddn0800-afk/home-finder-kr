@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T22:58:21+09:00",
+ "updatedAt": "2026-12-09T00:19:33+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -477,8 +477,8 @@
    "end": "2026-12-02",
    "documentResult": "2026-12-24",
    "winnerDate": "2027-02-26",
-   "detailCheckedAt": "2026-12-07T19:55:33+09:00",
-   "sourceTextSha256": "d8eb8aea818093484f349ac03cb314d564bbe1ad15f5ee05bf848bb52d2cae14",
+   "detailCheckedAt": "2026-12-09T00:19:19+09:00",
+   "sourceTextSha256": "e0a8de7175285b8c07bf9c1534fbb16068616f866e50d6c97a04c0f5a5891aeb",
    "reviewRequired": true,
    "hash": "777bca393f03bf7a4da5258f41d807cca05cd92c2ab92e6172df94929247791f",
    "history": [
@@ -4047,8 +4047,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-08T22:57:52+09:00",
-   "sourceTextSha256": "fc38b01ef874ce5edf5c8fc31b9abb692241821542727eb167e20bdccb41d037",
+   "detailCheckedAt": "2026-12-09T00:19:05+09:00",
+   "sourceTextSha256": "067724b24db567d784eb6600e00073144bed2821da5e78f41a1728b8f3625d9f",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -4972,8 +4972,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-08T22:57:48+09:00",
-   "sourceTextSha256": "3cc7b4d4fde0e62bea84c636840eb0f145cb5f412066aebb4e44052df85cbe54",
+   "detailCheckedAt": "2026-12-09T00:19:02+09:00",
+   "sourceTextSha256": "3e255a3e3ef61d59ce5ed7fe8dcc6246c8b9bed96034adb7223acd2f7b4b288b",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -7423,8 +7423,8 @@
    "end": "2026-12-02",
    "documentResult": "2026-12-15",
    "winnerDate": "2027-03-11",
-   "detailCheckedAt": "2026-12-07T19:55:39+09:00",
-   "sourceTextSha256": "8de3ee0b4631186c2a33cef6f15c06406a919ca286d98655d576bd92f7373553",
+   "detailCheckedAt": "2026-12-09T00:19:25+09:00",
+   "sourceTextSha256": "be858b017744da0ee2e4d5973987afc3193779c99738f15e39da2cfd2497b5a3",
    "reviewRequired": true,
    "hash": "43cfd3c455dfeec2212cad1191bd21be6b821162917454eb6f92c1c0bc7b0ab6",
    "history": [
@@ -8806,8 +8806,8 @@
    "documentResult": "2026-12-23",
    "winnerDate": "2027-03-30",
    "supersededBy": "2015122300021135",
-   "detailCheckedAt": "2026-12-07T19:55:30+09:00",
-   "sourceTextSha256": "690ac75bd04cb3ca130546b5680ef8cb00e32544bf4b14d73d8f2246e5fc650c",
+   "detailCheckedAt": "2026-12-09T00:19:16+09:00",
+   "sourceTextSha256": "9716d9321c170265ae8c2d36926c0fec8f2ea71020654e9c62892b434d83283c",
    "reviewRequired": true,
    "hash": "1cbc2bec5c66e001a976975fdab2dfa78b877ad59b1036f5f1c755d92a633243",
    "history": [
@@ -10620,8 +10620,8 @@
    "end": "2026-12-02",
    "documentResult": "2026-12-15",
    "winnerDate": "2027-03-16",
-   "detailCheckedAt": "2026-12-07T19:55:36+09:00",
-   "sourceTextSha256": "2a64fa899786ff5397360a02bef819bb3046a62cbe4b7993c20079c6c6445314",
+   "detailCheckedAt": "2026-12-09T00:19:22+09:00",
+   "sourceTextSha256": "9fe5df948429be8420865afc2a5e30accb01df47ac5fe2fe1fb659999ec85d92",
    "reviewRequired": true,
    "hash": "4e5b8d8fd8b5771cf512aa2bcd3dc6af7f012928d399cd1d20814082b200cd3d",
    "history": [
@@ -11093,8 +11093,8 @@
    "end": "2026-11-26",
    "documentResult": "2026-12-11",
    "winnerDate": "2027-03-25",
-   "detailCheckedAt": "2026-12-07T19:55:27+09:00",
-   "sourceTextSha256": "114c4e507fd8faa5f15ee149f593b66d28dc189c1a41be5aa19626be2bdb28ee",
+   "detailCheckedAt": "2026-12-09T00:19:13+09:00",
+   "sourceTextSha256": "56fccf6759f82aa3e57ae75da135d5b6645b0759b53c6aec1e478e1f7cc58440",
    "reviewRequired": true,
    "hash": "2b329cb11032939c7c8825597cd7867e26777a3deabc1c211bafc79992516e68",
    "history": [
@@ -12371,8 +12371,8 @@
    "start": "2026-11-23",
    "end": "2026-11-27",
    "winnerDate": "2027-04-06",
-   "detailCheckedAt": "2026-12-07T19:55:24+09:00",
-   "sourceTextSha256": "6a96049872b3fc6b63da398b886c6a525eeb1a7c733fe920cbf3d82bd03c7804",
+   "detailCheckedAt": "2026-12-09T00:19:10+09:00",
+   "sourceTextSha256": "e04a5b4d2bc604acc92dd3e3a000e1e8c9709676a7556516ad8209a5235847dd",
    "reviewRequired": true,
    "hash": "00b14dbad8fe982ad2d95a2f552b38511681e1455d27a3b5bf242ae59e3e24df",
    "history": [
@@ -13328,8 +13328,8 @@
    "start": "2026-12-01",
    "end": "2026-12-02",
    "winnerDate": "2026-12-09",
-   "detailCheckedAt": "2026-12-07T19:55:42+09:00",
-   "sourceTextSha256": "a1f397dcafaba1fd1a7e6662e6f58e02c78b764a03c8d7c22d5d9353d007a7e1",
+   "detailCheckedAt": "2026-12-09T00:19:28+09:00",
+   "sourceTextSha256": "2a0c0a94373dc936cbcbb73c3c6f1c4894a4bea1ae5e37926659437e3ad425c1",
    "reviewRequired": true,
    "hash": "1e0a5200ac583ad6f1bc32988ab9f019aa2df09b960410e8777c69783fa6a258",
    "history": [
@@ -13704,8 +13704,8 @@
    "end": "2026-12-04",
    "documentResult": "2026-12-11",
    "winnerDate": "2027-04-16",
-   "detailCheckedAt": "2026-12-07T21:14:15+09:00",
-   "sourceTextSha256": "6ef01a2cc78c5e49c20baddc710a4bb9e17b1e1611e9da9116d63c870d12c9a1",
+   "detailCheckedAt": "2026-12-09T00:19:33+09:00",
+   "sourceTextSha256": "f057324e8de7ba6fee0c8aac3077f633c42e4ea3cda24b7d0801546fb2517e1c",
    "reviewRequired": true,
    "hash": "32308527084b78a2ff80431dda314836cd62f091b2aa7ea0b9fcbe9bb0696648",
    "history": [
@@ -13823,8 +13823,8 @@
    "end": "2026-12-04",
    "documentResult": "2026-12-11",
    "winnerDate": "2027-04-16",
-   "detailCheckedAt": "2026-12-07T21:14:13+09:00",
-   "sourceTextSha256": "9747881ab9ccecdf7d941a56d07c68e237533f38238275d731441f26d470b6fa",
+   "detailCheckedAt": "2026-12-09T00:19:30+09:00",
+   "sourceTextSha256": "3f47ae2aac5b7384d439e93b73b9438ccadbb814617598324daefe7bd8caa8b7",
    "reviewRequired": true,
    "hash": "ef485194b2ec466efc5e25e2aad0abd8fbc4ed4c980e62683b37e283c21db2c0",
    "history": [
@@ -17205,12 +17205,12 @@
     "title": "포항블루밸리 행복주택 입주자모집(3개월분 임대료 면제, 선착순 동호지정)",
     "published": "2026-10-28",
     "postingEnd": "2026-12-08",
-    "status": "공고중",
+    "status": "접수마감",
     "region": "경상북도",
     "type": "행복주택",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020963&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수마감",
    "title": "포항블루밸리 행복주택 입주자모집(3개월분 임대료 면제, 선착순 동호지정)",
    "units": [
     {
@@ -17290,10 +17290,10 @@
    "start": "2026-11-10",
    "end": "2026-12-08",
    "winnerDate": "2026-12-08",
-   "detailCheckedAt": "2026-12-08T05:45:52+09:00",
-   "sourceTextSha256": "b4d44751a1085754b1c6abdf5d800a8210d4be3010bfc99618593ea0ec5a6efb",
+   "detailCheckedAt": "2026-12-09T00:19:08+09:00",
+   "sourceTextSha256": "122a370b5b636f5370c628036a91c0f1b9639b86f0ff1619d813aa72b5c6a31a",
    "reviewRequired": true,
-   "hash": "80e1e4d2f62e87ab3806f62dcdc11278c70a917572791d6ab0a1352b683ed7c9",
+   "hash": "32b90cc9ada37dd4df4d3e790c29b664ff2b91936fd726c6e036dafa4a373521",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -17318,6 +17318,12 @@
      "hash": "80e1e4d2f62e87ab3806f62dcdc11278c70a917572791d6ab0a1352b683ed7c9",
      "title": "포항블루밸리 행복주택 입주자모집(3개월분 임대료 면제, 선착순 동호지정)",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-09T00:19:33+09:00",
+     "hash": "32b90cc9ada37dd4df4d3e790c29b664ff2b91936fd726c6e036dafa4a373521",
+     "title": "포항블루밸리 행복주택 입주자모집(3개월분 임대료 면제, 선착순 동호지정)",
+     "status": "접수마감"
     }
    ]
   },
