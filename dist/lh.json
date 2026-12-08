@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T14:40:57+09:00",
+ "updatedAt": "2026-12-08T15:44:44+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -1018,12 +1018,12 @@
     "title": "충북지역본부[음성군] 든든전세주택 입주자 모집공고(분양전환형)",
     "published": "2026-11-26",
     "postingEnd": "2026-12-09",
-    "status": "접수중",
+    "status": "정정공고중",
     "region": "충청북도",
     "type": "매입임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021136&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
    },
-   "status": "접수중",
+   "status": "대체공고 있음",
    "title": "충북지역본부[음성군] 든든전세주택 입주자 모집공고(분양전환형)",
    "units": [],
    "attachments": [
@@ -1046,10 +1046,11 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-08T14:40:57+09:00",
-   "sourceTextSha256": "bbfe9efca64c41446e43b6703c47597c4bfe29510726d835a12b8febe0829ab2",
+   "supersededBy": "2015122300021182",
+   "detailCheckedAt": "2026-12-08T15:44:23+09:00",
+   "sourceTextSha256": "ece00757c5a98a480d580acafdc8b031d3d0c1ee6189be9f53c984f181d206e8",
    "reviewRequired": true,
-   "hash": "aa0b95f48a9804ba3e4a1d87aeb4f8170bd511ac93890f5772e2497417b44221",
+   "hash": "68bfd876757f15232f202619ed6fde2865d4da74d4cada20651f34ba74cfd74a",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -1074,6 +1075,12 @@
      "hash": "aa0b95f48a9804ba3e4a1d87aeb4f8170bd511ac93890f5772e2497417b44221",
      "title": "충북지역본부[음성군] 든든전세주택 입주자 모집공고(분양전환형)",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-08T15:44:44+09:00",
+     "hash": "68bfd876757f15232f202619ed6fde2865d4da74d4cada20651f34ba74cfd74a",
+     "title": "충북지역본부[음성군] 든든전세주택 입주자 모집공고(분양전환형)",
+     "status": "대체공고 있음"
     }
    ]
   },
@@ -4040,8 +4047,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-08T14:40:23+09:00",
-   "sourceTextSha256": "123e2e77f5d955c33654c524438631b909fe5bd42577f9c6577bfb3eaf9194ca",
+   "detailCheckedAt": "2026-12-08T15:44:18+09:00",
+   "sourceTextSha256": "557c76720364abc40cb6d965dcd797499d5a61ab3e9980761101317650c54951",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -4965,8 +4972,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-08T14:40:20+09:00",
-   "sourceTextSha256": "277ef177bbc463a938597394ece11828246a4421c9cac10b9ad06528824a7890",
+   "detailCheckedAt": "2026-12-08T15:44:15+09:00",
+   "sourceTextSha256": "1bb453c8edaabfe21497b9f7640ddfffe4f954032fd3e421a7bdf4790129fb96",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -5848,8 +5855,8 @@
    "end": "2026-12-09",
    "documentResult": "2026-12-23",
    "winnerDate": "2027-03-31",
-   "detailCheckedAt": "2026-12-07T10:29:15+09:00",
-   "sourceTextSha256": "40de98ce994a4558ed8fce6beb3360e020402c826d50e06c6894da36e88c72be",
+   "detailCheckedAt": "2026-12-08T15:44:26+09:00",
+   "sourceTextSha256": "d1c621bbf9a7eda1b3d34566e2b90fd4e0b366018f39f837e477447d3633606b",
    "reviewRequired": true,
    "hash": "def15db95a9b72f2a95e6dc79cfb0734126a34b4a7b6f941e6febec8c02b808c",
    "history": [
@@ -6085,8 +6092,8 @@
    "end": "2026-12-01",
    "documentResult": "2026-12-23",
    "winnerDate": "2027-03-26",
-   "detailCheckedAt": "2026-12-07T10:29:23+09:00",
-   "sourceTextSha256": "20b273a56741d0cc71ebe1525b111f62e3efd8c7f7fb9f9eaa14e0390d326ace",
+   "detailCheckedAt": "2026-12-08T15:44:32+09:00",
+   "sourceTextSha256": "3aef45910668843928c1adbe800eea7eefc5dc15966169b4e1bb4dc5c6c58fd3",
    "reviewRequired": true,
    "hash": "a58069db4cf904501f0284f05dfedb88437a40fd082fd9a6655119fbdb8ad0d4",
    "history": [
@@ -7157,8 +7164,8 @@
    "end": "2026-12-01",
    "documentResult": "2026-12-23",
    "winnerDate": "2027-03-26",
-   "detailCheckedAt": "2026-12-07T10:29:26+09:00",
-   "sourceTextSha256": "f160ed7595753270b2ede557b3fd65c987cc208b000ae11c775d937b91d7cc1b",
+   "detailCheckedAt": "2026-12-08T15:44:34+09:00",
+   "sourceTextSha256": "ef3b87a8a72f35aa67a74a82cc10725604274a47ee24bfb588547e5e08dc019f",
    "reviewRequired": true,
    "hash": "29f7ada3695329bf619a38a45d5485880fb8d98b4a65ed58599aaeeafc001e37",
    "history": [
@@ -9079,8 +9086,8 @@
    "end": "2026-12-02",
    "documentResult": "2026-12-17",
    "winnerDate": "2027-03-31",
-   "detailCheckedAt": "2026-12-07T10:29:32+09:00",
-   "sourceTextSha256": "4b4c802c63eb045ff3775287aad52c1f2507e434bfb148fe3a0d09696aeecab7",
+   "detailCheckedAt": "2026-12-08T15:44:39+09:00",
+   "sourceTextSha256": "d1615e3d2495d3763264e273683b4a65f0a525e2479d58eaf6ba4c9a10f33a5a",
    "reviewRequired": true,
    "hash": "9d87d38f05ea543d60268a7f967c92e086417e77990b4236607b20452f57217a",
    "history": [
@@ -9877,8 +9884,8 @@
    "end": "2026-12-01",
    "documentResult": "2026-12-15",
    "winnerDate": "2027-03-25",
-   "detailCheckedAt": "2026-12-07T10:29:29+09:00",
-   "sourceTextSha256": "ce270431992be0cc234e82462d403051144269f71a8fa47190d05e74e5ddfad9",
+   "detailCheckedAt": "2026-12-08T15:44:37+09:00",
+   "sourceTextSha256": "6bf663e15d0e26d1a09c0e2c4fe7ac9a55a297bdbc5c284a03c6713510a51c0e",
    "reviewRequired": true,
    "hash": "786c5e913178a3c3427cd9cc0780226c0cae42981b35f0991f6319c0fe9c8ca9",
    "history": [
@@ -10775,8 +10782,8 @@
    "end": "2026-12-01",
    "documentResult": "2026-12-18",
    "winnerDate": "2027-03-15",
-   "detailCheckedAt": "2026-12-07T10:29:21+09:00",
-   "sourceTextSha256": "c5eb16c7eb8800e736b56fa621ffc717fa0c6f6549a29338aaaf1e6d5bb3f0e7",
+   "detailCheckedAt": "2026-12-08T15:44:29+09:00",
+   "sourceTextSha256": "9305560bc5e80965176b6a21480a453bc8714ee08fd53d6155cc8a17ec05ee78",
    "reviewRequired": true,
    "hash": "ee162d05a5c725bd9ba0272bfeb29fa606fa8570721697b54c9665d4e77ed2d6",
    "history": [
@@ -10882,8 +10889,8 @@
    "end": "2026-12-01",
    "documentResult": "2026-12-24",
    "winnerDate": "2027-03-26",
-   "detailCheckedAt": "2026-12-07T10:29:34+09:00",
-   "sourceTextSha256": "052bec049385b7d151023902a3cd7c5c509ac87eeb057ace9cdaddf35a470556",
+   "detailCheckedAt": "2026-12-08T15:44:42+09:00",
+   "sourceTextSha256": "c19d80aaa5461606f1b7cb71c6f84d4c6c35a242b40f7f11501e35d49634efe7",
    "reviewRequired": true,
    "hash": "91efa1b1ff7d274d7fdf20f166cd20d9bb73cad491688ebb75ed85be9ab58721",
    "history": [
@@ -29988,8 +29995,8 @@
    "start": "2026-12-21",
    "end": "2026-12-23",
    "winnerDate": "2027-05-14",
-   "detailCheckedAt": "2026-12-07T11:45:12+09:00",
-   "sourceTextSha256": "eb7e99890c69fbae6838076b58c2d30059d6350d0a8e63073130baeb4f5940c0",
+   "detailCheckedAt": "2026-12-08T15:44:44+09:00",
+   "sourceTextSha256": "85dbe2ad5568637871ffd2195a18d7d570144f710bd7bbd747e5f9b3cc069589",
    "reviewRequired": true,
    "hash": "cf513569ba7a9285f2b3926ea193eb0e3a078c7d563b1cde4a953de87f84e497",
    "history": [
@@ -30128,6 +30135,52 @@
      "hash": "709c4cd3d627c80a401d87c88e2516cb32d817e9613803c3cb4d78d5797f21cb",
      "title": "동해천곡5단지 50년 공공임대 예비입주자 모집",
      "status": "공고중"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021182",
+   "agency": "LH",
+   "type": "매입임대",
+   "region": "충청북도",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021182&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "published": "2026-12-08",
+   "postingEnd": "2026-12-09",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "[정정공고]충북지역본부[음성군] 든든전세주택 입주자 모집공고(분양전환형)",
+    "published": "2026-12-08",
+    "postingEnd": "2026-12-09",
+    "status": "접수중",
+    "region": "충청북도",
+    "type": "매입임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021182&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+   },
+   "status": "접수중",
+   "title": "[정정공고]충북지역본부[음성군] 든든전세주택 입주자 모집공고(분양전환형)",
+   "units": [],
+   "attachments": [
+    {
+     "title": "[충북지역본부]든든전세주택입주자모집공고(분양전환형)261126MyMy.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69828317"
+    },
+    {
+     "title": "[충북지역본부]든든전세주택입주자모집공고(분양전환형)261126MyMy.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69828322"
+    }
+   ],
+   "start": null,
+   "end": null,
+   "detailCheckedAt": "2026-12-08T15:44:21+09:00",
+   "sourceTextSha256": "441a595591b3187d18ebee75ff64294576b3aadd92c86700dba65873a1763560",
+   "reviewRequired": true,
+   "hash": "76dcb8eed024cf7c1f4e40112bddc190bb53047ba3def2a48ff8ea681fc1f549",
+   "history": [
+    {
+     "at": "2026-12-08T15:44:44+09:00",
+     "hash": "76dcb8eed024cf7c1f4e40112bddc190bb53047ba3def2a48ff8ea681fc1f549",
+     "title": "[정정공고]충북지역본부[음성군] 든든전세주택 입주자 모집공고(분양전환형)",
+     "status": "접수중"
     }
    ]
   }
