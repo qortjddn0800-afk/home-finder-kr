@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T09:36:39+09:00",
+ "updatedAt": "2026-12-08T11:05:00+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -2520,8 +2520,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-07T05:59:35+09:00",
-   "sourceTextSha256": "fce2af9cc032c863b933ea715afeb59877b0b12feea101a1eaf403233072a7cb",
+   "detailCheckedAt": "2026-12-08T11:04:45+09:00",
+   "sourceTextSha256": "ee65dce64c0e696ebda2ec987c1d0a404edc9a96cad3b6816a985e25dc5ceb71",
    "reviewRequired": true,
    "hash": "9f2adb8cafd92540899d3da7b2411f9c86b11c3eb83c6d4f8a39751298733b97",
    "history": [
@@ -4040,8 +4040,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-08T09:36:04+09:00",
-   "sourceTextSha256": "d8599a43cee037c32bac7e9768070759d72244ce65c9de848d486fd00011950c",
+   "detailCheckedAt": "2026-12-08T11:04:30+09:00",
+   "sourceTextSha256": "f5366f6acadd70b528aa60a42fe3a171470be874eca89026af2293343f60d2f9",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -4709,8 +4709,8 @@
    "end": "2026-12-03",
    "documentResult": "2026-12-07",
    "winnerDate": "2027-03-11",
-   "detailCheckedAt": "2026-12-07T05:59:38+09:00",
-   "sourceTextSha256": "c22ae49294c58091791e75e3bd783306769748f8521f386d6163dcffd28e6c2a",
+   "detailCheckedAt": "2026-12-08T11:04:48+09:00",
+   "sourceTextSha256": "b564422b6a3ec443aef273ad8cad0209ad95cbd0d668b6b046fb1cf728573887",
    "reviewRequired": true,
    "hash": "8ee9bae9c1ebfedc8dc31bfa64262e0c952ea695879ad875222ed872c97f0909",
    "history": [
@@ -4794,8 +4794,8 @@
    "start": null,
    "end": null,
    "supersededBy": "2015122300021134",
-   "detailCheckedAt": "2026-12-07T05:59:45+09:00",
-   "sourceTextSha256": "358fcca867e5599ae59a9bb9e4d9badf49bf3a6c0763236a0f0355888b386cbf",
+   "detailCheckedAt": "2026-12-08T11:04:54+09:00",
+   "sourceTextSha256": "494806079d2cc195f96420c8f991635763bbe96577944bcedc4861f99aa74742",
    "reviewRequired": true,
    "hash": "4df0c4229309107eb17b697d87c12ac9443056a8ecf37646c2402ff9590cfc67",
    "history": [
@@ -4872,8 +4872,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-07T05:59:42+09:00",
-   "sourceTextSha256": "6a5ec954355cec89ddc285ec857c230fb8a8e5e1a8774066685a94c319c3899b",
+   "detailCheckedAt": "2026-12-08T11:04:51+09:00",
+   "sourceTextSha256": "63683a69450280cc2876388cf61b8698ec206154a4793e9ccdcb68ec90fb5f58",
    "reviewRequired": true,
    "hash": "58b54ebad6f6c18da473fccf0aded160929ea7fbb9755451ef8377232567d946",
    "history": [
@@ -4965,8 +4965,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-08T09:36:01+09:00",
-   "sourceTextSha256": "238db8e8d2f6c7fd5893f289be0c1dfda364240c91aaef7dc59b79b91b6be0b2",
+   "detailCheckedAt": "2026-12-08T11:04:27+09:00",
+   "sourceTextSha256": "4156f5cacb0bbb3dda0242c432b6b9fb4c6e4e3bb1e3d3e7c47e065364252bb9",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -5165,8 +5165,8 @@
    "start": "2026-12-02",
    "end": "2026-12-03",
    "winnerDate": "2026-12-08",
-   "detailCheckedAt": "2026-12-07T05:59:48+09:00",
-   "sourceTextSha256": "a64ce32473bb03dd3c93ae0de1ab0a46eaeecd116473aa09e0bb727728dca3b2",
+   "detailCheckedAt": "2026-12-08T11:04:57+09:00",
+   "sourceTextSha256": "be9028902007b40b1d0978da56d2b2f3c13e90cf0494989be7df406c7f398e62",
    "reviewRequired": true,
    "hash": "8e98d865782d5b116a052fedb1b670bfa96b9e37808dc342df5053e711b15b40",
    "history": [
@@ -9603,8 +9603,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-07T05:59:51+09:00",
-   "sourceTextSha256": "556fcb4b1013590a8443aa6358ae61f285f45e29de4e3b0068b319e5589de892",
+   "detailCheckedAt": "2026-12-08T11:05:00+09:00",
+   "sourceTextSha256": "6c3e18eec6e77fb1e897e008825e4dc196e6b2eba8ef5ab89522a3b15b5c0e7c",
    "reviewRequired": true,
    "hash": "9c8647e717c671200379494809b9275354d895622b7e1df76231d17a9aa2fabf",
    "history": [
@@ -22710,8 +22710,8 @@
    "start": "2026-10-28",
    "end": "2026-10-30",
    "winnerDate": "2027-01-22",
-   "detailCheckedAt": "2026-12-07T05:59:28+09:00",
-   "sourceTextSha256": "1339ac737707f476f561c99ba14818ed23310cadf78d6db79102e61af9901254",
+   "detailCheckedAt": "2026-12-08T11:04:39+09:00",
+   "sourceTextSha256": "06df32ab8ede2eadb0e275630f948b65995eacc13fd825e8df8e07f72a07b2da",
    "reviewRequired": true,
    "hash": "84fdeff897804c452645a48fbe601a170bab078aea3f02cab143b5d7d40a0730",
    "history": [
@@ -29127,8 +29127,8 @@
    "end": "2026-12-23",
    "documentResult": "2027-01-05",
    "winnerDate": "2027-04-20",
-   "detailCheckedAt": "2026-12-07T05:59:32+09:00",
-   "sourceTextSha256": "ebec94e8cdbe3a9253521433ebb07e5455626934fe77a647d2382a620197ef4e",
+   "detailCheckedAt": "2026-12-08T11:04:42+09:00",
+   "sourceTextSha256": "0dc41675b92634dd1ae4527e9752d597ac4892642626ce09e469f681b50c06c1",
    "reviewRequired": true,
    "hash": "1ebe9851e3784399d22965f65a183e8edc9554e62db351be0db32ba2e4eadac3",
    "history": [
@@ -29997,6 +29997,136 @@
      "at": "2026-12-07T11:45:35+09:00",
      "hash": "cf513569ba7a9285f2b3926ea193eb0e3a078c7d563b1cde4a953de87f84e497",
      "title": "20261207_부천시 행복주택 예비입주자 모집공고",
+     "status": "공고중"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021179",
+   "agency": "LH",
+   "type": "국민임대",
+   "region": "전북특별자치도",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021179&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+   "published": "2026-12-08",
+   "postingEnd": "2026-12-23",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "익산한스빌 국민임대주택 예비입주자 자격완화 모집 공고",
+    "published": "2026-12-08",
+    "postingEnd": "2026-12-23",
+    "status": "공고중",
+    "region": "전북특별자치도",
+    "type": "국민임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021179&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+   },
+   "status": "공고중",
+   "title": "익산한스빌 국민임대주택 예비입주자 자격완화 모집 공고",
+   "units": [],
+   "attachments": [
+    {
+     "title": "익산한스빌국민임대주택예비입주자자격완화모집공고문(2026.12.07).hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69822574"
+    },
+    {
+     "title": "익산한스빌국민임대주택예비입주자자격완화모집공고문(2026.12.07).pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69822583"
+    }
+   ],
+   "start": "2026-12-22",
+   "end": "2026-12-23",
+   "winnerDate": "2027-02-18",
+   "detailCheckedAt": "2026-12-08T11:04:34+09:00",
+   "sourceTextSha256": "d1455c6264d15f10ab529105a5ae8be6dc3a60fc13d82d7f408b2c57fc8a5b13",
+   "reviewRequired": true,
+   "hash": "7da264a66d6218eb1b4fd942c494b2251ebccd23ca34b8d2a39c24825defd3b4",
+   "history": [
+    {
+     "at": "2026-12-08T11:05:00+09:00",
+     "hash": "7da264a66d6218eb1b4fd942c494b2251ebccd23ca34b8d2a39c24825defd3b4",
+     "title": "익산한스빌 국민임대주택 예비입주자 자격완화 모집 공고",
+     "status": "공고중"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021167",
+   "agency": "LH",
+   "type": "공공임대",
+   "region": "강원특별자치도",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021167&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+   "published": "2026-12-08",
+   "postingEnd": "2026-12-30",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "동해천곡5단지 50년 공공임대 예비입주자 모집",
+    "published": "2026-12-08",
+    "postingEnd": "2026-12-30",
+    "status": "공고중",
+    "region": "강원특별자치도",
+    "type": "공공임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021167&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026"
+   },
+   "status": "공고중",
+   "title": "동해천곡5단지 50년 공공임대 예비입주자 모집",
+   "units": [
+    {
+     "complex": "동해천곡5",
+     "address": "강원특별자치도 동해시 동굴로 15(천곡동,동해천곡주공5차아파트)",
+     "lat": 37.5161333,
+     "lng": 129.1054,
+     "name": "동해천곡5 16평",
+     "unitType": "16평",
+     "group": "503동",
+     "area": 37.67,
+     "floorplan": null,
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 50,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021167&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026"
+    },
+    {
+     "complex": "동해천곡5",
+     "address": "강원특별자치도 동해시 동굴로 15(천곡동,동해천곡주공5차아파트)",
+     "lat": 37.5161333,
+     "lng": 129.1054,
+     "name": "동해천곡5 20평",
+     "unitType": "20평",
+     "group": "504~507동",
+     "area": 49.69,
+     "floorplan": null,
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 100,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021167&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "(261208)동해천곡5공임50년예비입주자모집공고문(최종).hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69761256"
+    },
+    {
+     "title": "(261208)동해천곡5공임50년예비입주자모집공고문(최종).pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69761258"
+    }
+   ],
+   "start": "2026-12-29",
+   "end": "2026-12-30",
+   "documentResult": "2027-01-13",
+   "winnerDate": "2027-02-25",
+   "detailCheckedAt": "2026-12-08T11:04:36+09:00",
+   "sourceTextSha256": "d6240f8795ca75d49216df623fc930861a8cecbf997b0bddb99093fdbb6194b0",
+   "reviewRequired": true,
+   "hash": "709c4cd3d627c80a401d87c88e2516cb32d817e9613803c3cb4d78d5797f21cb",
+   "history": [
+    {
+     "at": "2026-12-08T11:05:00+09:00",
+     "hash": "709c4cd3d627c80a401d87c88e2516cb32d817e9613803c3cb4d78d5797f21cb",
+     "title": "동해천곡5단지 50년 공공임대 예비입주자 모집",
      "status": "공고중"
     }
    ]
