@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T09:45:12+09:00",
+ "updatedAt": "2026-12-09T11:27:48+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -1430,12 +1430,12 @@
     "title": "[정정공고][정정공고]대전광역시 유성구 국민임대 예비입주자모집공고(2026.11.16)",
     "published": "2026-11-25",
     "postingEnd": "2026-12-14",
-    "status": "공고중",
+    "status": "접수중",
     "region": "대전광역시",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021135&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수중",
    "title": "[정정공고][정정공고]대전광역시 유성구 국민임대 예비입주자모집공고(2026.11.16)",
    "units": [
     {
@@ -1576,10 +1576,10 @@
    "end": null,
    "documentResult": "2026-12-23",
    "winnerDate": "2027-03-30",
-   "detailCheckedAt": "2026-12-08T18:51:34+09:00",
-   "sourceTextSha256": "f5e29825efab601b41780fd38e0eda28b8367733c7902f3bc4713e656d6fe9e0",
+   "detailCheckedAt": "2026-12-09T11:27:18+09:00",
+   "sourceTextSha256": "b344609136f0c55ad13fff21192e943db186063d2c0d4a3160a6067fe403fc4a",
    "reviewRequired": true,
-   "hash": "fb324a511ea2edbe220c50d10cdd6c26b001b03fca69c6c511b5aa9dba7a7b3f",
+   "hash": "258e1358ad99fa4817a363e3a82f6159905d77d29a41898b6bf548485dc473bf",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -1604,6 +1604,12 @@
      "hash": "fb324a511ea2edbe220c50d10cdd6c26b001b03fca69c6c511b5aa9dba7a7b3f",
      "title": "[정정공고][정정공고]대전광역시 유성구 국민임대 예비입주자모집공고(2026.11.16)",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-09T11:27:48+09:00",
+     "hash": "258e1358ad99fa4817a363e3a82f6159905d77d29a41898b6bf548485dc473bf",
+     "title": "[정정공고][정정공고]대전광역시 유성구 국민임대 예비입주자모집공고(2026.11.16)",
+     "status": "접수중"
     }
    ]
   },
@@ -1842,12 +1848,12 @@
     "title": "익산어양4단지 50년 공공임대주택 예비입주자 모집",
     "published": "2026-11-25",
     "postingEnd": "2026-12-09",
-    "status": "공고중",
+    "status": "접수중",
     "region": "전북특별자치도",
     "type": "공공임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021129&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수중",
    "title": "익산어양4단지 50년 공공임대주택 예비입주자 모집",
    "units": [
     {
@@ -1882,10 +1888,10 @@
    "end": "2026-12-09",
    "documentResult": "2026-12-16",
    "winnerDate": "2027-02-05",
-   "detailCheckedAt": "2026-12-08T18:51:40+09:00",
-   "sourceTextSha256": "a9586e3690a1c324da789b15a877a3a0ce374690381027cf32bbc5dc855a8e87",
+   "detailCheckedAt": "2026-12-09T11:27:21+09:00",
+   "sourceTextSha256": "e4126e86b8b1daae7f1168298bc45774d7b9ea98c4afdbc2e4c0a4996aee9665",
    "reviewRequired": true,
-   "hash": "07cd1b8746e15490363f26eb613788fcdc1630f96e61b8a89e3610de078b45a5",
+   "hash": "ea446b8fa008966af8b3e82c646c0c1b14a29a22a27fdfc90a7572c56e24cc50",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -1910,6 +1916,12 @@
      "hash": "07cd1b8746e15490363f26eb613788fcdc1630f96e61b8a89e3610de078b45a5",
      "title": "익산어양4단지 50년 공공임대주택 예비입주자 모집",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-09T11:27:48+09:00",
+     "hash": "ea446b8fa008966af8b3e82c646c0c1b14a29a22a27fdfc90a7572c56e24cc50",
+     "title": "익산어양4단지 50년 공공임대주택 예비입주자 모집",
+     "status": "접수중"
     }
    ]
   },
@@ -4047,8 +4059,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-09T09:44:45+09:00",
-   "sourceTextSha256": "be328e26bd4eaca4f15b456f52086c5d56f4ac85aaea12ccb9cbf503547e08a1",
+   "detailCheckedAt": "2026-12-09T11:27:11+09:00",
+   "sourceTextSha256": "dbafd87e79931914f26ae35729f9437c519a6fd9d89d654dde242c0637c99d12",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -4972,8 +4984,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-09T09:44:42+09:00",
-   "sourceTextSha256": "af5d32cc895eef9782234f3a7ce9068d2f2270745d7d3074f1277cf3130d9691",
+   "detailCheckedAt": "2026-12-09T11:27:07+09:00",
+   "sourceTextSha256": "ff3c5a4b870c2d5b3d9eafedb0f43f0076511f9b25748c71a134acd59c7d10d7",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -19687,8 +19699,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-08T08:39:05+09:00",
-   "sourceTextSha256": "b24b36357615124889a1f7c88707db8242d989fc9e31b4e9fccf07bef94b24d9",
+   "detailCheckedAt": "2026-12-09T11:27:31+09:00",
+   "sourceTextSha256": "32aa101df01acc6bf36bf9c9cdc9a8c84effa91e45f098048fa918540c16e576",
    "reviewRequired": true,
    "hash": "5e6ebafddbc4f7600d7a07db47022848282004dbd467e688cf3a8326e1cd08dd",
    "history": [
@@ -21310,8 +21322,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-08T08:39:18+09:00",
-   "sourceTextSha256": "8c9691e4c23eb8ab1bbb5e400ebecc308d807c22ca717c352b0f7e874da2518d",
+   "detailCheckedAt": "2026-12-09T11:27:43+09:00",
+   "sourceTextSha256": "98d1592f6d75eb9151db6907262869ea44e70053e8f98298712f687927d22cb6",
    "reviewRequired": true,
    "hash": "0ef7796e86314662adc65073884875c9f69026bcb44da4e91ea0cff14f34aa97",
    "history": [
@@ -21618,8 +21630,8 @@
    "end": "2026-11-13",
    "documentResult": "2026-12-07",
    "winnerDate": "2026-12-07",
-   "detailCheckedAt": "2026-12-08T08:38:59+09:00",
-   "sourceTextSha256": "f2aaf28dbaae0e8f4c1c5f13d11c1e8f96d046770922e0438244716ae5dd1833",
+   "detailCheckedAt": "2026-12-09T11:27:24+09:00",
+   "sourceTextSha256": "aaab2f3e3d3e532674d6f85cdf6a88b4a9da5cfc70a6835d72b9dfbe79cfdf42",
    "reviewRequired": true,
    "hash": "1e734c0343d9b7d9a1d839e8856222f06fed34559f07b13b68247182926cf706",
    "history": [
@@ -21763,8 +21775,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-08T08:39:02+09:00",
-   "sourceTextSha256": "21dca6e40b4383f02bb79e477bd87960573177379271c6f5bbdfe148ec1b51ed",
+   "detailCheckedAt": "2026-12-09T11:27:28+09:00",
+   "sourceTextSha256": "b3e91b3028126fc0beccd39a47e78b42b4b6f43e00c12fa03345a8b859ec5537",
    "reviewRequired": true,
    "hash": "d7237e2fa2fbc408b71d5f808ecddd072e1d034c1dac86a08b41f238daab2f5d",
    "history": [
@@ -21929,8 +21941,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-08T08:39:10+09:00",
-   "sourceTextSha256": "cecb1bcc3e5c6a1a033359a465a908c01cef573da6e58dbf31875fef052c8d3b",
+   "detailCheckedAt": "2026-12-09T11:27:36+09:00",
+   "sourceTextSha256": "408999657df4fc5cd444f627636313a665a6a6a3402707ac62a8de2779f87bac",
    "reviewRequired": true,
    "hash": "2f80b8cf2d78eb625e719bcf9149d21a19d90a18189f1d62bdc24c2d24eead50",
    "history": [
@@ -22146,8 +22158,8 @@
    "end": "2026-11-04",
    "documentResult": "2026-11-16",
    "winnerDate": "2027-04-08",
-   "detailCheckedAt": "2026-12-08T08:39:14+09:00",
-   "sourceTextSha256": "6018daf54c21daa3b38ff1da2a75fe6724bc66fcd28975e5f8f866adcba78dc1",
+   "detailCheckedAt": "2026-12-09T11:27:39+09:00",
+   "sourceTextSha256": "ea4bccd7f29206cacbd8e14df9a4a5aa1454b0ec48d881434ee5ea6c0a8cbd5d",
    "reviewRequired": true,
    "hash": "b7af3375186aa04573673ca76a45dcb03156b38f4f9562072fe0d4e66018f52d",
    "history": [
@@ -22629,8 +22641,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-08T08:39:21+09:00",
-   "sourceTextSha256": "b1e3ea68e932f3a4416cf3f07c04ceb3729c4ee094c041615f39074984bf31a0",
+   "detailCheckedAt": "2026-12-09T11:27:48+09:00",
+   "sourceTextSha256": "c521b760f3943adb12cbd3f93e8dfc4cea44ef2c7c37b761ebceab71d4e23b87",
    "reviewRequired": true,
    "hash": "785cfad6734a7ad652af410b61d7f8eed2869316f1988b37fbf7cf940e47835a",
    "history": [
@@ -30187,6 +30199,88 @@
      "hash": "76dcb8eed024cf7c1f4e40112bddc190bb53047ba3def2a48ff8ea681fc1f549",
      "title": "[정정공고]충북지역본부[음성군] 든든전세주택 입주자 모집공고(분양전환형)",
      "status": "접수중"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021184",
+   "agency": "LH",
+   "type": "국민임대",
+   "region": "전북특별자치도",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021184&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+   "published": "2026-12-09",
+   "postingEnd": "2026-12-23",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "김제하동 국민임대주택 모집공고",
+    "published": "2026-12-09",
+    "postingEnd": "2026-12-23",
+    "status": "공고중",
+    "region": "전북특별자치도",
+    "type": "국민임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021184&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+   },
+   "status": "공고중",
+   "title": "김제하동 국민임대주택 모집공고",
+   "units": [
+    {
+     "complex": "김제하동 고령자용 국민임대주택",
+     "address": "전북특별자치도 김제시 하동1길 127(하동,김제하동주공아파트)",
+     "lat": 35.81357,
+     "lng": 126.8959651,
+     "name": "김제하동 고령자용 국민임대주택 60",
+     "unitType": "60",
+     "group": null,
+     "area": 34.28,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=63459148",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 7,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021184&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+    },
+    {
+     "complex": "김제하동 고령자용 국민임대주택",
+     "address": "전북특별자치도 김제시 하동1길 127(하동,김제하동주공아파트)",
+     "lat": 35.81357,
+     "lng": 126.8959651,
+     "name": "김제하동 고령자용 국민임대주택 75",
+     "unitType": "75",
+     "group": null,
+     "area": 42.87,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=46358616",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 10,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021184&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "김제하동국민임대예비입주자모집공고문(26.12.09).hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69849840"
+    },
+    {
+     "title": "김제하동국민임대예비입주자모집공고문(26.12.09).pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69849844"
+    }
+   ],
+   "start": "2026-12-22",
+   "end": "2026-12-23",
+   "winnerDate": "2027-03-30",
+   "detailCheckedAt": "2026-12-09T11:27:14+09:00",
+   "sourceTextSha256": "3a9036018a0d434824ce327b4a1565e64ee9b280268bcbb2ac73f90f755371c4",
+   "reviewRequired": true,
+   "hash": "c92f99780af56efffe665e7104dd8ae95c6188bb715d0a80b8d189eccbbd122f",
+   "history": [
+    {
+     "at": "2026-12-09T11:27:48+09:00",
+     "hash": "c92f99780af56efffe665e7104dd8ae95c6188bb715d0a80b8d189eccbbd122f",
+     "title": "김제하동 국민임대주택 모집공고",
+     "status": "공고중"
     }
    ]
   }
