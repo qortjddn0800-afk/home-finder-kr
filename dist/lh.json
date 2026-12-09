@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T22:53:36+09:00",
+ "updatedAt": "2026-12-10T00:53:27+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -1632,12 +1632,12 @@
     "title": "옹진백령 영구임대(공공실버) 예비입주자 모집 공고",
     "published": "2026-11-25",
     "postingEnd": "2026-12-09",
-    "status": "공고중",
+    "status": "접수마감",
     "region": "인천광역시",
     "type": "영구임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021054&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수마감",
    "title": "옹진백령 영구임대(공공실버) 예비입주자 모집 공고",
    "units": [
     {
@@ -1699,10 +1699,10 @@
    "start": "2026-12-08",
    "end": "2026-12-09",
    "winnerDate": "2027-02-24",
-   "detailCheckedAt": "2026-12-08T22:58:06+09:00",
-   "sourceTextSha256": "67b681473844af240989bcdf4644a52f0a9a91a549cd33c186c3c72ef40da06f",
+   "detailCheckedAt": "2026-12-10T00:53:02+09:00",
+   "sourceTextSha256": "dd5f3054671e4a8fff738892d290fb8002717b22f6355b6064af581893ae3532",
    "reviewRequired": true,
-   "hash": "1bc43eef6d3b3abfb666ac8a7159a255fc0dc7df90b534031c63a265c62bc50a",
+   "hash": "ea29d996dde04be16ce4641056b8c10aba628f3ce1fb6436468e6707c92a844b",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -1727,6 +1727,12 @@
      "hash": "1bc43eef6d3b3abfb666ac8a7159a255fc0dc7df90b534031c63a265c62bc50a",
      "title": "옹진백령 영구임대(공공실버) 예비입주자 모집 공고",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-10T00:53:27+09:00",
+     "hash": "ea29d996dde04be16ce4641056b8c10aba628f3ce1fb6436468e6707c92a844b",
+     "title": "옹진백령 영구임대(공공실버) 예비입주자 모집 공고",
+     "status": "접수마감"
     }
    ]
   },
@@ -1743,12 +1749,12 @@
     "title": "옹진백령 영구임대(마을정비형) 예비입주자 모집 공고",
     "published": "2026-11-25",
     "postingEnd": "2026-12-09",
-    "status": "공고중",
+    "status": "접수마감",
     "region": "인천광역시",
     "type": "영구임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021055&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수마감",
    "title": "옹진백령 영구임대(마을정비형) 예비입주자 모집 공고",
    "units": [
     {
@@ -1810,10 +1816,10 @@
    "start": "2026-12-08",
    "end": "2026-12-09",
    "winnerDate": "2027-02-24",
-   "detailCheckedAt": "2026-12-08T22:58:03+09:00",
-   "sourceTextSha256": "360114b25065815f1d63fb33c3847f897e5c4a31af52d6480d45864098d28282",
+   "detailCheckedAt": "2026-12-10T00:52:59+09:00",
+   "sourceTextSha256": "b037bad57c8acd8632665ea8a69c068d3032a519ae73ca0e064ec85d9147bb2f",
    "reviewRequired": true,
-   "hash": "00ac9004958c44659ce1068d6c324bdbfdfe7f2b917593b878631bcafbc2c166",
+   "hash": "15b67141b6dba39f4114df15e679145b0dab6f001926f6b3f452fbcbc78e3197",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -1838,6 +1844,12 @@
      "hash": "00ac9004958c44659ce1068d6c324bdbfdfe7f2b917593b878631bcafbc2c166",
      "title": "옹진백령 영구임대(마을정비형) 예비입주자 모집 공고",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-10T00:53:27+09:00",
+     "hash": "15b67141b6dba39f4114df15e679145b0dab6f001926f6b3f452fbcbc78e3197",
+     "title": "옹진백령 영구임대(마을정비형) 예비입주자 모집 공고",
+     "status": "접수마감"
     }
    ]
   },
@@ -4071,8 +4083,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-09T22:53:07+09:00",
-   "sourceTextSha256": "cf5f1f4506e64f8bb5ba4996adb49c79ef3a2913048f485ba3807fde572b6d3e",
+   "detailCheckedAt": "2026-12-10T00:52:56+09:00",
+   "sourceTextSha256": "e3648d661166825b136b66546141187f5db249606f1e93b568cf5afb64da9512",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -4996,8 +5008,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-09T22:53:04+09:00",
-   "sourceTextSha256": "7f257323033561006980a851e93ed477552d09634ca7bc9d692bc99cf84248f8",
+   "detailCheckedAt": "2026-12-10T00:52:52+09:00",
+   "sourceTextSha256": "be7e1d4de6a5657a14982fb9b8d1b5f03852a2b725fdd663a45bd18f2b18c6aa",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -11027,8 +11039,8 @@
    "end": "2026-12-01",
    "documentResult": "2026-12-15",
    "winnerDate": "2027-04-02",
-   "detailCheckedAt": "2026-12-08T17:38:12+09:00",
-   "sourceTextSha256": "20f15c0bc0ecd1bb1222070eee5013cd183231859282c20c1d537f26ac3fcc71",
+   "detailCheckedAt": "2026-12-10T00:53:09+09:00",
+   "sourceTextSha256": "7676ee9dd05cf77b30fb9314b1dc22e74940e3ef5bdec0f8247c5c47a20821d2",
    "reviewRequired": true,
    "hash": "72460f840081c43162dcf5ec0341f330fab750658ea1182e619cfe3f2d06f265",
    "history": [
@@ -14962,8 +14974,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-08T17:38:28+09:00",
-   "sourceTextSha256": "42e729c298f2b73b1027cb5b1aacbfd4933b8cc65d4a244ac65632e10dc6bbd9",
+   "detailCheckedAt": "2026-12-10T00:53:27+09:00",
+   "sourceTextSha256": "52d3bedbb2a48b6f60319d0222d59765e6f0d81aa7ccae316efb881620e33b2c",
    "reviewRequired": true,
    "hash": "bb3d1b764c665f0d51bdb6655095b0d4ff125fd56a7062c250d3c27110514dc6",
    "history": [
@@ -16846,8 +16858,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-08T17:38:25+09:00",
-   "sourceTextSha256": "e0335047cf1a106b85800e07255777e91e2058a09ed1a62673335b9517a51fb3",
+   "detailCheckedAt": "2026-12-10T00:53:24+09:00",
+   "sourceTextSha256": "778d454d91952dee32418b49aee9141d138c15cd4f6c63a3fb0edb2f42fe7bfa",
    "reviewRequired": true,
    "hash": "2ce9833852d1e2b243c8da7905c0613519746e3a008a3b93864fabf2805534df",
    "history": [
@@ -19535,8 +19547,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-08T17:38:17+09:00",
-   "sourceTextSha256": "c0c00bbf4bf42dfca7fdc5a1dad627d2deae16492ca3e3f28770cd43a8f876cb",
+   "detailCheckedAt": "2026-12-10T00:53:15+09:00",
+   "sourceTextSha256": "c8943e58b42c671cc781143dd66f17b1fa6975a66b6cff076ad400ec7fd9086c",
    "reviewRequired": true,
    "hash": "d64715a4d5011939ab3e0d017d7cb406fe11d5a9e8c6cce8e75061e5a7981ad6",
    "history": [
@@ -21196,8 +21208,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-08T17:38:23+09:00",
-   "sourceTextSha256": "1cf080403f373389800975fc4c705ab8d94ecf1d459c19a0ba9484792856d06b",
+   "detailCheckedAt": "2026-12-10T00:53:21+09:00",
+   "sourceTextSha256": "5b803060b511435140598b0f366c02af4b28744c046238da99e48a2f375a733c",
    "reviewRequired": true,
    "hash": "e9dbd561addb6b375e8eaeffbe1c731c28e1eaaf1a15c5f2d9c17dd85bae6407",
    "history": [
@@ -21280,8 +21292,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-08T17:38:20+09:00",
-   "sourceTextSha256": "da8ba628b6e27d67f0cb0660fdd003f6b1b08ff265cdaca5b4f8afff49163048",
+   "detailCheckedAt": "2026-12-10T00:53:18+09:00",
+   "sourceTextSha256": "baaf919de83e846d96eeafda49f505e2971477e35f5c16317ca20504dfbcca3d",
    "reviewRequired": true,
    "hash": "fac281bd3927770c9d387b8c3661749441754102a8508167a3d3ab44e95a620c",
    "history": [
@@ -25234,8 +25246,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-08T17:38:15+09:00",
-   "sourceTextSha256": "3816ea2f98d2ba40cbd6dd10042e9eecf09d6a534b96585c5b1d42a7d6157ffe",
+   "detailCheckedAt": "2026-12-10T00:53:12+09:00",
+   "sourceTextSha256": "601dc6e52054108fbd95c7d36d83a7728f34be685c9643830a64988014771e86",
    "reviewRequired": true,
    "hash": "8bc7c99f96320f988912d37ee2215924bc2694b12c6ada86a19c08a6acc2d153",
    "history": [
@@ -30037,8 +30049,8 @@
    "start": "2026-12-21",
    "end": "2026-12-23",
    "winnerDate": "2027-05-14",
-   "detailCheckedAt": "2026-12-08T15:44:44+09:00",
-   "sourceTextSha256": "85dbe2ad5568637871ffd2195a18d7d570144f710bd7bbd747e5f9b3cc069589",
+   "detailCheckedAt": "2026-12-10T00:53:06+09:00",
+   "sourceTextSha256": "b76cb8892cd446758b0d0592156d5b52e5aff716c976341f3c7bd5cffca51ef3",
    "reviewRequired": true,
    "hash": "cf513569ba7a9285f2b3926ea193eb0e3a078c7d563b1cde4a953de87f84e497",
    "history": [
