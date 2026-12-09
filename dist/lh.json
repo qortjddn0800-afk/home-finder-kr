@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T20:51:51+09:00",
+ "updatedAt": "2026-12-09T22:53:36+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -4071,8 +4071,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-09T20:51:20+09:00",
-   "sourceTextSha256": "b1196cb0b4cb440ebce5e979ff43f2f4f8ae512593cf21d5dad7c1a516671017",
+   "detailCheckedAt": "2026-12-09T22:53:07+09:00",
+   "sourceTextSha256": "cf5f1f4506e64f8bb5ba4996adb49c79ef3a2913048f485ba3807fde572b6d3e",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -4996,8 +4996,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-09T20:51:17+09:00",
-   "sourceTextSha256": "19f37a50e1055d258537deb675f6a9eaae1290009e8aaf2cf9d1a5c6ebf556b7",
+   "detailCheckedAt": "2026-12-09T22:53:04+09:00",
+   "sourceTextSha256": "7f257323033561006980a851e93ed477552d09634ca7bc9d692bc99cf84248f8",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -6122,8 +6122,8 @@
    "end": "2026-12-01",
    "documentResult": "2026-12-23",
    "winnerDate": "2027-03-26",
-   "detailCheckedAt": "2026-12-08T15:44:32+09:00",
-   "sourceTextSha256": "3aef45910668843928c1adbe800eea7eefc5dc15966169b4e1bb4dc5c6c58fd3",
+   "detailCheckedAt": "2026-12-09T22:53:24+09:00",
+   "sourceTextSha256": "78996a5b591d75dda876e68540680254ad94eb89335292f1fc23ecfe8171934c",
    "reviewRequired": true,
    "hash": "a58069db4cf904501f0284f05dfedb88437a40fd082fd9a6655119fbdb8ad0d4",
    "history": [
@@ -7194,8 +7194,8 @@
    "end": "2026-12-01",
    "documentResult": "2026-12-23",
    "winnerDate": "2027-03-26",
-   "detailCheckedAt": "2026-12-08T15:44:34+09:00",
-   "sourceTextSha256": "ef3b87a8a72f35aa67a74a82cc10725604274a47ee24bfb588547e5e08dc019f",
+   "detailCheckedAt": "2026-12-09T22:53:27+09:00",
+   "sourceTextSha256": "381f77179f80d882d8d8e038af9181d375f807428be052198a3e08ec49adb393",
    "reviewRequired": true,
    "hash": "29f7ada3695329bf619a38a45d5485880fb8d98b4a65ed58599aaeeafc001e37",
    "history": [
@@ -9122,8 +9122,8 @@
    "end": "2026-12-02",
    "documentResult": "2026-12-17",
    "winnerDate": "2027-03-31",
-   "detailCheckedAt": "2026-12-08T15:44:39+09:00",
-   "sourceTextSha256": "d1615e3d2495d3763264e273683b4a65f0a525e2479d58eaf6ba4c9a10f33a5a",
+   "detailCheckedAt": "2026-12-09T22:53:33+09:00",
+   "sourceTextSha256": "d02b55e988c292b455239292624d89926f91fb491b7d6722677086e8e1a00aef",
    "reviewRequired": true,
    "hash": "9d87d38f05ea543d60268a7f967c92e086417e77990b4236607b20452f57217a",
    "history": [
@@ -9920,8 +9920,8 @@
    "end": "2026-12-01",
    "documentResult": "2026-12-15",
    "winnerDate": "2027-03-25",
-   "detailCheckedAt": "2026-12-08T15:44:37+09:00",
-   "sourceTextSha256": "6bf663e15d0e26d1a09c0e2c4fe7ac9a55a297bdbc5c284a03c6713510a51c0e",
+   "detailCheckedAt": "2026-12-09T22:53:30+09:00",
+   "sourceTextSha256": "661bbac19730ea2d94b9cfe4ed40e3e33915f8fe6c756fc4a805f7a49ee7dbfe",
    "reviewRequired": true,
    "hash": "786c5e913178a3c3427cd9cc0780226c0cae42981b35f0991f6319c0fe9c8ca9",
    "history": [
@@ -10818,8 +10818,8 @@
    "end": "2026-12-01",
    "documentResult": "2026-12-18",
    "winnerDate": "2027-03-15",
-   "detailCheckedAt": "2026-12-08T15:44:29+09:00",
-   "sourceTextSha256": "9305560bc5e80965176b6a21480a453bc8714ee08fd53d6155cc8a17ec05ee78",
+   "detailCheckedAt": "2026-12-09T22:53:21+09:00",
+   "sourceTextSha256": "dd2afc97391a52fe7cdd7458aa7af61b3ea2650f8c6c50468bfac4391612dfdc",
    "reviewRequired": true,
    "hash": "ee162d05a5c725bd9ba0272bfeb29fa606fa8570721697b54c9665d4e77ed2d6",
    "history": [
@@ -10925,8 +10925,8 @@
    "end": "2026-12-01",
    "documentResult": "2026-12-24",
    "winnerDate": "2027-03-26",
-   "detailCheckedAt": "2026-12-08T15:44:42+09:00",
-   "sourceTextSha256": "c19d80aaa5461606f1b7cb71c6f84d4c6c35a242b40f7f11501e35d49634efe7",
+   "detailCheckedAt": "2026-12-09T22:53:36+09:00",
+   "sourceTextSha256": "b3a8d9e8ba0ccd1033b8fff767250c1f56fe27099952902254dc2bf07aaf02f2",
    "reviewRequired": true,
    "hash": "91efa1b1ff7d274d7fdf20f166cd20d9bb73cad491688ebb75ed85be9ab58721",
    "history": [
@@ -11196,8 +11196,8 @@
    "documentResult": "2026-12-23",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021102",
-   "detailCheckedAt": "2026-12-08T14:40:51+09:00",
-   "sourceTextSha256": "924fab2f0896180985a9439ec37903b16f4ff7a65fdb76451147c60d1698b41a",
+   "detailCheckedAt": "2026-12-09T22:53:16+09:00",
+   "sourceTextSha256": "d5c5ed7c1c135b86f1a913c57b0927beed3a5fe1d74918d3c21152976c4fbaba",
    "reviewRequired": true,
    "hash": "ef22b4134b3e0d0b428ce7b1d4008f47b8f3501b57cf54719a5ea386779eb31d",
    "history": [
@@ -11275,8 +11275,8 @@
    "documentResult": "2026-12-23",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021106",
-   "detailCheckedAt": "2026-12-08T14:40:48+09:00",
-   "sourceTextSha256": "f5f0712cffd630d3d394e4c56ce139861dc1562fd40a3fae6274a67b744f8f94",
+   "detailCheckedAt": "2026-12-09T22:53:13+09:00",
+   "sourceTextSha256": "c341682e43f0114369d746a802362ad1e81c198fec8d45933c44ab5deaa4144e",
    "reviewRequired": true,
    "hash": "ad116d903bc49fa2da96d2cdb1da463bc57222596477a9b24195563b6f42987d",
    "history": [
@@ -29790,8 +29790,8 @@
    "end": "2026-09-02",
    "documentResult": "2026-09-28",
    "winnerDate": "2026-12-07",
-   "detailCheckedAt": "2026-12-08T14:40:54+09:00",
-   "sourceTextSha256": "50574431e3b0470821bd7d2431f914b64c97f07142d60668e32ddc26ee5fb591",
+   "detailCheckedAt": "2026-12-09T22:53:18+09:00",
+   "sourceTextSha256": "776582657108af4ee33764ef1d18a024fef511ac469ca8c60be72a27a112c66e",
    "reviewRequired": true,
    "hash": "d939ddf66ded3d299d7995d7037027259971ab7fc710eebac6ed5741f3c6044a",
    "history": [
@@ -30377,6 +30377,56 @@
      "hash": "f60166f79ad579c583850c621548df76a07706be9aee18d38b9cfb3b448d7c1c",
      "title": "영암남풍 고령자복지주택(영구임대) 소득기준완화 예비입주자 모집",
      "status": "공고중"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021183",
+   "agency": "LH",
+   "type": "매입임대",
+   "region": "제주특별자치도",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021183&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "published": "2026-12-09",
+   "postingEnd": "2026-10-15",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "[정정공고][제주지역본부-제주시] 청년 매입임대주택 예비입주자 모집 공고",
+    "published": "2026-12-09",
+    "postingEnd": "2026-10-15",
+    "status": "접수마감",
+    "region": "제주특별자치도",
+    "type": "매입임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021183&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+   },
+   "status": "접수마감",
+   "title": "[정정공고][제주지역본부-제주시] 청년 매입임대주택 예비입주자 모집 공고",
+   "units": [],
+   "attachments": [
+    {
+     "title": "20261209(정정공고)청년매입임대주택예비입주자모집공고문(모집공고일20261002)(제주시).hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69844683"
+    },
+    {
+     "title": "20261209(정정공고)청년매입임대주택예비입주자모집공고문(모집공고일20261002)(제주시).pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69844684"
+    },
+    {
+     "title": "20261209(정정공고)청년매입임대주택공급대상주택목록(모집공고일20261002(제주시).xlsx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69844721"
+    }
+   ],
+   "start": null,
+   "end": null,
+   "detailCheckedAt": "2026-12-09T22:53:10+09:00",
+   "sourceTextSha256": "301ac4881a6c270c148605c15da9f9724ac0be9a7600ccb3b5067d576b297866",
+   "reviewRequired": true,
+   "hash": "4d80cddfc25dfb542e4f51fea23be11c41dbb9551fa6c16eb8aceeb47e0a63ab",
+   "history": [
+    {
+     "at": "2026-12-09T22:53:36+09:00",
+     "hash": "4d80cddfc25dfb542e4f51fea23be11c41dbb9551fa6c16eb8aceeb47e0a63ab",
+     "title": "[정정공고][제주지역본부-제주시] 청년 매입임대주택 예비입주자 모집 공고",
+     "status": "접수마감"
     }
    ]
   }
