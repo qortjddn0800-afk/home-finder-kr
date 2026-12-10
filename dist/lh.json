@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T09:49:38+09:00",
+ "updatedAt": "2026-12-10T12:04:07+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -4083,8 +4083,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-10T09:49:09+09:00",
-   "sourceTextSha256": "03efcfd06a7730af01256ff380e712cc8933b86e38c4b8f75195d86404f091ae",
+   "detailCheckedAt": "2026-12-10T12:03:35+09:00",
+   "sourceTextSha256": "0fa332fbb6e5a2125f70451b80f5bf5f071e98be48087fcd489fb4904c018d67",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -5008,8 +5008,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-10T09:49:06+09:00",
-   "sourceTextSha256": "3e63ac11d56468bdfd15c2c04043c1b04c50e4fd0a362d4a796bf24ce69fa99b",
+   "detailCheckedAt": "2026-12-10T12:03:32+09:00",
+   "sourceTextSha256": "b5b6c1eb59ed7ddb262017ee252eb3184f1a64a0973bad1d77cc33a9ca0d5ed0",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -6832,8 +6832,8 @@
    "documentResult": "2026-12-24",
    "winnerDate": "2027-02-26",
    "supersededBy": "2015122300021148",
-   "detailCheckedAt": "2026-12-09T03:02:50+09:00",
-   "sourceTextSha256": "1e7c03e2a937cbec81c4847c8325f6c401e4b825f9af5b7674d0b37d07c426cd",
+   "detailCheckedAt": "2026-12-10T12:03:55+09:00",
+   "sourceTextSha256": "c18b71a0e90ee743b44d580c9e1f3336312f55cf430e62fa396afbd1a9b4ddc0",
    "reviewRequired": true,
    "hash": "f3691dd82972c9b96f989cb2d3747af68bd5310e2a62b4c1eeecef4616021e47",
    "history": [
@@ -8585,8 +8585,8 @@
    "documentResult": "2026-12-29",
    "winnerDate": "2027-02-23",
    "supersededBy": "2015122300021115",
-   "detailCheckedAt": "2026-12-09T03:02:54+09:00",
-   "sourceTextSha256": "735a88814522b012653804901b951ee8b22d837af48976b35d17e89fd1da5ea2",
+   "detailCheckedAt": "2026-12-10T12:03:58+09:00",
+   "sourceTextSha256": "55f2522508c2cef5c83d28a7beca46986d82544038cec62e895275069022ebdf",
    "reviewRequired": true,
    "hash": "a1e87c3856a8b16d88d4e8a5b7d483494b22476256ba1f1004e976251ecf8d09",
    "history": [
@@ -9234,8 +9234,8 @@
    "end": "2026-12-03",
    "documentResult": "2026-12-17",
    "winnerDate": "2027-03-31",
-   "detailCheckedAt": "2026-12-09T03:03:02+09:00",
-   "sourceTextSha256": "1df04e72e18b605066eb671e084f4535e45ca3d125f297929f5c05de23c47904",
+   "detailCheckedAt": "2026-12-10T12:04:07+09:00",
+   "sourceTextSha256": "0b803e8b5c638f1a5de33b35a8f7f8b5b28be412b986c65177cdab3b0eeba24d",
    "reviewRequired": true,
    "hash": "7a205814ca48e6ec05b0b9b592a6b59d31ea947d4f5f8633aced95cea8843f41",
    "history": [
@@ -9836,8 +9836,8 @@
    "end": "2026-12-02",
    "documentResult": "2026-12-15",
    "winnerDate": "2027-03-16",
-   "detailCheckedAt": "2026-12-09T03:02:59+09:00",
-   "sourceTextSha256": "605001208ac34f80390f5a639a9ae2fd5486e3978d55a3148c45d4fa8e9dcbbe",
+   "detailCheckedAt": "2026-12-10T12:04:04+09:00",
+   "sourceTextSha256": "edf2c0d69a500d47e7d0cd0d7bd9026659909698c0440dd1cd2b588c76bf9c54",
    "reviewRequired": true,
    "hash": "a998d9c6a20ec4a408838f38be5e6bd2102b80009dd6f93c18c8e8065fb0d456",
    "history": [
@@ -10376,8 +10376,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-09T03:02:56+09:00",
-   "sourceTextSha256": "949e603a136b0fc93f1f9fab629ec02d7a2d3cd3bace8c3871526bd637fccd6a",
+   "detailCheckedAt": "2026-12-10T12:04:01+09:00",
+   "sourceTextSha256": "02ab1a694fd475611bd5eef889d8276ba7967ca7cd6ea3c2c0fc52b7e5872383",
    "reviewRequired": true,
    "hash": "b480c4a14fc8aa78b351969bb4e40b2d7c7a0856ab21e125a0719f53221025d6",
    "history": [
@@ -29828,202 +29828,14 @@
     "title": "20261207_부천시 행복주택 예비입주자 모집공고",
     "published": "2026-12-07",
     "postingEnd": "2026-12-23",
-    "status": "공고중",
+    "status": "정정공고중",
     "region": "경기도",
     "type": "행복주택",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
    },
-   "status": "공고중",
+   "status": "대체공고 있음",
    "title": "20261207_부천시 행복주택 예비입주자 모집공고",
-   "units": [
-    {
-     "complex": "부천상동 행복주택",
-     "address": "경기도 부천시 원미구 부일로 232(상동)",
-     "lat": 37.4880056,
-     "lng": 126.7557492,
-     "name": "부천상동 행복주택 16 대학생/청년",
-     "unitType": "16 대학생/청년",
-     "group": null,
-     "area": 16.98,
-     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=44645167",
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 70,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
-    },
-    {
-     "complex": "부천상동 행복주택",
-     "address": "경기도 부천시 원미구 부일로 232(상동)",
-     "lat": 37.4880056,
-     "lng": 126.7557492,
-     "name": "부천상동 행복주택 26A 대학생/청년",
-     "unitType": "26A 대학생/청년",
-     "group": null,
-     "area": 26.77,
-     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=44645169",
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 40,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
-    },
-    {
-     "complex": "부천상동 행복주택",
-     "address": "경기도 부천시 원미구 부일로 232(상동)",
-     "lat": 37.4880056,
-     "lng": 126.7557492,
-     "name": "부천상동 행복주택 36A 신혼부부·한부모가족",
-     "unitType": "36A 신혼부부·한부모가족",
-     "group": null,
-     "area": 36.96,
-     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=44645173",
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 20,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
-    },
-    {
-     "complex": "부천상동 행복주택",
-     "address": "경기도 부천시 원미구 부일로 232(상동)",
-     "lat": 37.4880056,
-     "lng": 126.7557492,
-     "name": "부천상동 행복주택 36A 청년",
-     "unitType": "36A 청년",
-     "group": null,
-     "area": 36.96,
-     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=44645173",
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 35,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
-    },
-    {
-     "complex": "부천상동 행복주택",
-     "address": "경기도 부천시 원미구 부일로 232(상동)",
-     "lat": 37.4880056,
-     "lng": 126.7557492,
-     "name": "부천상동 행복주택 44 신혼부부·한부모가족",
-     "unitType": "44 신혼부부·한부모가족",
-     "group": null,
-     "area": 44.98,
-     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=44645177",
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 120,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
-    },
-    {
-     "complex": "부천옥길 행복주택",
-     "address": "경기도 부천시 소사구 양지로 151(옥길동)",
-     "lat": 37.4708263,
-     "lng": 126.8196538,
-     "name": "부천옥길 행복주택 16형 대학생 사회초년생",
-     "unitType": "16형 대학생 사회초년생",
-     "group": null,
-     "area": 16.75,
-     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=29287130",
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 30,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
-    },
-    {
-     "complex": "부천옥길 행복주택",
-     "address": "경기도 부천시 소사구 양지로 151(옥길동)",
-     "lat": 37.4708263,
-     "lng": 126.8196538,
-     "name": "부천옥길 행복주택 36형 신혼부부",
-     "unitType": "36형 신혼부부",
-     "group": null,
-     "area": 36.14,
-     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=29287203",
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 60,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
-    },
-    {
-     "complex": "부천도당 A1블록 행복주택",
-     "address": "경기도 부천시 원미구 삼작로292번길 41-9(도당동)",
-     "lat": 37.5186484,
-     "lng": 126.7944788,
-     "name": "부천도당 A1블록 행복주택 44",
-     "unitType": "44",
-     "group": "신혼부부·한부모가족",
-     "area": 44.41,
-     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=54881538",
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 10,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
-    },
-    {
-     "complex": "부천중동1 행복주택",
-     "address": "경기도 부천시 원미구 중동로 88(중동)",
-     "lat": 37.4876602,
-     "lng": 126.7653543,
-     "name": "부천중동1 행복주택 16A 청년",
-     "unitType": "16A 청년",
-     "group": null,
-     "area": 16.34,
-     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=31659380",
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 10,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
-    },
-    {
-     "complex": "부천중동1 행복주택",
-     "address": "경기도 부천시 원미구 중동로 88(중동)",
-     "lat": 37.4876602,
-     "lng": 126.7653543,
-     "name": "부천중동1 행복주택 36A 신혼부부",
-     "unitType": "36A 신혼부부",
-     "group": null,
-     "area": 36.79,
-     "floorplan": null,
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 20,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
-    },
-    {
-     "complex": "부천원종 행복주택(LH참여형 가로주택정비사업)",
-     "address": "경기도 부천시 오정구 원종로93번길 39(원종동,브라운스톤 원종)",
-     "lat": 37.5259345,
-     "lng": 126.8098592,
-     "name": "부천원종 행복주택(LH참여형 가로주택정비사업) 26A",
-     "unitType": "26A",
-     "group": "대학생,청년",
-     "area": 26.95,
-     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=55189517",
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 5,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
-    }
-   ],
+   "units": [],
    "attachments": [
     {
      "title": "붙임_부천시행복주택예비자모집공고(20261207).hwpx",
@@ -30049,16 +29861,23 @@
    "start": "2026-12-21",
    "end": "2026-12-23",
    "winnerDate": "2027-05-14",
-   "detailCheckedAt": "2026-12-10T00:53:06+09:00",
-   "sourceTextSha256": "b76cb8892cd446758b0d0592156d5b52e5aff716c976341f3c7bd5cffca51ef3",
+   "supersededBy": "2015122300021191",
+   "detailCheckedAt": "2026-12-10T12:03:51+09:00",
+   "sourceTextSha256": "284fd70adcbab9c6e52d72f6687033316fd7f48a2a3e2039b98a5abd2525e6b0",
    "reviewRequired": true,
-   "hash": "cf513569ba7a9285f2b3926ea193eb0e3a078c7d563b1cde4a953de87f84e497",
+   "hash": "697acf5a2f9f215eeaa2cb984599b92dc32afa396ac7e288382c9147c4511074",
    "history": [
     {
      "at": "2026-12-07T11:45:35+09:00",
      "hash": "cf513569ba7a9285f2b3926ea193eb0e3a078c7d563b1cde4a953de87f84e497",
      "title": "20261207_부천시 행복주택 예비입주자 모집공고",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-10T12:04:07+09:00",
+     "hash": "697acf5a2f9f215eeaa2cb984599b92dc32afa396ac7e288382c9147c4511074",
+     "title": "20261207_부천시 행복주택 예비입주자 모집공고",
+     "status": "대체공고 있음"
     }
    ]
   },
@@ -30439,6 +30258,541 @@
      "hash": "4d80cddfc25dfb542e4f51fea23be11c41dbb9551fa6c16eb8aceeb47e0a63ab",
      "title": "[정정공고][제주지역본부-제주시] 청년 매입임대주택 예비입주자 모집 공고",
      "status": "접수마감"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021176",
+   "agency": "LH",
+   "type": "통합공공임대",
+   "region": "충청북도",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021176&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
+   "published": "2026-12-10",
+   "postingEnd": "2026-12-31",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "제천서부 통합공공임대주택 최초 입주자모집공고",
+    "published": "2026-12-10",
+    "postingEnd": "2026-12-31",
+    "status": "공고중",
+    "region": "충청북도",
+    "type": "통합공공임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021176&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
+   },
+   "status": "공고중",
+   "title": "제천서부 통합공공임대주택 최초 입주자모집공고",
+   "units": [
+    {
+     "complex": "제천서부 통합공공임대주택",
+     "address": "충청북도 제천시 의병대로10길 10(서부동) 제천서부 통합공공임대주택",
+     "lat": 37.1371597,
+     "lng": 128.2047661,
+     "name": "제천서부 통합공공임대주택 31A",
+     "unitType": "31A",
+     "group": null,
+     "area": 31.15,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69871061",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021176&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
+    },
+    {
+     "complex": "제천서부 통합공공임대주택",
+     "address": "충청북도 제천시 의병대로10길 10(서부동) 제천서부 통합공공임대주택",
+     "lat": 37.1371597,
+     "lng": 128.2047661,
+     "name": "제천서부 통합공공임대주택 41A",
+     "unitType": "41A",
+     "group": null,
+     "area": 41.3,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69871062",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021176&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
+    },
+    {
+     "complex": "제천서부 통합공공임대주택",
+     "address": "충청북도 제천시 의병대로10길 10(서부동) 제천서부 통합공공임대주택",
+     "lat": 37.1371597,
+     "lng": 128.2047661,
+     "name": "제천서부 통합공공임대주택 41AS",
+     "unitType": "41AS",
+     "group": "주거약자",
+     "area": 41.3,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69871063",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021176&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
+    },
+    {
+     "complex": "제천서부 통합공공임대주택",
+     "address": "충청북도 제천시 의병대로10길 10(서부동) 제천서부 통합공공임대주택",
+     "lat": 37.1371597,
+     "lng": 128.2047661,
+     "name": "제천서부 통합공공임대주택 41B",
+     "unitType": "41B",
+     "group": null,
+     "area": 41.92,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69871064",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021176&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
+    },
+    {
+     "complex": "제천서부 통합공공임대주택",
+     "address": "충청북도 제천시 의병대로10길 10(서부동) 제천서부 통합공공임대주택",
+     "lat": 37.1371597,
+     "lng": 128.2047661,
+     "name": "제천서부 통합공공임대주택 46A",
+     "unitType": "46A",
+     "group": null,
+     "area": 46.09,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69871065",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021176&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
+    },
+    {
+     "complex": "제천서부 통합공공임대주택",
+     "address": "충청북도 제천시 의병대로10길 10(서부동) 제천서부 통합공공임대주택",
+     "lat": 37.1371597,
+     "lng": 128.2047661,
+     "name": "제천서부 통합공공임대주택 46B",
+     "unitType": "46B",
+     "group": null,
+     "area": 46.71,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69871066",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021176&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
+    },
+    {
+     "complex": "제천서부 통합공공임대주택",
+     "address": "충청북도 제천시 의병대로10길 10(서부동) 제천서부 통합공공임대주택",
+     "lat": 37.1371597,
+     "lng": 128.2047661,
+     "name": "제천서부 통합공공임대주택 46BS",
+     "unitType": "46BS",
+     "group": "주거약자",
+     "area": 46.71,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69871067",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021176&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "제천서부통합공공임대주택입주자모집공고(최초공고일261210)_v17_최종.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69850820"
+    },
+    {
+     "title": "제천서부통합공공임대주택입주자모집공고(최초공고일261210)_v17_최종.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69850830"
+    },
+    {
+     "title": "제천서부통합공공임대주택팜플렛_최종.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69871459"
+    },
+    {
+     "title": "제출서류양식(제천서부통합공공임대주택).zip",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69872568"
+    }
+   ],
+   "start": "2026-12-28",
+   "end": "2026-12-31",
+   "documentResult": "2027-01-19",
+   "winnerDate": "2027-05-07",
+   "detailCheckedAt": "2026-12-10T12:03:42+09:00",
+   "sourceTextSha256": "933bff69736a915250a81ffb4d6b820eb48dc7a1991716e58698dcefed3d73f3",
+   "reviewRequired": true,
+   "hash": "e9f6efb0ae4d6f1ab0fc34b415d834a3e015dfa871c965dda773b6c66c04db1d",
+   "history": [
+    {
+     "at": "2026-12-10T12:04:07+09:00",
+     "hash": "e9f6efb0ae4d6f1ab0fc34b415d834a3e015dfa871c965dda773b6c66c04db1d",
+     "title": "제천서부 통합공공임대주택 최초 입주자모집공고",
+     "status": "공고중"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021150",
+   "agency": "LH",
+   "type": "매입임대",
+   "region": "경기도",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021150&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "published": "2026-12-10",
+   "postingEnd": "2026-12-23",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "[경기북부] 2026년 기숙사형 청년주택 예비입주자 모집공고 (구리시, 남성전용)",
+    "published": "2026-12-10",
+    "postingEnd": "2026-12-23",
+    "status": "공고중",
+    "region": "경기도",
+    "type": "매입임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021150&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+   },
+   "status": "공고중",
+   "title": "[경기북부] 2026년 기숙사형 청년주택 예비입주자 모집공고 (구리시, 남성전용)",
+   "units": [],
+   "attachments": [
+    {
+     "title": "(261210)경기북부기숙사형청년주택예비입주자모집공고문.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69851493"
+    },
+    {
+     "title": "(261210)경기북부기숙사형청년주택예비입주자모집공고문.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69851501"
+    },
+    {
+     "title": "(261210)경기북부기숙사형매입임대주택공급대상주택목록.xlsx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69851507"
+    },
+    {
+     "title": "기숙사형청년주택_QnA.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69851511"
+    }
+   ],
+   "start": null,
+   "end": null,
+   "detailCheckedAt": "2026-12-10T12:03:48+09:00",
+   "sourceTextSha256": "ed6f12d3fe80e71db99ea88d3698ad2b82aff101bdd8c4809d18780ede792054",
+   "reviewRequired": true,
+   "hash": "5c959fdee4570c5914a399c68ecab7db815c73987054699dd75df91051b9a285",
+   "history": [
+    {
+     "at": "2026-12-10T12:04:07+09:00",
+     "hash": "5c959fdee4570c5914a399c68ecab7db815c73987054699dd75df91051b9a285",
+     "title": "[경기북부] 2026년 기숙사형 청년주택 예비입주자 모집공고 (구리시, 남성전용)",
+     "status": "공고중"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021154",
+   "agency": "LH",
+   "type": "매입임대",
+   "region": "경기도",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021154&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "published": "2026-12-10",
+   "postingEnd": "2026-12-23",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집공고",
+    "published": "2026-12-10",
+    "postingEnd": "2026-12-23",
+    "status": "공고중",
+    "region": "경기도",
+    "type": "매입임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021154&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+   },
+   "status": "공고중",
+   "title": "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집공고",
+   "units": [],
+   "attachments": [
+    {
+     "title": "(261210)경기북부청년매입임대주택예비입주자모집공고문.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69849204"
+    },
+    {
+     "title": "(261210)경기북부청년매입임대주택예비입주자모집공고문.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69849211"
+    },
+    {
+     "title": "(261210)경기북부청년매입임대주택공급대상주택목록.xlsx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69849217"
+    },
+    {
+     "title": "청년매입임대_QnA.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69849276"
+    }
+   ],
+   "start": null,
+   "end": null,
+   "detailCheckedAt": "2026-12-10T12:03:45+09:00",
+   "sourceTextSha256": "acd9a6de286c41abe1f3c55cdd6ac5a2c7574a71910702c59fad38775a31d188",
+   "reviewRequired": true,
+   "hash": "437313c8886d64e3dbc908a06857aab6d53c6094596fdd265fac72de43358bdc",
+   "history": [
+    {
+     "at": "2026-12-10T12:04:07+09:00",
+     "hash": "437313c8886d64e3dbc908a06857aab6d53c6094596fdd265fac72de43358bdc",
+     "title": "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집공고",
+     "status": "공고중"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021191",
+   "agency": "LH",
+   "type": "행복주택",
+   "region": "경기도",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+   "published": "2026-12-10",
+   "postingEnd": "2026-12-23",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "[정정공고]20261207_부천시 행복주택 예비입주자 모집공고",
+    "published": "2026-12-10",
+    "postingEnd": "2026-12-23",
+    "status": "공고중",
+    "region": "경기도",
+    "type": "행복주택",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
+   },
+   "status": "공고중",
+   "title": "[정정공고]20261207_부천시 행복주택 예비입주자 모집공고",
+   "units": [
+    {
+     "complex": "부천상동 행복주택",
+     "address": "경기도 부천시 원미구 부일로 232(상동)",
+     "lat": 37.4880056,
+     "lng": 126.7557492,
+     "name": "부천상동 행복주택 16 대학생/청년",
+     "unitType": "16 대학생/청년",
+     "group": null,
+     "area": 16.98,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=44645167",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 70,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
+    },
+    {
+     "complex": "부천상동 행복주택",
+     "address": "경기도 부천시 원미구 부일로 232(상동)",
+     "lat": 37.4880056,
+     "lng": 126.7557492,
+     "name": "부천상동 행복주택 26A 대학생/청년",
+     "unitType": "26A 대학생/청년",
+     "group": null,
+     "area": 26.77,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=44645169",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 40,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
+    },
+    {
+     "complex": "부천상동 행복주택",
+     "address": "경기도 부천시 원미구 부일로 232(상동)",
+     "lat": 37.4880056,
+     "lng": 126.7557492,
+     "name": "부천상동 행복주택 36A 신혼부부·한부모가족",
+     "unitType": "36A 신혼부부·한부모가족",
+     "group": null,
+     "area": 36.96,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=44645173",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 20,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
+    },
+    {
+     "complex": "부천상동 행복주택",
+     "address": "경기도 부천시 원미구 부일로 232(상동)",
+     "lat": 37.4880056,
+     "lng": 126.7557492,
+     "name": "부천상동 행복주택 36A 청년",
+     "unitType": "36A 청년",
+     "group": null,
+     "area": 36.96,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=44645173",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 35,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
+    },
+    {
+     "complex": "부천상동 행복주택",
+     "address": "경기도 부천시 원미구 부일로 232(상동)",
+     "lat": 37.4880056,
+     "lng": 126.7557492,
+     "name": "부천상동 행복주택 44 신혼부부·한부모가족",
+     "unitType": "44 신혼부부·한부모가족",
+     "group": null,
+     "area": 44.98,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=44645177",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 120,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
+    },
+    {
+     "complex": "부천옥길 행복주택",
+     "address": "경기도 부천시 소사구 양지로 151(옥길동)",
+     "lat": 37.4708263,
+     "lng": 126.8196538,
+     "name": "부천옥길 행복주택 16형 대학생 사회초년생",
+     "unitType": "16형 대학생 사회초년생",
+     "group": null,
+     "area": 16.75,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=29287130",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 30,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
+    },
+    {
+     "complex": "부천옥길 행복주택",
+     "address": "경기도 부천시 소사구 양지로 151(옥길동)",
+     "lat": 37.4708263,
+     "lng": 126.8196538,
+     "name": "부천옥길 행복주택 36형 신혼부부",
+     "unitType": "36형 신혼부부",
+     "group": null,
+     "area": 36.14,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=29287203",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 60,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
+    },
+    {
+     "complex": "부천도당 A1블록 행복주택",
+     "address": "경기도 부천시 원미구 삼작로292번길 41-9(도당동)",
+     "lat": 37.5186484,
+     "lng": 126.7944788,
+     "name": "부천도당 A1블록 행복주택 44",
+     "unitType": "44",
+     "group": "신혼부부·한부모가족",
+     "area": 44.41,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=54881538",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 10,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
+    },
+    {
+     "complex": "부천중동1 행복주택",
+     "address": "경기도 부천시 원미구 중동로 88(중동)",
+     "lat": 37.4876602,
+     "lng": 126.7653543,
+     "name": "부천중동1 행복주택 16A 청년",
+     "unitType": "16A 청년",
+     "group": null,
+     "area": 16.34,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=31659380",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 10,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
+    },
+    {
+     "complex": "부천중동1 행복주택",
+     "address": "경기도 부천시 원미구 중동로 88(중동)",
+     "lat": 37.4876602,
+     "lng": 126.7653543,
+     "name": "부천중동1 행복주택 36A 신혼부부",
+     "unitType": "36A 신혼부부",
+     "group": null,
+     "area": 36.79,
+     "floorplan": null,
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 20,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
+    },
+    {
+     "complex": "부천원종 행복주택(LH참여형 가로주택정비사업)",
+     "address": "경기도 부천시 오정구 원종로93번길 39(원종동,브라운스톤 원종)",
+     "lat": 37.5259345,
+     "lng": 126.8098592,
+     "name": "부천원종 행복주택(LH참여형 가로주택정비사업) 26A",
+     "unitType": "26A",
+     "group": "대학생,청년",
+     "area": 26.95,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=55189517",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 5,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "[정정공고]부천시행복주택예비자모집공고(20261207).hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69866325"
+    },
+    {
+     "title": "[정정공고]부천시행복주택예비자모집공고(20261207).pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69866330"
+    },
+    {
+     "title": "[양식1]공통제출서류(예비자중복선정,개인정보수집,자산보유,금융정보)_전원필수제출.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69866336"
+    },
+    {
+     "title": "[양식2]추가제출서류(예비신혼부부_신청시).hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69866355"
+    },
+    {
+     "title": "[양식3]위임장(현장대리인_신청시).hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69866358"
+    },
+    {
+     "title": "[양식4]추가제출서류(대학생복학예정자신청시)_해당자만제출.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69866584"
+    }
+   ],
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "winnerDate": "2027-05-14",
+   "detailCheckedAt": "2026-12-10T12:03:39+09:00",
+   "sourceTextSha256": "c3812e455afffae5bb19e3cb4938de739476cea7bc27c8c30883e789a4d60faa",
+   "reviewRequired": true,
+   "hash": "718c003330746093711c2a90603980fd4e587c45f820685fe970d97a0e47db7b",
+   "history": [
+    {
+     "at": "2026-12-10T12:04:07+09:00",
+     "hash": "718c003330746093711c2a90603980fd4e587c45f820685fe970d97a0e47db7b",
+     "title": "[정정공고]20261207_부천시 행복주택 예비입주자 모집공고",
+     "status": "공고중"
     }
    ]
   }
