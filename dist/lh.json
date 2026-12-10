@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T13:59:36+09:00",
+ "updatedAt": "2026-12-11T05:54:06+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -1207,12 +1207,12 @@
     "title": "의왕월암 A-1, A-3블록 신혼희망타운 행복주택 입주자 모집공고",
     "published": "2026-11-25",
     "postingEnd": "2026-12-10",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "경기도",
     "type": "행복주택(신혼희망)",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021137&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "의왕월암 A-1, A-3블록 신혼희망타운 행복주택 입주자 모집공고",
    "units": [
     {
@@ -1386,10 +1386,10 @@
    "end": "2026-12-10",
    "documentResult": "2026-12-16",
    "winnerDate": "2027-03-30",
-   "detailCheckedAt": "2026-12-09T13:02:19+09:00",
-   "sourceTextSha256": "99e6a005abcb8c2ede4a5aa6e761839868883cfe9e1096cd053b369dd7632d37",
+   "detailCheckedAt": "2026-12-11T05:53:47+09:00",
+   "sourceTextSha256": "e2c22e94b309f42fee8251f35dd6a11e44d60b11ebd52d5dcdf4df57c7d144ea",
    "reviewRequired": true,
-   "hash": "1253c16152faa736edac526caa1c43935f6edac3dd9374bb78bb119ed48246d2",
+   "hash": "42ca37bdb0c540e55854e4f195240daefecc7535ace37c4067619214318d06ba",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -1420,6 +1420,12 @@
      "hash": "1253c16152faa736edac526caa1c43935f6edac3dd9374bb78bb119ed48246d2",
      "title": "의왕월암 A-1, A-3블록 신혼희망타운 행복주택 입주자 모집공고",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-11T05:54:06+09:00",
+     "hash": "42ca37bdb0c540e55854e4f195240daefecc7535ace37c4067619214318d06ba",
+     "title": "의왕월암 A-1, A-3블록 신혼희망타운 행복주택 입주자 모집공고",
+     "status": "접수마감"
     }
    ]
   },
@@ -4083,8 +4089,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-10T13:59:09+09:00",
-   "sourceTextSha256": "5b69f1d20df1b5945166c1264ec0035250633b4b424e28f5df56e6e829c7a966",
+   "detailCheckedAt": "2026-12-11T05:53:39+09:00",
+   "sourceTextSha256": "f5ee38df0f877cd0e05a204733f29efe61905bf9bf5b03c69a0af2bde975c5c8",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -4474,8 +4480,8 @@
    "start": "2026-12-02",
    "end": "2026-12-02",
    "winnerDate": "2027-03-31",
-   "detailCheckedAt": "2026-12-09T04:14:50+09:00",
-   "sourceTextSha256": "43ee48e2cf2995d94883dd62fc5381860b9a4a3c167f6325add399e13b947c51",
+   "detailCheckedAt": "2026-12-11T05:53:50+09:00",
+   "sourceTextSha256": "9ab90d5c245fbd7cf83b04fdcbbe54847ae1894cb63160d6e8d8468c8fcf7b0e",
    "reviewRequired": true,
    "hash": "6326f2e845d5835a3179e9b308a5c262ef57ea7697e49225e54258e9450fa283",
    "history": [
@@ -5008,8 +5014,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-10T13:59:06+09:00",
-   "sourceTextSha256": "ecf25349389f188fe02c363bc94f8e81e2f18ecdcecd77c49537c56f1cbf93f4",
+   "detailCheckedAt": "2026-12-11T05:53:36+09:00",
+   "sourceTextSha256": "17682b54cf32829dffd9460d3c65b8d2c4b0245ce9f2fbf12d3257e2df8653b1",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -6444,8 +6450,8 @@
    "start": "2026-11-26",
    "end": "2026-11-27",
    "winnerDate": "2027-02-26",
-   "detailCheckedAt": "2026-12-09T05:32:56+09:00",
-   "sourceTextSha256": "4410703ee4dec9db3d599e55c22777d038c9f505b1ceb2977a454165dd01e711",
+   "detailCheckedAt": "2026-12-11T05:54:00+09:00",
+   "sourceTextSha256": "65c7f9b2a216c82c6ed44a100802f252a88567c14ccd7bfdbdccd3c0187f29be",
    "reviewRequired": true,
    "hash": "7cff9130a5a25b9f04655aa49f2e3cad513ade1b3251a8ffef619950587a025c",
    "history": [
@@ -11382,8 +11388,8 @@
    "start": "2026-11-30",
    "end": "2026-12-02",
    "winnerDate": "2027-03-24",
-   "detailCheckedAt": "2026-12-09T04:14:53+09:00",
-   "sourceTextSha256": "e56dcf81fbbf6d47a946825d6a2c180c37a871e049034d7256d91b056a44ab1d",
+   "detailCheckedAt": "2026-12-11T05:53:52+09:00",
+   "sourceTextSha256": "c410d1a930c3e5aeec12156a40c02ab3ef50859d0e16fa50193b9df5e86a6597",
    "reviewRequired": true,
    "hash": "399447d6d20390611637223da7c2e9376c8883956a84059ba2c53f02738feafb",
    "history": [
@@ -12319,8 +12325,8 @@
    "end": "2026-11-26",
    "documentResult": "2026-12-08",
    "winnerDate": "2027-02-04",
-   "detailCheckedAt": "2026-12-09T04:14:56+09:00",
-   "sourceTextSha256": "a0e379aeaf906cd78546fb085c8d4dc2139ef2eab36c33b8f027c47c6f63299d",
+   "detailCheckedAt": "2026-12-11T05:53:55+09:00",
+   "sourceTextSha256": "16eab92de1ab17d77f52b8eb5cb65df277be30457d845ffb911c0f36b8972f1d",
    "reviewRequired": true,
    "hash": "8e495b905c2328488f79638b36225164f0803fa6b145c807ff0533938c9130e5",
    "history": [
@@ -13562,8 +13568,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-09T05:33:03+09:00",
-   "sourceTextSha256": "ce7d119a44714f8f4daf8457bbdba717c4a7b737ba6bdb141f149ab11e79ef53",
+   "detailCheckedAt": "2026-12-11T05:54:06+09:00",
+   "sourceTextSha256": "e8aa760a6aaaa7759a510a2c38973bdbdf1ac31cc08e0aeb8f46679b40639571",
    "reviewRequired": true,
    "hash": "79039e05e04a14c9f2888e8610183444c428744cacff374e7f7229dd8ebc7b9d",
    "history": [
@@ -14483,8 +14489,8 @@
    "start": "2026-11-25",
    "end": "2026-11-27",
    "winnerDate": "2027-03-10",
-   "detailCheckedAt": "2026-12-09T05:32:53+09:00",
-   "sourceTextSha256": "d94bdea5ff8b6144ef4f26d07706dadfc3177173fcacff26112e0a0cca54f8db",
+   "detailCheckedAt": "2026-12-11T05:53:58+09:00",
+   "sourceTextSha256": "5a63cfef22cfd2f2395965c4e1d6c5ccd70a2b7a65fd0c65da1369be30b4c308",
    "reviewRequired": true,
    "hash": "feb6f4c1b4e05d054014161e8ac39293cfcfd0a81870c0a2b147eac1843abcd0",
    "history": [
@@ -15775,8 +15781,8 @@
    "start": "2026-11-05",
    "end": "2026-11-17",
    "winnerDate": "2026-12-10",
-   "detailCheckedAt": "2026-12-09T05:32:59+09:00",
-   "sourceTextSha256": "06c617f981c585e60aefe10e1e04ae987725aa582e6cc7a66186598a916d6a92",
+   "detailCheckedAt": "2026-12-11T05:54:03+09:00",
+   "sourceTextSha256": "3467b499f8fbef0625e075504eeede9937af02503c5d7f0cdf970e4a11291c07",
    "reviewRequired": true,
    "hash": "9f94ee4f3a4640db948ffe79e81f1a2fe42809b6026d59524d78ea821175e46a",
    "history": [
@@ -30792,6 +30798,163 @@
      "at": "2026-12-10T12:04:07+09:00",
      "hash": "718c003330746093711c2a90603980fd4e587c45f820685fe970d97a0e47db7b",
      "title": "[정정공고]20261207_부천시 행복주택 예비입주자 모집공고",
+     "status": "공고중"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021192",
+   "agency": "LH",
+   "type": "장기전세",
+   "region": "경기도",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021192&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026",
+   "published": "2026-12-10",
+   "postingEnd": "2026-12-23",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고",
+    "published": "2026-12-10",
+    "postingEnd": "2026-12-23",
+    "status": "공고중",
+    "region": "경기도",
+    "type": "장기전세",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021192&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026"
+   },
+   "status": "공고중",
+   "title": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고",
+   "units": [
+    {
+     "complex": "하남감일 B1BL 장기전세",
+     "address": "경기도 하남시 신우실로 15(감일동,감일 금강펜테리움 센트럴파크)",
+     "lat": 37.5116196,
+     "lng": 127.15755,
+     "name": "하남감일 B1BL 장기전세 74형",
+     "unitType": "74형",
+     "group": null,
+     "area": 74.93,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=40357259",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 15,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021192&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026"
+    },
+    {
+     "complex": "하남감일 B1BL 장기전세",
+     "address": "경기도 하남시 신우실로 15(감일동,감일 금강펜테리움 센트럴파크)",
+     "lat": 37.5116196,
+     "lng": 127.15755,
+     "name": "하남감일 B1BL 장기전세 84형",
+     "unitType": "84형",
+     "group": null,
+     "area": 84.95,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=40357264",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 5,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021192&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026"
+    },
+    {
+     "complex": "하남미사 A26BL 장기전세",
+     "address": "경기도 하남시 미사강변중앙로 100(풍산동) 하남미사A26BL",
+     "lat": 37.55646,
+     "lng": 127.193597,
+     "name": "하남미사 A26BL 장기전세 51형",
+     "unitType": "51형",
+     "group": null,
+     "area": 51.37,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=26223586",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 30,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021192&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "하남권장기전세공고문(26.12.10.공고).hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69867280"
+    },
+    {
+     "title": "하남권장기전세공고문(26.12.10.공고).pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69867281"
+    },
+    {
+     "title": "제출서류양식.zip",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69867332"
+    }
+   ],
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "winnerDate": "2027-04-08",
+   "detailCheckedAt": "2026-12-11T05:53:42+09:00",
+   "sourceTextSha256": "fc4984e9c6807b6aafeab7324c09950765244a3741124ae420bacb4c1a2983ce",
+   "reviewRequired": true,
+   "hash": "7940c2092d9cafd403fac5647436567a7f4e56b80c4bc1669bba7a3b458300c6",
+   "history": [
+    {
+     "at": "2026-12-11T05:54:06+09:00",
+     "hash": "7940c2092d9cafd403fac5647436567a7f4e56b80c4bc1669bba7a3b458300c6",
+     "title": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고",
+     "status": "공고중"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021186",
+   "agency": "LH",
+   "type": "매입임대",
+   "region": "대전광역시 외",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021186&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "published": "2026-12-10",
+   "postingEnd": "2026-12-23",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "[대전충남] 2026년 12월 청년 매입임대주택 예비입주자 모집공고",
+    "published": "2026-12-10",
+    "postingEnd": "2026-12-23",
+    "status": "공고중",
+    "region": "대전광역시 외",
+    "type": "매입임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021186&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+   },
+   "status": "공고중",
+   "title": "[대전충남] 2026년 12월 청년 매입임대주택 예비입주자 모집공고",
+   "units": [],
+   "attachments": [
+    {
+     "title": "대전충남_3차_청년매입임대_예비입주자_모집공고.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69858992"
+    },
+    {
+     "title": "대전충남_3차_청년매입임대_예비입주자_모집공고.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69858993"
+    },
+    {
+     "title": "대전충남_3차_청년매입임대_QnA.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69858991"
+    },
+    {
+     "title": "대전충남_3차_청년매입임대_주택목록.xlsx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69858994"
+    }
+   ],
+   "start": null,
+   "end": null,
+   "detailCheckedAt": "2026-12-11T05:53:44+09:00",
+   "sourceTextSha256": "f463748c7ba1f0a72ee51cf314c30b014090e6499ae74ac5f0f43673cf325815",
+   "reviewRequired": true,
+   "hash": "cb305a1d5d5ac7c67a61dc2fd9811de1d41854092d3f4c0157bc21021b167018",
+   "history": [
+    {
+     "at": "2026-12-11T05:54:06+09:00",
+     "hash": "cb305a1d5d5ac7c67a61dc2fd9811de1d41854092d3f4c0157bc21021b167018",
+     "title": "[대전충남] 2026년 12월 청년 매입임대주택 예비입주자 모집공고",
      "status": "공고중"
     }
    ]
