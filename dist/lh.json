@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T05:54:06+09:00",
+ "updatedAt": "2026-12-11T19:55:31+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -1442,12 +1442,12 @@
     "title": "[정정공고][정정공고]대전광역시 유성구 국민임대 예비입주자모집공고(2026.11.16)",
     "published": "2026-11-25",
     "postingEnd": "2026-12-14",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "대전광역시",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021135&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "[정정공고][정정공고]대전광역시 유성구 국민임대 예비입주자모집공고(2026.11.16)",
    "units": [
     {
@@ -1588,10 +1588,10 @@
    "end": null,
    "documentResult": "2026-12-23",
    "winnerDate": "2027-03-30",
-   "detailCheckedAt": "2026-12-09T11:27:18+09:00",
-   "sourceTextSha256": "b344609136f0c55ad13fff21192e943db186063d2c0d4a3160a6067fe403fc4a",
+   "detailCheckedAt": "2026-12-11T19:55:13+09:00",
+   "sourceTextSha256": "8cb1a135f2598950086ca68ec4419f473c3aa26224cc7f82f4956e09bcb3d4e8",
    "reviewRequired": true,
-   "hash": "258e1358ad99fa4817a363e3a82f6159905d77d29a41898b6bf548485dc473bf",
+   "hash": "bb862877b84c0aa8ddbc05fd671bc237326075ca03a6452e4aa6693b29086a99",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -1622,6 +1622,12 @@
      "hash": "258e1358ad99fa4817a363e3a82f6159905d77d29a41898b6bf548485dc473bf",
      "title": "[정정공고][정정공고]대전광역시 유성구 국민임대 예비입주자모집공고(2026.11.16)",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-11T19:55:31+09:00",
+     "hash": "bb862877b84c0aa8ddbc05fd671bc237326075ca03a6452e4aa6693b29086a99",
+     "title": "[정정공고][정정공고]대전광역시 유성구 국민임대 예비입주자모집공고(2026.11.16)",
+     "status": "접수마감"
     }
    ]
   },
@@ -1968,12 +1974,12 @@
     "title": "충북혁신클러스터 통합공공임대(일자리연계형 지원주택)",
     "published": "2026-11-25",
     "postingEnd": "2026-12-11",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "충청북도",
     "type": "통합공공임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021132&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "충북혁신클러스터 통합공공임대(일자리연계형 지원주택)",
    "units": [
     {
@@ -2104,10 +2110,10 @@
    "end": "2026-12-11",
    "documentResult": "2026-12-17",
    "winnerDate": "2027-04-06",
-   "detailCheckedAt": "2026-12-09T09:45:01+09:00",
-   "sourceTextSha256": "aace71998dac8aff3613284be25c57bf4a2d26a4cf69643c5d22030a6fa78b06",
+   "detailCheckedAt": "2026-12-11T19:55:10+09:00",
+   "sourceTextSha256": "91a06ff98b68e125757c575718b8f414d293fc5667dbb4a98ca148a9aa5dcc11",
    "reviewRequired": true,
-   "hash": "879d960d656d7fdbd80c83cd1616b48aa297c7a392f8c4a4a8aafafc35722ec9",
+   "hash": "eff5006061401977ba794d1e13181faa572d34b0869cec0a96fb93423e4010a6",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -2150,6 +2156,12 @@
      "hash": "879d960d656d7fdbd80c83cd1616b48aa297c7a392f8c4a4a8aafafc35722ec9",
      "title": "충북혁신클러스터 통합공공임대(일자리연계형 지원주택)",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-11T19:55:31+09:00",
+     "hash": "eff5006061401977ba794d1e13181faa572d34b0869cec0a96fb93423e4010a6",
+     "title": "충북혁신클러스터 통합공공임대(일자리연계형 지원주택)",
+     "status": "접수마감"
     }
    ]
   },
@@ -2160,18 +2172,18 @@
    "region": "전북특별자치도",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021128&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
    "published": "2026-11-24",
-   "postingEnd": "2026-12-31",
+   "postingEnd": "2026-12-10",
    "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
    "listFields": {
     "title": "완주삼례A-1 행복주택 입주자격완화 입주자 모집(동호지정,선계약후검증)",
     "published": "2026-11-24",
-    "postingEnd": "2026-12-31",
-    "status": "공고중",
+    "postingEnd": "2026-12-10",
+    "status": "접수마감",
     "region": "전북특별자치도",
     "type": "행복주택",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021128&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수마감",
    "title": "완주삼례A-1 행복주택 입주자격완화 입주자 모집(동호지정,선계약후검증)",
    "units": [
     {
@@ -2228,12 +2240,12 @@
     }
    ],
    "start": "2026-12-10",
-   "end": "2026-12-31",
+   "end": "2026-12-10",
    "winnerDate": "2026-12-31",
-   "detailCheckedAt": "2026-12-10T02:43:18+09:00",
-   "sourceTextSha256": "f5edde31e65fe26c6ea54aa2da1231b0128d339ad7b0d1441e0cf292ecca6e06",
+   "detailCheckedAt": "2026-12-11T19:55:17+09:00",
+   "sourceTextSha256": "095c08e3f4204c8f114ded3d78bd6e889fc2fa67e3506dd12ce6f20a01d243a3",
    "reviewRequired": true,
-   "hash": "e56a3791a1c38a19c8f3b35c41ca205a44fe9f31e1aa66ba19155af054f505ca",
+   "hash": "925f325b58044fe94860a74b54b0b675b1742a7fe10632e60311c7225ff940c0",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -2258,6 +2270,12 @@
      "hash": "e56a3791a1c38a19c8f3b35c41ca205a44fe9f31e1aa66ba19155af054f505ca",
      "title": "완주삼례A-1 행복주택 입주자격완화 입주자 모집(동호지정,선계약후검증)",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-11T19:55:31+09:00",
+     "hash": "925f325b58044fe94860a74b54b0b675b1742a7fe10632e60311c7225ff940c0",
+     "title": "완주삼례A-1 행복주택 입주자격완화 입주자 모집(동호지정,선계약후검증)",
+     "status": "접수마감"
     }
    ]
   },
@@ -4089,8 +4107,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-11T05:53:39+09:00",
-   "sourceTextSha256": "f5ee38df0f877cd0e05a204733f29efe61905bf9bf5b03c69a0af2bde975c5c8",
+   "detailCheckedAt": "2026-12-11T19:55:01+09:00",
+   "sourceTextSha256": "a138e9b9c4112b17f5f55f92eb323396e6979cc8649d4c2fd707b223dabebc8a",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -5014,8 +5032,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-11T05:53:36+09:00",
-   "sourceTextSha256": "17682b54cf32829dffd9460d3c65b8d2c4b0245ce9f2fbf12d3257e2df8653b1",
+   "detailCheckedAt": "2026-12-11T19:54:57+09:00",
+   "sourceTextSha256": "35fa84e2cdd47f6bbb1965eddba6bb426177c93b3ad46936210ddfde8737983d",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -8827,7 +8845,7 @@
     "title": "대전광역시 유성구 국민임대 예비입주자모집공고(2026.11.16)",
     "published": "2026-11-16",
     "postingEnd": "2026-12-14",
-    "status": "정정공고중",
+    "status": "접수마감",
     "region": "대전광역시",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021036&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
@@ -8854,10 +8872,10 @@
    "documentResult": "2026-12-23",
    "winnerDate": "2027-03-30",
    "supersededBy": "2015122300021135",
-   "detailCheckedAt": "2026-12-10T08:19:41+09:00",
-   "sourceTextSha256": "4650486dee009b9f607aab7614f2c0761409a2c662cbf0822a31de76453bc0b6",
+   "detailCheckedAt": "2026-12-11T19:55:22+09:00",
+   "sourceTextSha256": "4ce4c8bf99f44e0ad1b42a09312d822dcc62c6ac6e8529d18eeffeb452394e39",
    "reviewRequired": true,
-   "hash": "1cbc2bec5c66e001a976975fdab2dfa78b877ad59b1036f5f1c755d92a633243",
+   "hash": "4ff22431be596a9a4156f49ef01c8637070d43290c78c1beed1141c0f4839ab4",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -8886,6 +8904,12 @@
     {
      "at": "2026-11-30T21:17:35+09:00",
      "hash": "1cbc2bec5c66e001a976975fdab2dfa78b877ad59b1036f5f1c755d92a633243",
+     "title": "대전광역시 유성구 국민임대 예비입주자모집공고(2026.11.16)",
+     "status": "대체공고 있음"
+    },
+    {
+     "at": "2026-12-11T19:55:31+09:00",
+     "hash": "4ff22431be596a9a4156f49ef01c8637070d43290c78c1beed1141c0f4839ab4",
      "title": "대전광역시 유성구 국민임대 예비입주자모집공고(2026.11.16)",
      "status": "대체공고 있음"
     }
@@ -15639,8 +15663,8 @@
    "end": "2026-11-17",
    "documentResult": "2026-12-07",
    "winnerDate": "2027-03-26",
-   "detailCheckedAt": "2026-12-09T05:33:06+09:00",
-   "sourceTextSha256": "9eb329a641eb1efd528fac52c9839aa3663ded2fa07f2f6ed27b3ec1aae0c25e",
+   "detailCheckedAt": "2026-12-11T19:55:25+09:00",
+   "sourceTextSha256": "0c1f1a55acb502354186306b04bdc2c1b861173ee8680f3dc29a842800aa9fd2",
    "reviewRequired": true,
    "hash": "a76c7fe12c940d91d4a15889d34199ea748fe6ad8e8eeffb1bb72a9482c73f23",
    "history": [
@@ -15955,8 +15979,8 @@
    "end": "2026-11-27",
    "documentResult": "2026-12-04",
    "winnerDate": "2027-04-01",
-   "detailCheckedAt": "2026-12-09T05:33:08+09:00",
-   "sourceTextSha256": "761230822e77b4d953411fb708039107b816862eec549463f9b8779abe1bb7c7",
+   "detailCheckedAt": "2026-12-11T19:55:28+09:00",
+   "sourceTextSha256": "18d8e7d13a0c8b231e41bda6bebdc3676a6d057c6245ab15e8abac8d9cbf1c58",
    "reviewRequired": true,
    "hash": "2ea46cd6be29b362849edfff557d490fbc1b5fa7498ef9bae6121f6385282a41",
    "history": [
@@ -16414,8 +16438,8 @@
    "end": "2026-11-20",
    "documentResult": "2026-12-03",
    "winnerDate": "2027-04-09",
-   "detailCheckedAt": "2026-12-09T05:33:12+09:00",
-   "sourceTextSha256": "439d45702ecc31d170b1b466da2b6a7195fefda4dc316f7b8880b3d520a547a2",
+   "detailCheckedAt": "2026-12-11T19:55:31+09:00",
+   "sourceTextSha256": "c9a95cdbe59fb55af1de108dffb0cb8a05ce168a72a3154da6135e613fa41626",
    "reviewRequired": true,
    "hash": "2241b16c01e3584d68a61ac444184afea0e749756448e63a4bc8955e91380e74",
    "history": [
@@ -29652,32 +29676,14 @@
     "title": "하남풍산3단지 국민임대 예비입주자 모집",
     "published": "2026-12-04",
     "postingEnd": "2026-12-16",
-    "status": "공고중",
+    "status": "정정공고중",
     "region": "경기도",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021161&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "공고중",
+   "status": "대체공고 있음",
    "title": "하남풍산3단지 국민임대 예비입주자 모집",
-   "units": [
-    {
-     "complex": "하남풍산3 (A-3블럭) 국민임대주택",
-     "address": "경기도 하남시 덕풍동로 90(덕풍동,휴먼시아 새뜰마을)",
-     "lat": 37.5496639,
-     "lng": 127.2086735,
-     "name": "하남풍산3 (A-3블럭) 국민임대주택 39.48",
-     "unitType": "39.48",
-     "group": null,
-     "area": 39.48,
-     "floorplan": null,
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 20,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021161&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-    }
-   ],
+   "units": [],
    "attachments": [
     {
      "title": "첨부1.국민임대예비입주자모집공고문하남풍산3.hwpx",
@@ -29692,16 +29698,23 @@
    "end": "2026-12-16",
    "documentResult": "2026-12-29",
    "winnerDate": "2027-05-07",
-   "detailCheckedAt": "2026-12-10T05:34:19+09:00",
-   "sourceTextSha256": "a6374f1418a4b73a5cd2e332f05f35e1f8b894ab274807d3a1d7b3e969183372",
+   "supersededBy": "2015122300021201",
+   "detailCheckedAt": "2026-12-11T19:55:20+09:00",
+   "sourceTextSha256": "775d6f74915017dcb0e143db3f0004a559e2873515953b921bdf5ff6f4f658bb",
    "reviewRequired": true,
-   "hash": "f9d8c81a9e93dd3d802a2e803744b3300160f280e3882e9cc1ff8161955ffbf7",
+   "hash": "5be4d38fc83c595df0a91d512ac39a82965ca8ea8648a1508d6bf5f2431b6e07",
    "history": [
     {
      "at": "2026-12-04T14:25:44+09:00",
      "hash": "f9d8c81a9e93dd3d802a2e803744b3300160f280e3882e9cc1ff8161955ffbf7",
      "title": "하남풍산3단지 국민임대 예비입주자 모집",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-11T19:55:31+09:00",
+     "hash": "5be4d38fc83c595df0a91d512ac39a82965ca8ea8648a1508d6bf5f2431b6e07",
+     "title": "하남풍산3단지 국민임대 예비입주자 모집",
+     "status": "대체공고 있음"
     }
    ]
   },
@@ -30955,6 +30968,361 @@
      "at": "2026-12-11T05:54:06+09:00",
      "hash": "cb305a1d5d5ac7c67a61dc2fd9811de1d41854092d3f4c0157bc21021b167018",
      "title": "[대전충남] 2026년 12월 청년 매입임대주택 예비입주자 모집공고",
+     "status": "공고중"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021208",
+   "agency": "LH",
+   "type": "국민임대",
+   "region": "전북특별자치도",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021208&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+   "published": "2026-12-11",
+   "postingEnd": "2026-10-02",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "[정정공고]전주시, 완주군 국민임대주택 예비입주자 모집 공고('26.9.15.)",
+    "published": "2026-12-11",
+    "postingEnd": "2026-10-02",
+    "status": "접수마감",
+    "region": "전북특별자치도",
+    "type": "국민임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021208&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+   },
+   "status": "접수마감",
+   "title": "[정정공고]전주시, 완주군 국민임대주택 예비입주자 모집 공고('26.9.15.)",
+   "units": [
+    {
+     "complex": "효자5국민임대 B1블록",
+     "address": "전북특별자치도 전주시 완산구 호암로 87(효자동2가,효자휴먼시아5단지아파트, 501동)",
+     "lat": 35.8103014,
+     "lng": 127.1043276,
+     "name": "효자5국민임대 B1블록 46A",
+     "unitType": "46A",
+     "group": null,
+     "area": 46.98,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=44111047",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 50,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021208&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+    },
+    {
+     "complex": "효자5국민임대 B1블록",
+     "address": "전북특별자치도 전주시 완산구 호암로 87(효자동2가,효자휴먼시아5단지아파트, 501동)",
+     "lat": 35.8103014,
+     "lng": 127.1043276,
+     "name": "효자5국민임대 B1블록 46B",
+     "unitType": "46B",
+     "group": null,
+     "area": 46.75,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=30754330",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 30,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021208&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+    },
+    {
+     "complex": "효자5국민임대 B2블록",
+     "address": "전북특별자치도 전주시 완산구 호암로 88(효자동2가,효자휴먼시아6단지아파트)",
+     "lat": 35.8075565,
+     "lng": 127.1030226,
+     "name": "효자5국민임대 B2블록 46A",
+     "unitType": "46A",
+     "group": null,
+     "area": 46.98,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=44111089",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 50,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021208&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+    },
+    {
+     "complex": "효자5국민임대 B2블록",
+     "address": "전북특별자치도 전주시 완산구 호암로 88(효자동2가,효자휴먼시아6단지아파트)",
+     "lat": 35.8075565,
+     "lng": 127.1030226,
+     "name": "효자5국민임대 B2블록 46B",
+     "unitType": "46B",
+     "group": null,
+     "area": 46.75,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=44111090",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 30,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021208&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+    },
+    {
+     "complex": "전북혁신 A10블럭",
+     "address": "전북특별자치도 완주군 이서면 갈산1로 12(전북혁신엘에이치아파트10단지)",
+     "lat": 35.8350028,
+     "lng": 127.0547002,
+     "name": "전북혁신 A10블럭 51",
+     "unitType": "51",
+     "group": null,
+     "area": 51.68,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=44117848",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 40,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021208&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+    },
+    {
+     "complex": "전북혁신A9블럭",
+     "address": "전북특별자치도 완주군 이서면 갈산1로 72 (전북혁신 9단지)",
+     "lat": 35.8365488,
+     "lng": 127.0534281,
+     "name": "전북혁신A9블럭 46",
+     "unitType": "46",
+     "group": null,
+     "area": 46.61,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=44117830",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 50,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021208&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+    },
+    {
+     "complex": "전주반월(2)지구 국민임대",
+     "address": "전북특별자치도 전주시 덕진구 혁신로 665(반월동)",
+     "lat": 35.8718782,
+     "lng": 127.0712437,
+     "name": "전주반월(2)지구 국민임대 37A",
+     "unitType": "37A",
+     "group": null,
+     "area": 37.01,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=31794027",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 60,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021208&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+    },
+    {
+     "complex": "완주황운(마을정비형)",
+     "address": "전북특별자치도 완주군 소양면 소양로 204-43",
+     "lat": 35.8541969,
+     "lng": 127.2303323,
+     "name": "완주황운(마을정비형) 33",
+     "unitType": "33",
+     "group": null,
+     "area": 33.5,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=57037281",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 20,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021208&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+    },
+    {
+     "complex": "완주황운(마을정비형)",
+     "address": "전북특별자치도 완주군 소양면 소양로 204-43",
+     "lat": 35.8541969,
+     "lng": 127.2303323,
+     "name": "완주황운(마을정비형) 46",
+     "unitType": "46",
+     "group": null,
+     "area": 46.19,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=57037282",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 20,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021208&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+    },
+    {
+     "complex": "완주봉동 국민임대주택",
+     "address": "전북특별자치도 완주군 봉동읍 봉동중앙로 53-18(봉동주공아파트)",
+     "lat": 35.9299926,
+     "lng": 127.1594645,
+     "name": "완주봉동 국민임대주택 46.90A",
+     "unitType": "46.90A",
+     "group": null,
+     "area": 46.9,
+     "floorplan": null,
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 21,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021208&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+    },
+    {
+     "complex": "완주봉동 국민임대주택",
+     "address": "전북특별자치도 완주군 봉동읍 봉동중앙로 53-18(봉동주공아파트)",
+     "lat": 35.9299926,
+     "lng": 127.1594645,
+     "name": "완주봉동 국민임대주택 39.72",
+     "unitType": "39.72",
+     "group": null,
+     "area": 39.72,
+     "floorplan": null,
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 26,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021208&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+    },
+    {
+     "complex": "완주봉동 국민임대주택",
+     "address": "전북특별자치도 완주군 봉동읍 봉동중앙로 53-18(봉동주공아파트)",
+     "lat": 35.9299926,
+     "lng": 127.1594645,
+     "name": "완주봉동 국민임대주택 46.90B",
+     "unitType": "46.90B",
+     "group": null,
+     "area": 46.9,
+     "floorplan": null,
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 15,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021208&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+    },
+    {
+     "complex": "완주삼례2 국민임대주택",
+     "address": "전북특별자치도 완주군 삼례읍 웃삼례길 39-6(삼례2주공아파트)",
+     "lat": 35.9193825,
+     "lng": 127.0832354,
+     "name": "완주삼례2 국민임대주택 36.6300",
+     "unitType": "36.6300",
+     "group": null,
+     "area": 36.63,
+     "floorplan": null,
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 30,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021208&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+    },
+    {
+     "complex": "완주삼례2 국민임대주택",
+     "address": "전북특별자치도 완주군 삼례읍 웃삼례길 39-6(삼례2주공아파트)",
+     "lat": 35.9193825,
+     "lng": 127.0832354,
+     "name": "완주삼례2 국민임대주택 4600",
+     "unitType": "4600",
+     "group": null,
+     "area": 46.22,
+     "floorplan": null,
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 70,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021208&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "(2026.09.15.)9월국민임대예비입주자모집공고문(전주,완주)_게시용.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69908321"
+    },
+    {
+     "title": "(2026.09.15.)9월국민임대예비입주자모집공고문(전주,완주)_게시용.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69908323"
+    },
+    {
+     "title": "(양식)개인정보수집이용및제3자제공동의서등.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69908327"
+    }
+   ],
+   "start": null,
+   "end": null,
+   "detailCheckedAt": "2026-12-11T19:55:04+09:00",
+   "sourceTextSha256": "310d18d79284373aeb62872b1ae613f7ae2424903222ac22add04858eb257655",
+   "reviewRequired": true,
+   "hash": "2585b1db00200e4bc92e18935de3cfc2473f82e783dd1a00dafd55ba03cf62d3",
+   "history": [
+    {
+     "at": "2026-12-11T19:55:31+09:00",
+     "hash": "2585b1db00200e4bc92e18935de3cfc2473f82e783dd1a00dafd55ba03cf62d3",
+     "title": "[정정공고]전주시, 완주군 국민임대주택 예비입주자 모집 공고('26.9.15.)",
+     "status": "접수마감"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021201",
+   "agency": "LH",
+   "type": "국민임대",
+   "region": "경기도",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021201&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+   "published": "2026-12-11",
+   "postingEnd": "2026-12-16",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "[정정공고]하남풍산3단지 국민임대 예비입주자 모집",
+    "published": "2026-12-11",
+    "postingEnd": "2026-12-16",
+    "status": "공고중",
+    "region": "경기도",
+    "type": "국민임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021201&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+   },
+   "status": "공고중",
+   "title": "[정정공고]하남풍산3단지 국민임대 예비입주자 모집",
+   "units": [
+    {
+     "complex": "하남풍산3 (A-3블럭) 국민임대주택",
+     "address": "경기도 하남시 덕풍동로 90(덕풍동,휴먼시아 새뜰마을)",
+     "lat": 37.5496639,
+     "lng": 127.2086735,
+     "name": "하남풍산3 (A-3블럭) 국민임대주택 39.48",
+     "unitType": "39.48",
+     "group": null,
+     "area": 39.48,
+     "floorplan": null,
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 20,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021201&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "첨부1.국민임대예비입주자모집공고문하남풍산3.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69896270"
+    },
+    {
+     "title": "첨부2.국민임대예비입주자모집공고문하남풍산3.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69896273"
+    }
+   ],
+   "start": "2026-12-15",
+   "end": "2026-12-16",
+   "documentResult": "2026-12-29",
+   "winnerDate": "2027-05-07",
+   "detailCheckedAt": "2026-12-11T19:55:08+09:00",
+   "sourceTextSha256": "eccb9fbfd5eb830ee72d892931d8dfd999c4a48abf08adb82b1ddee9eb27e29d",
+   "reviewRequired": true,
+   "hash": "d39679aa19f054172bde21038b6d05d16798632dba7fc0effc43a08bcb3480fc",
+   "history": [
+    {
+     "at": "2026-12-11T19:55:31+09:00",
+     "hash": "d39679aa19f054172bde21038b6d05d16798632dba7fc0effc43a08bcb3480fc",
+     "title": "[정정공고]하남풍산3단지 국민임대 예비입주자 모집",
      "status": "공고중"
     }
    ]
