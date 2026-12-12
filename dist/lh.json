@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T19:55:31+09:00",
+ "updatedAt": "2026-12-12T13:12:33+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -934,12 +934,12 @@
     "title": "[광주전남지역본부] 고령자 매입임대주택 예비입주자 모집",
     "published": "2026-11-26",
     "postingEnd": "2026-12-11",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "전국",
     "type": "매입임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021127&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "[광주전남지역본부] 고령자 매입임대주택 예비입주자 모집",
    "units": [],
    "attachments": [
@@ -974,10 +974,10 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-09T06:35:43+09:00",
-   "sourceTextSha256": "5f937225ace3c8576066f948b7ef1c7b6e31ac6af3e6838ddab491da01fb5c95",
+   "detailCheckedAt": "2026-12-12T13:12:05+09:00",
+   "sourceTextSha256": "e75d1940deee779db88fd6930d7f524a71165451011046d69ce512394a43e5f0",
    "reviewRequired": true,
-   "hash": "3eab539bfdaf006e8baacb80c645fc17983ffa07325a0c15d128b7a1def6536f",
+   "hash": "15c33539679fbb08f51322be3599b15df7e7c43736bb0d0469a243bbfe67fd78",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -1002,6 +1002,12 @@
      "hash": "3eab539bfdaf006e8baacb80c645fc17983ffa07325a0c15d128b7a1def6536f",
      "title": "[광주전남지역본부] 고령자 매입임대주택 예비입주자 모집",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-12T13:12:33+09:00",
+     "hash": "15c33539679fbb08f51322be3599b15df7e7c43736bb0d0469a243bbfe67fd78",
+     "title": "[광주전남지역본부] 고령자 매입임대주택 예비입주자 모집",
+     "status": "접수마감"
     }
    ]
   },
@@ -1103,12 +1109,12 @@
     "title": "[전남광주통합특별시] 일반 매입임대주택 예비입주자 모집 공고",
     "published": "2026-11-26",
     "postingEnd": "2026-12-11",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "전남광주통합특별시",
     "type": "매입임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021126&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "[전남광주통합특별시] 일반 매입임대주택 예비입주자 모집 공고",
    "units": [],
    "attachments": [
@@ -1163,10 +1169,10 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-09T06:35:47+09:00",
-   "sourceTextSha256": "495935d02af9ec4754656e752e29797f680e50a251aa97ab46056f72b38694ba",
+   "detailCheckedAt": "2026-12-12T13:12:08+09:00",
+   "sourceTextSha256": "02a26dd69a5348472a7708a911d5106aacc38f922c68aaf74b25be24da41ad99",
    "reviewRequired": true,
-   "hash": "173035649d0e7c2422aa04d9e4bcc5cc748f808a3846497202e8e2d79802e0be",
+   "hash": "e1bd1d90908aaecd7ec7fd4a1bd43b8c7215d9b1464f170f48c106b6319a0aea",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -1191,6 +1197,12 @@
      "hash": "173035649d0e7c2422aa04d9e4bcc5cc748f808a3846497202e8e2d79802e0be",
      "title": "[전남광주통합특별시] 일반 매입임대주택 예비입주자 모집 공고",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-12T13:12:33+09:00",
+     "hash": "e1bd1d90908aaecd7ec7fd4a1bd43b8c7215d9b1464f170f48c106b6319a0aea",
+     "title": "[전남광주통합특별시] 일반 매입임대주택 예비입주자 모집 공고",
+     "status": "접수마감"
     }
    ]
   },
@@ -4107,8 +4119,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-11T19:55:01+09:00",
-   "sourceTextSha256": "a138e9b9c4112b17f5f55f92eb323396e6979cc8649d4c2fd707b223dabebc8a",
+   "detailCheckedAt": "2026-12-12T13:12:02+09:00",
+   "sourceTextSha256": "f29da11c9c87c677c0f3b548212c27d14a82f1b269c72ecc7a7518c13dc601f5",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -5032,8 +5044,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-11T19:54:57+09:00",
-   "sourceTextSha256": "35fa84e2cdd47f6bbb1965eddba6bb426177c93b3ad46936210ddfde8737983d",
+   "detailCheckedAt": "2026-12-12T13:11:58+09:00",
+   "sourceTextSha256": "c0012ca6bd38907b8d85fd139c506633f15d5461a1601a200b48dabbcd054662",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -15399,8 +15411,8 @@
    "documentResult": "2026-12-07",
    "winnerDate": "2027-03-11",
    "supersededBy": "2015122300021031",
-   "detailCheckedAt": "2026-12-09T05:33:17+09:00",
-   "sourceTextSha256": "b7401444f74758757d95545874385dd2fb797d9d0e1ffdcde62b06d617568138",
+   "detailCheckedAt": "2026-12-12T13:12:15+09:00",
+   "sourceTextSha256": "1702c2c37c639dde1517167315b6803542eb5b2d6722c0df939f4b0a883e5033",
    "reviewRequired": true,
    "hash": "cdc6a9103dbb7809083552eb1ac2bc7bf41073a574d5cbf2aff5d0299044d594",
    "history": [
@@ -16584,8 +16596,8 @@
    "end": "2026-11-20",
    "documentResult": "2026-12-03",
    "winnerDate": "2027-04-09",
-   "detailCheckedAt": "2026-12-09T05:33:14+09:00",
-   "sourceTextSha256": "f89563244a420672edf510dc55ddfb0a7c03b65cb8b3b90da7e564ea21b4303b",
+   "detailCheckedAt": "2026-12-12T13:12:11+09:00",
+   "sourceTextSha256": "a6c3d36645fc86a4d1414fa2165aabda0d2fa78cf0ab60660774c661d17ed1e9",
    "reviewRequired": true,
    "hash": "bd9e125a58c1f8774f7e06a389e6450dd7268402952080a85d160b27ca2ebdac",
    "history": [
@@ -17457,8 +17469,8 @@
    "start": "2026-08-10",
    "end": "2026-08-21",
    "winnerDate": "2026-10-30",
-   "detailCheckedAt": "2026-12-09T05:33:20+09:00",
-   "sourceTextSha256": "1cfd1b41b60777fa601bfe2c12343ef4c217f0537a7f292962254fc6f538e08e",
+   "detailCheckedAt": "2026-12-12T13:12:18+09:00",
+   "sourceTextSha256": "09da960ee0cc48b9d9f6d2d0b777b25fbf3000473e4bc3947ed89d58b0c0b27c",
    "reviewRequired": true,
    "hash": "0e52383a9a0226845e52ecc900a71a14564c1bebc2a7cd978bf244cc3d55c143",
    "history": [
@@ -17598,8 +17610,8 @@
    "start": "2026-11-09",
    "end": "2026-11-13",
    "winnerDate": "2027-05-21",
-   "detailCheckedAt": "2026-12-09T06:35:23+09:00",
-   "sourceTextSha256": "8a65e8870dde90c555d2aab02c737fc5f60dfb1a66d0d85665d43cbd35cca54a",
+   "detailCheckedAt": "2026-12-12T13:12:27+09:00",
+   "sourceTextSha256": "b78a6678c0f5ff475f43b83e3a15e220e509d8080e33563f637b16489d704dcd",
    "reviewRequired": true,
    "hash": "ede5a9f171d9fd3d33578e65d11201923379431c4ada92698c9f10a6f9af1144",
    "history": [
@@ -17681,8 +17693,8 @@
    "start": "2026-11-09",
    "end": "2026-11-13",
    "winnerDate": "2027-05-21",
-   "detailCheckedAt": "2026-12-09T06:35:20+09:00",
-   "sourceTextSha256": "d62f36df6997ba937143a2d5a311316caf7791c3d65b71aa2112989bb8cd875a",
+   "detailCheckedAt": "2026-12-12T13:12:24+09:00",
+   "sourceTextSha256": "e0b1123b47ca598dfe478c9f9625a925b561d4bb888604fc840541c9e179cd48",
    "reviewRequired": true,
    "hash": "ea6823b734023efe94049852e3c8350569e6d70c48e1e4055d8ff4e9e1ba4f41",
    "history": [
@@ -17781,8 +17793,8 @@
    "start": "2026-11-09",
    "end": "2026-11-13",
    "winnerDate": "2027-05-21",
-   "detailCheckedAt": "2026-12-09T06:35:26+09:00",
-   "sourceTextSha256": "0b2cc85f5c7929a3b44fe4b46607e43d5b2d8e9cde727505b6ce8a6c46faf185",
+   "detailCheckedAt": "2026-12-12T13:12:30+09:00",
+   "sourceTextSha256": "16b139c11c6cffb6a26353708268e95c8ddb50df719255eae6fd46cdcda3ecff",
    "reviewRequired": true,
    "hash": "79c00598a26306995f49d27ef7461cba67ef329ad9fca7f1278171032ad258ac",
    "history": [
@@ -17864,8 +17876,8 @@
    "start": "2026-11-09",
    "end": "2026-11-13",
    "winnerDate": "2027-05-21",
-   "detailCheckedAt": "2026-12-09T06:35:17+09:00",
-   "sourceTextSha256": "e34d33705dede6630b48308d54f8f6a24e65af31e105abb9647ecc9d99d4dbb4",
+   "detailCheckedAt": "2026-12-12T13:12:21+09:00",
+   "sourceTextSha256": "a51a19fbaea5fade291d0755d788ec8f8a590272c8416b1ca4a6945a4841ae95",
    "reviewRequired": true,
    "hash": "0edf810792b40bf784b2967e7e1dbc56bf46ec9b55fa2f18bf4ac5b5fa3ac5ab",
    "history": [
@@ -17964,8 +17976,8 @@
    "start": "2026-11-09",
    "end": "2026-11-13",
    "winnerDate": "2027-05-21",
-   "detailCheckedAt": "2026-12-09T06:35:30+09:00",
-   "sourceTextSha256": "58effe64dc0f049da641a3d0da6782562feb5b5034a6bded4755eed76afce8fc",
+   "detailCheckedAt": "2026-12-12T13:12:33+09:00",
+   "sourceTextSha256": "fb3937c6c6e4fd4d7bdc138a93d456308a88346e6e54f6104a3935e6073c32a9",
    "reviewRequired": true,
    "hash": "12b029829e994fa48e9b2ed7b6db0718099622ec6191479015133478ecfec3cc",
    "history": [
