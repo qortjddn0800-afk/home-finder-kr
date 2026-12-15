@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T23:11:03+09:00",
+  "updatedAt": "2026-12-15T20:29:23+09:00",
   "verifiedAt": "2026-11-30T11:57:48+09:00",
   "notices": [
     {
@@ -1141,7 +1141,15 @@
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=855&atchFileSn=1798539&atchFileDtlSn=1&mode=1&v=20261125144101"
         },
         {
+          "title": "",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=855&atchFileSn=1798539&atchFileDtlSn=1&mode=1&v=20261125144101"
+        },
+        {
           "title": "붙임1. (26.11.27.)청년매입임대 입주자 모집공고문_최종.pdf (328488 Byte)",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=855&atchFileSn=1798539&atchFileDtlSn=2&mode=1&v=20261125144101"
+        },
+        {
+          "title": "",
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=855&atchFileSn=1798539&atchFileDtlSn=2&mode=1&v=20261125144101"
         },
         {
@@ -1149,19 +1157,31 @@
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=855&atchFileSn=1798539&atchFileDtlSn=3&mode=1&v=20261125144101"
         },
         {
+          "title": "",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=855&atchFileSn=1798539&atchFileDtlSn=3&mode=1&v=20261125144101"
+        },
+        {
           "title": "붙임3. 26년_청년매입임대_QnA.hwp (68096 Byte)",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=855&atchFileSn=1798539&atchFileDtlSn=4&mode=1&v=20261125144102"
+        },
+        {
+          "title": "",
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=855&atchFileSn=1798539&atchFileDtlSn=4&mode=1&v=20261125144102"
         },
         {
           "title": "붙임4. 26년 2차 청년매입임대 입주자 모집 포스터_최종.pdf (158495 Byte)",
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=855&atchFileSn=1798539&atchFileDtlSn=5&mode=1&v=20261125144102"
+        },
+        {
+          "title": "",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=855&atchFileSn=1798539&atchFileDtlSn=5&mode=1&v=20261125144102"
         }
       ],
       "type": "매입임대",
-      "sourceHash": "c4c62352077325d153a85b161936af12378d71da8e714d06fd242a5f1e47abdd",
-      "digest": "3aec867f624c393ce0d7371c9e46380d572a87aa289c878844fab5bc13f9dc69",
-      "lastSeenAt": "2026-12-14T23:10:52+09:00",
-      "version": 4,
+      "sourceHash": "9addb8d39f789eea34855d0a61760b5e4886d8dbea2d68d2b384e01040880c67",
+      "digest": "7d46336ccfcb470c083f332568b38c64fae59fe759a56900d2e32067f49cf38d",
+      "lastSeenAt": "2026-12-15T20:29:14+09:00",
+      "version": 5,
       "history": [
         {
           "at": "2026-12-09T09:46:35+09:00",
@@ -1180,6 +1200,12 @@
           "digest": "5b69dc23687b3b5b2a8412a687bd11bc5216566a7c95c0f109835ab8a8a400a6",
           "title": "26년 2차 청년 매입임대주택 예비입주자 모집공고",
           "status": "접수중"
+        },
+        {
+          "at": "2026-12-14T23:10:52+09:00",
+          "digest": "3aec867f624c393ce0d7371c9e46380d572a87aa289c878844fab5bc13f9dc69",
+          "title": "26년 2차 청년 매입임대주택 예비입주자 모집공고",
+          "status": "접수마감"
         }
       ]
     },
@@ -1876,7 +1902,7 @@
       "type": "행복주택",
       "sourceHash": "19ce7ecffaf05fc8fa18186ffa06717d44b0463bab67aac4aea82958dca261e8",
       "digest": "188d9e3443837bc4f60c92a1cb5450096afc92366b413e3da55aadcfc3a0da83",
-      "lastSeenAt": "2026-12-14T23:10:52+09:00",
+      "lastSeenAt": "2026-12-15T20:29:14+09:00",
       "version": 4,
       "history": [
         {
@@ -2008,7 +2034,7 @@
       "type": "국민임대",
       "sourceHash": "8aab81441643ece4c52b5c2be45a35ccc5d0e9fb9239d1db7ed9507e331da01b",
       "digest": "82a19ddb524fd58114b43e9b9d09d4560472b6578bdb77bbffc4ff669ed245b5",
-      "lastSeenAt": "2026-12-14T23:10:52+09:00",
+      "lastSeenAt": "2026-12-15T20:29:14+09:00",
       "version": 2,
       "history": [
         {
@@ -2088,7 +2114,7 @@
       "type": "국민임대",
       "sourceHash": "972f3436e212efd0bdeaf7169881e0145828a5ebb48b58d19bbf71de86e4141c",
       "digest": "99eca193535aa512bcb7b424fb691b1ce68663fa8c401215136f5456d22ed1b2",
-      "lastSeenAt": "2026-12-14T23:10:52+09:00",
+      "lastSeenAt": "2026-12-15T20:29:14+09:00",
       "version": 2,
       "history": [
         {
@@ -2176,7 +2202,7 @@
       "type": "장기전세",
       "sourceHash": "128adb3d469e6ea47de7f52088f05b2665103e88c853014a2157f399917ee39a",
       "digest": "02a3d895601aaf623acc107f38a0247b35b96ac165af64e3d3f9cfa27904dcf6",
-      "lastSeenAt": "2026-12-14T23:10:52+09:00",
+      "lastSeenAt": "2026-12-15T20:29:14+09:00",
       "version": 2,
       "history": [
         {
@@ -4480,25 +4506,43 @@
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=852&atchFileSn=1793498&atchFileDtlSn=2&mode=1&v=20261113163252"
         },
         {
+          "title": "",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=852&atchFileSn=1793498&atchFileDtlSn=2&mode=1&v=20261113163252"
+        },
+        {
           "title": "붙임. 경기도형 청년창업특화주택 입주자 모집 공고문(2026.11.12. 공고).hwp (10190848 Byte)",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=852&atchFileSn=1793498&atchFileDtlSn=3&mode=1&v=20261113163311"
+        },
+        {
+          "title": "",
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=852&atchFileSn=1793498&atchFileDtlSn=3&mode=1&v=20261113163311"
         },
         {
           "title": "붙임. 경기도형 청년창업특화주택 입주자 추가 모집 공고문(2026.11.12. 공고).pdf (9261492 Byte)",
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=852&atchFileSn=1793498&atchFileDtlSn=4&mode=1&v=20261113163312"
+        },
+        {
+          "title": "",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=852&atchFileSn=1793498&atchFileDtlSn=4&mode=1&v=20261113163312"
         }
       ],
       "type": "매입임대",
-      "sourceHash": "e1525413b3a16badd4fb80be528bfccaacd96f9f8fe28f1c1babd57de6b6a6a3",
-      "digest": "0ebdae35fdc322ab49e4e3b4613b866ce66315d0028f944201b5314f4b4e48be",
-      "lastSeenAt": "2026-12-14T23:10:52+09:00",
-      "version": 2,
+      "sourceHash": "168d49d17d24b1a409a8dcd860b49bf16010952f03e1ed796ffeda92cb084722",
+      "digest": "377146fc96b7a913718a7870f0d976bd8aabc30d59b3338deadb7d4dd0e326bc",
+      "lastSeenAt": "2026-12-15T20:29:14+09:00",
+      "version": 3,
       "history": [
         {
           "at": "2026-11-30T11:52:40+09:00",
           "digest": "bc0918f4db5622e9f7fbba20f0987bf74bf2615d3d8eb5711e94e37cadb474f9",
           "title": "'26년 경기도형 창업특화주택 입주자 추가 모집 공고(운영기관 : 나눔과미래)",
           "status": "-"
+        },
+        {
+          "at": "2026-12-14T23:10:52+09:00",
+          "digest": "0ebdae35fdc322ab49e4e3b4613b866ce66315d0028f944201b5314f4b4e48be",
+          "title": "'26년 경기도형 창업특화주택 입주자 추가 모집 공고(운영기관 : 나눔과미래)",
+          "status": "확인 필요"
         }
       ]
     },
@@ -4519,21 +4563,35 @@
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=823&atchFileSn=1777614&atchFileDtlSn=1&mode=1&v=20261006171515"
         },
         {
+          "title": "",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=823&atchFileSn=1777614&atchFileDtlSn=1&mode=1&v=20261006171515"
+        },
+        {
           "title": "붙임. 경기도형 창업특화주택 입주자 모집 공고문.hwp (10507264 Byte)",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=823&atchFileSn=1777614&atchFileDtlSn=2&mode=1&v=20261006171516"
+        },
+        {
+          "title": "",
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=823&atchFileSn=1777614&atchFileDtlSn=2&mode=1&v=20261006171516"
         }
       ],
       "type": "매입임대",
-      "sourceHash": "1c976d4d3beb1a4afc6c0ad847984653029a73a7be7248f6436e40a29d59d987",
-      "digest": "02472682b95f4d5a6617ac980fb650b915653366277296c16c6ebc3892154435",
-      "lastSeenAt": "2026-12-14T23:10:52+09:00",
-      "version": 2,
+      "sourceHash": "9b667b18853aea58a9d85cc4e66c9d12a6aa4f4957f30190788c2905cd9085c9",
+      "digest": "168bc5e4a91d3f1ec0fb96b50482c3702612fe7d044dd81ce7f8d2c9a84f8d22",
+      "lastSeenAt": "2026-12-15T20:29:14+09:00",
+      "version": 3,
       "history": [
         {
           "at": "2026-11-30T11:52:40+09:00",
           "digest": "a2f9328308ffa267ea85c85d13cc68a992449cd1199aad85304b3bd31d2045cd",
           "title": "'26년 경기도형 창업특화주택 입주자 모집 공고(운영기관 : 나눔과미래)",
           "status": "-"
+        },
+        {
+          "at": "2026-12-14T23:10:52+09:00",
+          "digest": "02472682b95f4d5a6617ac980fb650b915653366277296c16c6ebc3892154435",
+          "title": "'26년 경기도형 창업특화주택 입주자 모집 공고(운영기관 : 나눔과미래)",
+          "status": "확인 필요"
         }
       ]
     },
@@ -4552,19 +4610,29 @@
         {
           "title": "2026.08.21 2026년 GH Care Hub 특화형 매입임대주택(의왕) 입주자 모집 공고문.pdf (1290858 Byte)",
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=812&atchFileSn=1723386&atchFileDtlSn=1&mode=1&v=20260821094455"
+        },
+        {
+          "title": "",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=812&atchFileSn=1723386&atchFileDtlSn=1&mode=1&v=20260821094455"
         }
       ],
       "type": "매입임대",
-      "sourceHash": "ca5508902fc80dc926505dba4a72f56fd2c531e9b744cb326bed8502752dff82",
-      "digest": "f4b3cd9241f3cd2f3569fe70d172817dd37f854be2ed5d7297522a4f542b4d7a",
-      "lastSeenAt": "2026-12-14T23:10:52+09:00",
-      "version": 2,
+      "sourceHash": "0f6d7e787fa88082baaba5492a4441f4fe1a22f06cd2621f787196cb0c25784c",
+      "digest": "e7ff6f4b52ee6347d18fcb7617c4598763cb410b522314c4b5f998e253894b14",
+      "lastSeenAt": "2026-12-15T20:29:14+09:00",
+      "version": 3,
       "history": [
         {
           "at": "2026-11-30T11:52:40+09:00",
           "digest": "94d518d8c63dda94c469cc97cff4caef1f302cd8bfe06501343cbf80c2ebb21c",
           "title": "[추가모집] 26년 GH 특화형 매입임대주택 입주자 추가 모집 공고(운영기관 : 한지붕협동조합)",
           "status": "-"
+        },
+        {
+          "at": "2026-12-14T23:10:52+09:00",
+          "digest": "f4b3cd9241f3cd2f3569fe70d172817dd37f854be2ed5d7297522a4f542b4d7a",
+          "title": "[추가모집] 26년 GH 특화형 매입임대주택 입주자 추가 모집 공고(운영기관 : 한지붕협동조합)",
+          "status": "확인 필요"
         }
       ]
     },
@@ -4583,19 +4651,29 @@
         {
           "title": "2026.07.07 2026년 GH Care Hub 특화형 매입임대주택(의왕 신혼부부형) 입주자 모집 공고문.pdf (1775583 Byte)",
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=803&atchFileSn=1607097&atchFileDtlSn=1&mode=1&v=20260707170543"
+        },
+        {
+          "title": "",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=803&atchFileSn=1607097&atchFileDtlSn=1&mode=1&v=20260707170543"
         }
       ],
       "type": "매입임대",
-      "sourceHash": "6b279c4a147bfc6736d05a1e1e6a17e5ecb5353b8d162c611975d3eae604878f",
-      "digest": "c7c8d21b7aae1b94b442b11c659fa6cf169e90a1b56b2fab33787978410e468a",
-      "lastSeenAt": "2026-12-14T23:10:52+09:00",
-      "version": 2,
+      "sourceHash": "7cbb6236d6d08a686e94fcd36ad79ce651cca6fda8c79a7d82ac4922768e2138",
+      "digest": "5206dba1c475beb22c3638aeb8c1725d101612dac970d1a3adde3f59146adcb8",
+      "lastSeenAt": "2026-12-15T20:29:14+09:00",
+      "version": 3,
       "history": [
         {
           "at": "2026-11-30T11:52:40+09:00",
           "digest": "0b8e5e59b5a953777951f08d2a520b8b27088eec91a75eae7deddc4592e1e375",
           "title": "[추가모집] 26년 GH 특화형 매입임대주택 입주자 추가 모집 공고(운영기관 : 한지붕협동조합)",
           "status": "-"
+        },
+        {
+          "at": "2026-12-14T23:10:52+09:00",
+          "digest": "c7c8d21b7aae1b94b442b11c659fa6cf169e90a1b56b2fab33787978410e468a",
+          "title": "[추가모집] 26년 GH 특화형 매입임대주택 입주자 추가 모집 공고(운영기관 : 한지붕협동조합)",
+          "status": "확인 필요"
         }
       ]
     },
@@ -4616,7 +4694,15 @@
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=795&atchFileSn=1596415&atchFileDtlSn=36&mode=1&v=20260617142130"
         },
         {
+          "title": "",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=795&atchFileSn=1596415&atchFileDtlSn=36&mode=1&v=20260617142130"
+        },
+        {
           "title": "2. 26년 매입임대주택 입주자 모집(자격완화) 포스터(260615).pdf (513955 Byte)",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=795&atchFileSn=1596415&atchFileDtlSn=37&mode=1&v=20260615141559"
+        },
+        {
+          "title": "",
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=795&atchFileSn=1596415&atchFileDtlSn=37&mode=1&v=20260615141559"
         },
         {
@@ -4624,20 +4710,39 @@
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=795&atchFileSn=1596415&atchFileDtlSn=38&mode=1&v=20260615141559"
         },
         {
+          "title": "",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=795&atchFileSn=1596415&atchFileDtlSn=38&mode=1&v=20260615141559"
+        },
+        {
           "title": "4.주택개방 담당자 연락처(260615).pdf (72215 Byte)",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=795&atchFileSn=1596415&atchFileDtlSn=39&mode=1&v=20260615141559"
+        },
+        {
+          "title": "",
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=795&atchFileSn=1596415&atchFileDtlSn=39&mode=1&v=20260615141559"
         },
         {
           "title": "5. 26년 매입임대주택 입주자 모집(자격완화) 인터넷 청약 신청 접수 방법.pdf (2057731 Byte)",
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=795&atchFileSn=1596415&atchFileDtlSn=40&mode=1&v=20260615141559"
+        },
+        {
+          "title": "",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=795&atchFileSn=1596415&atchFileDtlSn=40&mode=1&v=20260615141559"
         }
       ],
       "type": "매입임대",
-      "sourceHash": "5144a2dacd0547b23099ba463e95b67b3ca9459ab512fd20ed8ee4b26961166e",
-      "digest": "8be71e07d433c692fe557b3f4f2206841c7789f372ccbd4cb366f67466ab55e8",
-      "lastSeenAt": "2026-12-14T23:10:52+09:00",
-      "version": 1,
-      "history": []
+      "sourceHash": "b3debd73452d20cdced7eed8173474803e1b068793767e3db24b4afb02ad4d0c",
+      "digest": "159024d625fcc88e324c8199fb092c6479daffb7c75baf7ffdcec897c97d6f5a",
+      "lastSeenAt": "2026-12-15T20:29:14+09:00",
+      "version": 2,
+      "history": [
+        {
+          "at": "2026-12-14T23:10:52+09:00",
+          "digest": "8be71e07d433c692fe557b3f4f2206841c7789f372ccbd4cb366f67466ab55e8",
+          "title": "26년 매입임대주택 입주자 모집공고(자격완화)",
+          "status": "접수마감"
+        }
+      ]
     },
     {
       "id": "gh-792",
@@ -4656,7 +4761,15 @@
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=792&atchFileSn=1584336&atchFileDtlSn=13&mode=1&v=20260519101943"
         },
         {
+          "title": "",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=792&atchFileSn=1584336&atchFileDtlSn=13&mode=1&v=20260519101943"
+        },
+        {
           "title": "2026년 GH Care Hub 특화형 매입임대주택(일반) 부천. 김포 입주자 모집 공고문_수정게시.hwp (20389888 Byte)",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=792&atchFileSn=1584336&atchFileDtlSn=14&mode=1&v=20260519101945"
+        },
+        {
+          "title": "",
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=792&atchFileSn=1584336&atchFileDtlSn=14&mode=1&v=20260519101945"
         },
         {
@@ -4664,21 +4777,35 @@
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=792&atchFileSn=1584336&atchFileDtlSn=15&mode=1&v=20260519101945"
         },
         {
+          "title": "",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=792&atchFileSn=1584336&atchFileDtlSn=15&mode=1&v=20260519101945"
+        },
+        {
           "title": "2026년 GH Care Hub 특화형 매입임대주택(의왕 신혼부부형) 입주자 모집 공고문_수정게시.hwp (11433472 Byte)",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=792&atchFileSn=1584336&atchFileDtlSn=16&mode=1&v=20260519101946"
+        },
+        {
+          "title": "",
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=792&atchFileSn=1584336&atchFileDtlSn=16&mode=1&v=20260519101946"
         }
       ],
       "type": "매입임대",
-      "sourceHash": "3b728372095a4abe67e696680dd71dc1ee15942d0cc5c790e809ba84133f5e7b",
-      "digest": "aae5835f2ef9a9439cfb716f5d41b01759edeb5c3cd9e14af01186c230e8f2bb",
-      "lastSeenAt": "2026-12-14T23:10:52+09:00",
-      "version": 2,
+      "sourceHash": "501a7026c97a365752b9bf509196b13b3316cc5d751cd30104cec48974b0ad0a",
+      "digest": "b01119b722853eae4345b40eb8cbc4a06bae855e9d4124b103ddd1e9445cc0f5",
+      "lastSeenAt": "2026-12-15T20:29:14+09:00",
+      "version": 3,
       "history": [
         {
           "at": "2026-11-30T11:52:40+09:00",
           "digest": "bf60f1215df61c310c92e8c78bcb57ffa16ee0745971eaaf0cad878c6254d785",
           "title": "26년 GH 특화형 매입임대주택 입주자 모집 공고(운영기관 : 한지붕협동조합)",
           "status": "-"
+        },
+        {
+          "at": "2026-12-14T23:10:52+09:00",
+          "digest": "aae5835f2ef9a9439cfb716f5d41b01759edeb5c3cd9e14af01186c230e8f2bb",
+          "title": "26년 GH 특화형 매입임대주택 입주자 모집 공고(운영기관 : 한지붕협동조합)",
+          "status": "확인 필요"
         }
       ]
     },
@@ -4699,7 +4826,15 @@
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=787&atchFileSn=1571175&atchFileDtlSn=6&mode=1&v=20260415111556"
         },
         {
+          "title": "",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=787&atchFileSn=1571175&atchFileDtlSn=6&mode=1&v=20260415111556"
+        },
+        {
           "title": "붙임1. 청년매입임대 입주자 모집공고문_게시용_최종.pdf (330371 Byte)",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=787&atchFileSn=1571175&atchFileDtlSn=7&mode=1&v=20260415111556"
+        },
+        {
+          "title": "",
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=787&atchFileSn=1571175&atchFileDtlSn=7&mode=1&v=20260415111556"
         },
         {
@@ -4707,20 +4842,39 @@
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=787&atchFileSn=1571175&atchFileDtlSn=8&mode=1&v=20260415111556"
         },
         {
+          "title": "",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=787&atchFileSn=1571175&atchFileDtlSn=8&mode=1&v=20260415111556"
+        },
+        {
           "title": "붙임3. 26년_청년매입임대_QnA.hwp (68096 Byte)",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=787&atchFileSn=1571175&atchFileDtlSn=9&mode=1&v=20260415111556"
+        },
+        {
+          "title": "",
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=787&atchFileSn=1571175&atchFileDtlSn=9&mode=1&v=20260415111556"
         },
         {
           "title": "붙임4. 청년매입임대 입주자 모집 포스터_최종게시.pdf (305513 Byte)",
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=787&atchFileSn=1571175&atchFileDtlSn=10&mode=1&v=20260415144145"
+        },
+        {
+          "title": "",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=787&atchFileSn=1571175&atchFileDtlSn=10&mode=1&v=20260415144145"
         }
       ],
       "type": "매입임대",
-      "sourceHash": "537f582d78cff2bfe90c0929b19fbd53fe8f3fc90c67f7117e17224b7c2c84b5",
-      "digest": "514efd4ad14877abc2422325a313ef08b8f617c7bf9dde201bff858995ce5c07",
-      "lastSeenAt": "2026-12-14T23:10:52+09:00",
-      "version": 1,
-      "history": []
+      "sourceHash": "5d685b291c29f0a941d2a4fd0e6ac1d9457c3f89d1c770471a6e94eed1f78f3a",
+      "digest": "b97b86168e1ec569f29aa567c1713d1c270f72b61bb32f9362586bf30cd0bc0d",
+      "lastSeenAt": "2026-12-15T20:29:14+09:00",
+      "version": 2,
+      "history": [
+        {
+          "at": "2026-12-14T23:10:52+09:00",
+          "digest": "514efd4ad14877abc2422325a313ef08b8f617c7bf9dde201bff858995ce5c07",
+          "title": "26년 1차 청년 매입임대주택 예비입주자 모집공고",
+          "status": "접수마감"
+        }
+      ]
     },
     {
       "id": "gh-770",
@@ -4739,7 +4893,15 @@
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=770&atchFileSn=1541110&atchFileDtlSn=6&mode=1&v=20251211111200"
         },
         {
+          "title": "",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=770&atchFileSn=1541110&atchFileDtlSn=6&mode=1&v=20251211111200"
+        },
+        {
           "title": "붙임1. (25.11.28.)청년매입임대 입주자 모집공고문_정정게시용.pdf (302130 Byte)",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=770&atchFileSn=1541110&atchFileDtlSn=7&mode=1&v=20251211111200"
+        },
+        {
+          "title": "",
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=770&atchFileSn=1541110&atchFileDtlSn=7&mode=1&v=20251211111200"
         },
         {
@@ -4747,20 +4909,39 @@
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=770&atchFileSn=1541110&atchFileDtlSn=8&mode=1&v=20251211111200"
         },
         {
+          "title": "",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=770&atchFileSn=1541110&atchFileDtlSn=8&mode=1&v=20251211111200"
+        },
+        {
           "title": "붙임3. 25년_청년매입임대_QnA.hwp (68096 Byte)",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=770&atchFileSn=1541110&atchFileDtlSn=9&mode=1&v=20251211111200"
+        },
+        {
+          "title": "",
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=770&atchFileSn=1541110&atchFileDtlSn=9&mode=1&v=20251211111200"
         },
         {
           "title": "붙임4. 모집공고 포스터_청년_25년2차.pdf (306854 Byte)",
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=770&atchFileSn=1541110&atchFileDtlSn=10&mode=1&v=20251211111201"
+        },
+        {
+          "title": "",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=770&atchFileSn=1541110&atchFileDtlSn=10&mode=1&v=20251211111201"
         }
       ],
       "type": "매입임대",
-      "sourceHash": "1578650924b7bc7139bfdcba81d84813df76c9ad5112038f731c3aa16421f7b1",
-      "digest": "e9bddd29205daad046afd9e824db5996206623627fb59ae6b1265ea82c933264",
-      "lastSeenAt": "2026-12-14T23:10:52+09:00",
-      "version": 1,
-      "history": []
+      "sourceHash": "7d1f47c18427700d57c401c0bb403ce263daf307501b272635d5081ba3c4aff7",
+      "digest": "7ebd3cf3972ac1de1b9a10f70a706c6807a89462241d1d72cffd22d304fd617d",
+      "lastSeenAt": "2026-12-15T20:29:14+09:00",
+      "version": 2,
+      "history": [
+        {
+          "at": "2026-12-14T23:10:52+09:00",
+          "digest": "e9bddd29205daad046afd9e824db5996206623627fb59ae6b1265ea82c933264",
+          "title": "[정정공고] 25년 2차 청년매입임대주택 예비입주자 모집공고",
+          "status": "접수마감"
+        }
+      ]
     },
     {
       "id": "gh-706",
@@ -4779,7 +4960,15 @@
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=706&atchFileSn=1362026&atchFileDtlSn=18&mode=1&v=20250327194231"
         },
         {
+          "title": "",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=706&atchFileSn=1362026&atchFileDtlSn=18&mode=1&v=20250327194231"
+        },
+        {
           "title": "붙임1. (25.03.28.)청년매입임대 입주자 모집공고문_게시용.pdf (301881 Byte)",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=706&atchFileSn=1362026&atchFileDtlSn=19&mode=1&v=20250327194231"
+        },
+        {
+          "title": "",
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=706&atchFileSn=1362026&atchFileDtlSn=19&mode=1&v=20250327194231"
         },
         {
@@ -4787,20 +4976,39 @@
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=706&atchFileSn=1362026&atchFileDtlSn=20&mode=1&v=20250327194231"
         },
         {
+          "title": "",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=706&atchFileSn=1362026&atchFileDtlSn=20&mode=1&v=20250327194231"
+        },
+        {
           "title": "붙임3. 25년_청년매입임대_QnA.hwp (74752 Byte)",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=706&atchFileSn=1362026&atchFileDtlSn=21&mode=1&v=20250327194231"
+        },
+        {
+          "title": "",
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=706&atchFileSn=1362026&atchFileDtlSn=21&mode=1&v=20250327194231"
         },
         {
           "title": "붙임4. 경기주택도시공사 청년매입임대 관리현황.pdf (449457 Byte)",
           "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=706&atchFileSn=1362026&atchFileDtlSn=22&mode=1&v=20250327202328"
+        },
+        {
+          "title": "",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=706&atchFileSn=1362026&atchFileDtlSn=22&mode=1&v=20250327202328"
         }
       ],
       "type": "매입임대",
-      "sourceHash": "e90e07d1b73ea51d612ddaa638cc0ef180fc648dae5a2f722c311d4af9c61388",
-      "digest": "65e30bc65d7a474343805edcb6f0ffe6902ec7a01cf53950956ac11a2122e478",
-      "lastSeenAt": "2026-12-14T23:10:52+09:00",
-      "version": 1,
-      "history": []
+      "sourceHash": "67b707fd8f1078f4dd8ef3f2137c1546ac808032f2365ad8897746b63f2d89da",
+      "digest": "639d2357f9b728821ed8ec495f1256c905d76c9543dec5cc453ce478437af7b3",
+      "lastSeenAt": "2026-12-15T20:29:14+09:00",
+      "version": 2,
+      "history": [
+        {
+          "at": "2026-12-14T23:10:52+09:00",
+          "digest": "65e30bc65d7a474343805edcb6f0ffe6902ec7a01cf53950956ac11a2122e478",
+          "title": "25년 1차 청년매입임대주택 예비입주자 모집공고",
+          "status": "접수마감"
+        }
+      ]
     },
     {
       "id": "sh-313843",
@@ -4818,7 +5026,7 @@
       "winnerDate": "2027-03-18",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "aff7b3f523f90584823ef509041218a647a8e2783868df3f0e4d3b297da2a318",
-      "lastSeenAt": "2026-12-14T23:10:53+09:00",
+      "lastSeenAt": "2026-12-15T20:29:16+09:00",
       "version": 2,
       "history": [
         {
@@ -4845,7 +5053,7 @@
       "winnerDate": "2027-03-25",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "c7afb0cfee6240e11ad5a9f6be26db4595a42bf42824e79c1f301a4cd055c640",
-      "lastSeenAt": "2026-12-14T23:10:53+09:00",
+      "lastSeenAt": "2026-12-15T20:29:16+09:00",
       "version": 2,
       "history": [
         {
@@ -4980,7 +5188,7 @@
       "winnerDate": "2027-01-26",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "737117321aa75b6fb448e12a67897419f6db95db12828ab93755dbdfe621ddde",
-      "lastSeenAt": "2026-12-14T23:10:53+09:00",
+      "lastSeenAt": "2026-12-15T20:29:16+09:00",
       "version": 2,
       "history": [
         {
@@ -5007,7 +5215,7 @@
       "winnerDate": null,
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "a720b893d9985501f0e90093ec7c6d2a90ef206e2eefce4acddab068ef129790",
-      "lastSeenAt": "2026-12-14T23:10:53+09:00",
+      "lastSeenAt": "2026-12-15T20:29:16+09:00",
       "version": 2,
       "history": [
         {
@@ -5034,7 +5242,7 @@
       "winnerDate": "2027-01-27",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "7f7759cb830f0b171fe48abc9681fe993634ab39e7175c2b3560ef61f35dedf8",
-      "lastSeenAt": "2026-12-14T23:10:53+09:00",
+      "lastSeenAt": "2026-12-15T20:29:16+09:00",
       "version": 2,
       "history": [
         {
@@ -5097,7 +5305,7 @@
       "totalSupply": 900,
       "supplySource": "https://www.khug.or.kr/hug/homepage_file_upload/jeonse_notice_260930.pdf#page=2",
       "digest": "bbfbccd4e2204d7a47ad3b3abdab461ce3067015a29bf7b8d3daf4689675ffa8",
-      "lastSeenAt": "2026-12-14T23:11:03+09:00",
+      "lastSeenAt": "2026-12-15T20:29:23+09:00",
       "version": 1,
       "history": []
     },
@@ -5117,7 +5325,7 @@
       "winnerDate": "2027-03-16",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "3f258a0d1fcceb19fed497dd13644bfa90a229633f76301a2f09b94eefb2a1ab",
-      "lastSeenAt": "2026-12-14T23:10:53+09:00",
+      "lastSeenAt": "2026-12-15T20:29:16+09:00",
       "version": 1,
       "history": []
     },
@@ -5137,7 +5345,7 @@
       "winnerDate": "2027-02-19",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "f9dd16fc017d1bf6fcb342e5aa2cc4fc06830fa00657fa0cbbcf9d7ae9061880",
-      "lastSeenAt": "2026-12-14T23:10:53+09:00",
+      "lastSeenAt": "2026-12-15T20:29:16+09:00",
       "version": 1,
       "history": []
     },
@@ -5157,7 +5365,7 @@
       "winnerDate": null,
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "bfc422c2ce067005392bc39b7b643d0fa4aeca70c5c48a8c1e004c2f7ea878fd",
-      "lastSeenAt": "2026-12-14T23:10:53+09:00",
+      "lastSeenAt": "2026-12-15T20:29:16+09:00",
       "version": 1,
       "history": []
     },
@@ -5296,7 +5504,7 @@
       "applyUrl": "https://naver.me/FWTZtUJF",
       "applyLinkKind": "공고 지정 신청 경로",
       "digest": "900de726906acb138135a0343ffa3744970e9e7827be0912556f6e9e95776796",
-      "lastSeenAt": "2026-12-14T23:10:13+09:00",
+      "lastSeenAt": "2026-12-15T20:28:38+09:00",
       "version": 3,
       "history": [
         {
@@ -5390,7 +5598,7 @@
       "documentResult": "2026-12-09T13:00:00+09:00",
       "scheduleSource": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6928&menuNo=400008&optn1=2026-12-03",
       "digest": "e7316c468e86e18ca0e81f12f515d3b1a08264fcd1f90ae61fa1e3b4074e1b36",
-      "lastSeenAt": "2026-12-14T23:10:13+09:00",
+      "lastSeenAt": "2026-12-15T20:28:38+09:00",
       "version": 4,
       "history": [
         {
@@ -5488,7 +5696,7 @@
       "applyUrl": "https://naver.me/xF4dALkS",
       "applyLinkKind": "공고 지정 신청 경로",
       "digest": "d4e2dd2ec019f5e4c26042b7f5456a9823bcd72d951a3dfbdad47dd916cd3a7c",
-      "lastSeenAt": "2026-12-14T23:10:13+09:00",
+      "lastSeenAt": "2026-12-15T20:28:38+09:00",
       "version": 3,
       "history": [
         {
@@ -5530,7 +5738,7 @@
       "documentResult": "2026-12-08T16:00:00+09:00",
       "scheduleSource": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6926&menuNo=400008&optn1=2026-12-03",
       "digest": "fe4e4525b334b2a77d1744035ddb6eb9b1e9dc663e2aa07c2a1beb126b91d68b",
-      "lastSeenAt": "2026-12-14T23:10:13+09:00",
+      "lastSeenAt": "2026-12-15T20:28:38+09:00",
       "version": 3,
       "history": [
         {
@@ -6125,7 +6333,7 @@
       "type": "장기전세",
       "sourceHash": "2e68bfeeba159bed406ae5a3b74482807257cc6e3d694a380030671dea1aedb9",
       "digest": "3ae57ec71f4009c9c28ece019d245f42f62f6ea48eaeccc6e1788722049072d4",
-      "lastSeenAt": "2026-12-14T23:10:52+09:00",
+      "lastSeenAt": "2026-12-15T20:29:14+09:00",
       "version": 3,
       "history": [
         {
@@ -6151,7 +6359,7 @@
       "published": "2026-12-07",
       "start": "2026-12-15T01:00:00+09:00",
       "end": "2026-12-15T10:00:00+09:00",
-      "status": "접수예정",
+      "status": "마감",
       "units": [
         {
           "name": "84형",
@@ -6185,10 +6393,10 @@
         }
       ],
       "type": "공공임대",
-      "sourceHash": "9e3cd8f8580df0e0d5821fbb1db49c608c12cc1b1c23ef50e82c9f6ce0c413be",
-      "digest": "bdc26acd61f6d235906b5ac0708d6ef56df35562eb942e100c125c4b32fe983c",
-      "lastSeenAt": "2026-12-14T23:10:52+09:00",
-      "version": 3,
+      "sourceHash": "6a68ec6f56e408ab5afafbff3cee26e8f16655f8a7b9005eb1c624391ee55b8b",
+      "digest": "02ffaae673d3cff20ce003ae35378932fea2b042d9e82e9befad1742c64de2af",
+      "lastSeenAt": "2026-12-15T20:29:14+09:00",
+      "version": 4,
       "history": [
         {
           "at": "2026-12-08T15:46:20+09:00",
@@ -6199,6 +6407,12 @@
         {
           "at": "2026-12-14T09:12:12+09:00",
           "digest": "079fee0085352292923f205bd61bc79a3ebf3b52f52f2d8d0bf40ba2add08428",
+          "title": "김포한강 호수마을이편한세상3단지 잔여세대 일반매각 공고",
+          "status": "접수예정"
+        },
+        {
+          "at": "2026-12-14T23:10:52+09:00",
+          "digest": "bdc26acd61f6d235906b5ac0708d6ef56df35562eb942e100c125c4b32fe983c",
           "title": "김포한강 호수마을이편한세상3단지 잔여세대 일반매각 공고",
           "status": "접수예정"
         }
@@ -6296,7 +6510,7 @@
       "applyUrl": "https://domussc.com",
       "applyLinkKind": "사업자 홈페이지",
       "digest": "34f02c8accc4719a6ad1359862a8018b4ff5d384300deac73c3accfe8a79139d",
-      "lastSeenAt": "2026-12-14T23:10:13+09:00",
+      "lastSeenAt": "2026-12-15T20:28:38+09:00",
       "version": 1,
       "history": []
     },
@@ -6355,7 +6569,7 @@
       "applyUrl": "https://naver.me/xnON4RTK",
       "applyLinkKind": "공고 지정 신청 경로",
       "digest": "1cabff1798357fd972054b01486284f06ca3560cacd66c0845fbe99925f1db7b",
-      "lastSeenAt": "2026-12-14T23:10:13+09:00",
+      "lastSeenAt": "2026-12-15T20:28:38+09:00",
       "version": 1,
       "history": []
     },
@@ -6446,7 +6660,7 @@
       "applyUrl": "https://naver.me/GDQSNv23",
       "applyLinkKind": "공고 지정 신청 경로",
       "digest": "c9de8025c19803bd167dfb2af2dc3246b13a697b9cc9d7d3544b6ed56f2d867e",
-      "lastSeenAt": "2026-12-14T23:10:13+09:00",
+      "lastSeenAt": "2026-12-15T20:28:38+09:00",
       "version": 2,
       "history": [
         {
@@ -6518,7 +6732,7 @@
       "documentResult": "2026-12-18T17:00:00+09:00",
       "scheduleSource": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6933&menuNo=400008&optn1=2026-12-10",
       "digest": "06fac92a3c19e01a5ff65399a8ab76e02682525f207cad66f4bd9ab100dd4427",
-      "lastSeenAt": "2026-12-14T23:10:13+09:00",
+      "lastSeenAt": "2026-12-15T20:28:38+09:00",
       "version": 2,
       "history": [
         {
@@ -6590,7 +6804,7 @@
       "documentResult": "2026-12-18T10:00:00+09:00",
       "scheduleSource": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6932&menuNo=400008&optn1=2026-12-10",
       "digest": "4c8e5730192b8f2c13fb79130eb064412f57a6777d2b88e080a7a08aaf1a7b7e",
-      "lastSeenAt": "2026-12-14T23:10:13+09:00",
+      "lastSeenAt": "2026-12-15T20:28:38+09:00",
       "version": 2,
       "history": [
         {
@@ -6676,7 +6890,7 @@
       "applyUrl": "https://hy-stay.com/",
       "applyLinkKind": "사업자 홈페이지",
       "digest": "c3ffd55373caa24e4fe89c1c09dc1962e06882c117a52ccad4f4bb9542f7757b",
-      "lastSeenAt": "2026-12-14T23:10:13+09:00",
+      "lastSeenAt": "2026-12-15T20:28:38+09:00",
       "version": 1,
       "history": []
     },
@@ -6741,7 +6955,7 @@
       "type": "장기전세",
       "sourceHash": "0085ebc4247f38d829c1296a8e11da76449417e04a78f53e90b62f1644a66a6b",
       "digest": "b9aa2e4b00f8c2de8cc8611bf1010fd55c701651f59f69d6d76943619ba426b8",
-      "lastSeenAt": "2026-12-14T23:10:52+09:00",
+      "lastSeenAt": "2026-12-15T20:29:14+09:00",
       "version": 1,
       "history": []
     },
@@ -6806,7 +7020,7 @@
       "type": "장기전세",
       "sourceHash": "186d97f07778c4c15df0e66feb5d71b6d7d9061bcb46a85518f87d6bdefc5723",
       "digest": "f183639730c435a9bcf33731a7f82a15755ce0f6062fbcb5db629b040f0df787",
-      "lastSeenAt": "2026-12-14T23:10:52+09:00",
+      "lastSeenAt": "2026-12-15T20:29:14+09:00",
       "version": 1,
       "history": []
     },
@@ -6875,7 +7089,7 @@
       "type": "장기전세",
       "sourceHash": "b04667ee94e22f8315d4f1777d352a5fbe92cc1afc454bc2dd3d6cfc11ec98a4",
       "digest": "d0767d6a56440bc739f4ec6f1f7718e8616039e9598354ceec78957656ef0b38",
-      "lastSeenAt": "2026-12-14T23:10:52+09:00",
+      "lastSeenAt": "2026-12-15T20:29:14+09:00",
       "version": 1,
       "history": []
     },
@@ -6944,7 +7158,7 @@
       "type": "장기전세",
       "sourceHash": "8c52e55dbdd52031ac2ce24c6c38c79cb2847ded7cdcc30c0ab0e3ebb7c40d98",
       "digest": "363d62a6a91a5842c312820ca473272b5d7e3ea7d80b09c80fefa79f5b3419d8",
-      "lastSeenAt": "2026-12-14T23:10:52+09:00",
+      "lastSeenAt": "2026-12-15T20:29:14+09:00",
       "version": 1,
       "history": []
     },
@@ -6964,7 +7178,27 @@
       "winnerDate": "2026-12-11",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "2d917dbb747f72d7172e3bde183ac5aa3f106149c7604b3e91ec420f4b6d1a65",
-      "lastSeenAt": "2026-12-14T23:10:53+09:00",
+      "lastSeenAt": "2026-12-15T20:29:16+09:00",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "sh-314821",
+      "agency": "SH",
+      "title": "동작구 신혼부부(수요자맞춤형)주택 잔여세대 입주자 모집 공고",
+      "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314821",
+      "region": "서울",
+      "published": "2026-12-14",
+      "start": null,
+      "end": null,
+      "status": "모집중",
+      "units": [],
+      "attachments": [],
+      "type": "수요자맞춤형",
+      "winnerDate": null,
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
+      "digest": "e52f55a13dfb034bad4c8d3fbe8aca14ac0ae4c40cd3328bf5374a3a5a125f82",
+      "lastSeenAt": "2026-12-15T20:29:16+09:00",
       "version": 1,
       "history": []
     }
@@ -6973,35 +7207,35 @@
     {
       "agency": "서울시 청년안심주택",
       "status": "수집 성공",
-      "updatedAt": "2026-12-14T23:10:13+09:00",
-      "attemptedAt": "2026-12-14T23:09:32+09:00",
+      "updatedAt": "2026-12-15T20:28:38+09:00",
+      "attemptedAt": "2026-12-15T20:27:50+09:00",
       "count": 10
     },
     {
       "agency": "GH",
       "status": "수집 성공",
-      "updatedAt": "2026-12-14T23:10:52+09:00",
-      "attemptedAt": "2026-12-14T23:10:13+09:00",
+      "updatedAt": "2026-12-15T20:29:14+09:00",
+      "attemptedAt": "2026-12-15T20:28:38+09:00",
       "count": 20
     },
     {
       "agency": "마이홈",
       "status": "인증키 필요",
       "updatedAt": null,
-      "attemptedAt": "2026-12-14T23:11:03+09:00"
+      "attemptedAt": "2026-12-15T20:29:23+09:00"
     },
     {
       "agency": "HUG",
       "status": "수집 성공",
-      "updatedAt": "2026-12-14T23:11:03+09:00",
-      "attemptedAt": "2026-12-14T23:10:53+09:00",
+      "updatedAt": "2026-12-15T20:29:23+09:00",
+      "attemptedAt": "2026-12-15T20:29:16+09:00",
       "count": 1
     },
     {
       "agency": "SH",
       "status": "수집 성공",
-      "updatedAt": "2026-12-14T23:10:53+09:00",
-      "attemptedAt": "2026-12-14T23:10:52+09:00",
+      "updatedAt": "2026-12-15T20:29:16+09:00",
+      "attemptedAt": "2026-12-15T20:29:14+09:00",
       "count": 10
     },
     {
