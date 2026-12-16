@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T14:15:47+09:00",
+ "updatedAt": "2026-12-17T01:20:25+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -116,12 +116,12 @@
     "title": "속초청초1 영구임대 예비입주자 모집 공고",
     "published": "2026-11-30",
     "postingEnd": "2026-12-16",
-    "status": "공고중",
+    "status": "접수마감",
     "region": "강원특별자치도",
     "type": "영구임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021147&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수마감",
    "title": "속초청초1 영구임대 예비입주자 모집 공고",
    "units": [
     {
@@ -172,10 +172,10 @@
    "start": "2026-12-14",
    "end": "2026-12-16",
    "winnerDate": "2027-04-26",
-   "detailCheckedAt": "2026-12-10T02:43:12+09:00",
-   "sourceTextSha256": "b98fe38250c1cb745c209c490da6e6ad48c442f2893c6e8e652427096d72afed",
+   "detailCheckedAt": "2026-12-17T01:20:04+09:00",
+   "sourceTextSha256": "65eb01c35982ea1e0a5af791517a5e05f50dac60fd02cb3066ba74b50333be06",
    "reviewRequired": true,
-   "hash": "4143718c10d739cc5eb1dbe14bac7f5d6631b40b64c790dbbb8dd63df9938adb",
+   "hash": "109bb8bc3257cb0d87732c2efb31968f55d58edd718aa737ea8f1dea710f61e9",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -200,6 +200,12 @@
      "hash": "4143718c10d739cc5eb1dbe14bac7f5d6631b40b64c790dbbb8dd63df9938adb",
      "title": "속초청초1 영구임대 예비입주자 모집 공고",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-17T01:20:25+09:00",
+     "hash": "109bb8bc3257cb0d87732c2efb31968f55d58edd718aa737ea8f1dea710f61e9",
+     "title": "속초청초1 영구임대 예비입주자 모집 공고",
+     "status": "접수마감"
     }
    ]
   },
@@ -851,12 +857,12 @@
     "title": "영월주천 고령자복지주택 예비입주자 모집",
     "published": "2026-11-26",
     "postingEnd": "2026-12-16",
-    "status": "공고중",
+    "status": "접수마감",
     "region": "강원특별자치도",
     "type": "영구임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021133&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수마감",
    "title": "영월주천 고령자복지주택 예비입주자 모집",
    "units": [
     {
@@ -890,10 +896,10 @@
    "start": "2026-12-16",
    "end": "2026-12-16",
    "winnerDate": "2027-03-16",
-   "detailCheckedAt": "2026-12-10T02:43:15+09:00",
-   "sourceTextSha256": "8e97857b80a5bd396267ab35604c5a4396eac3499052109e2b8a456ed13796e7",
+   "detailCheckedAt": "2026-12-17T01:20:07+09:00",
+   "sourceTextSha256": "642e9644a55d84687f92707359610eea85e7238091c307a41a43eda9c04c6219",
    "reviewRequired": true,
-   "hash": "c7448e86e93bc531c6f19c2162b6a3ce8763b0a83e197ecee1bb9b618ac40e26",
+   "hash": "9aa11f0893e67cb0304e2b2b2a9bc6dc39e86b521562488d8630533e191025b7",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -918,6 +924,12 @@
      "hash": "c7448e86e93bc531c6f19c2162b6a3ce8763b0a83e197ecee1bb9b618ac40e26",
      "title": "영월주천 고령자복지주택 예비입주자 모집",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-17T01:20:25+09:00",
+     "hash": "9aa11f0893e67cb0304e2b2b2a9bc6dc39e86b521562488d8630533e191025b7",
+     "title": "영월주천 고령자복지주택 예비입주자 모집",
+     "status": "접수마감"
     }
    ]
   },
@@ -4119,8 +4131,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-16T14:15:14+09:00",
-   "sourceTextSha256": "a8f599241e7f23a7fe380f68eea113a6c5bf85fb26371d6c0294e8d5c7351227",
+   "detailCheckedAt": "2026-12-17T01:19:57+09:00",
+   "sourceTextSha256": "165583ebddded1f6d58d00f0f11e2e09758e1764547220d0274958c97a50f4aa",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -5044,8 +5056,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-16T14:15:10+09:00",
-   "sourceTextSha256": "c51d6a1cd8e6205daab81cc35b47ed6c5c0914f715a80ec10addd5863d265b15",
+   "detailCheckedAt": "2026-12-17T01:19:54+09:00",
+   "sourceTextSha256": "46dac10f0c6877e5e16a23d39120e068c70aad9755f62f113afc8da26f45c45c",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -16035,12 +16047,12 @@
     "title": "충주연수2 영구임대주택 예비입주자 모집 공고[2026.11.04]",
     "published": "2026-11-04",
     "postingEnd": "2026-12-16",
-    "status": "공고중",
+    "status": "접수마감",
     "region": "충청북도",
     "type": "영구임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020974&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수마감",
    "title": "충주연수2 영구임대주택 예비입주자 모집 공고[2026.11.04]",
    "units": [
     {
@@ -16074,10 +16086,10 @@
    "start": "2026-11-25",
    "end": "2026-12-16",
    "winnerDate": "2027-07-06",
-   "detailCheckedAt": "2026-12-13T04:45:09+09:00",
-   "sourceTextSha256": "7ef61c7d9873296c8b8058c1759961f9d423ed53e7f2a08ad8264d5108726208",
+   "detailCheckedAt": "2026-12-17T01:20:12+09:00",
+   "sourceTextSha256": "50602b69493aa5085a60b9d48df746df6044e15840b6876c689b14026e28d668",
    "reviewRequired": true,
-   "hash": "2b561755e7e4506e753a89f4f6e18e193bcded8d4e1c439200f003c1c1293106",
+   "hash": "a7bef4d76e01ba02264c4ed67c0bb95ced89e32489b263c3b954c5c6d8204747",
    "history": [
     {
      "at": "2026-11-30T11:48:46+09:00",
@@ -16102,6 +16114,12 @@
      "hash": "2b561755e7e4506e753a89f4f6e18e193bcded8d4e1c439200f003c1c1293106",
      "title": "충주연수2 영구임대주택 예비입주자 모집 공고[2026.11.04]",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-17T01:20:25+09:00",
+     "hash": "a7bef4d76e01ba02264c4ed67c0bb95ced89e32489b263c3b954c5c6d8204747",
+     "title": "충주연수2 영구임대주택 예비입주자 모집 공고[2026.11.04]",
+     "status": "접수마감"
     }
    ]
   },
@@ -29011,12 +29029,12 @@
     "title": "남해창선 고령자복지주택(영구) 입주자 모집 공고(2026.12.02.공고일)",
     "published": "2026-12-02",
     "postingEnd": "2026-12-16",
-    "status": "공고중",
+    "status": "접수마감",
     "region": "경상남도",
     "type": "영구임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021162&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수마감",
    "title": "남해창선 고령자복지주택(영구) 입주자 모집 공고(2026.12.02.공고일)",
    "units": [
     {
@@ -29051,16 +29069,22 @@
    "end": "2026-12-16",
    "documentResult": "2026-12-23",
    "winnerDate": "2027-03-16",
-   "detailCheckedAt": "2026-12-10T05:34:25+09:00",
-   "sourceTextSha256": "5164381332cd8389f095d973f0fadbe645359af2b7845879ae1ff3e104fd3144",
+   "detailCheckedAt": "2026-12-17T01:20:09+09:00",
+   "sourceTextSha256": "3a5e16a7b038734a142fe56ed45c55e18fba4be1ce7234da39d76c8029ce05e1",
    "reviewRequired": true,
-   "hash": "b60bdcc91d744a2aadf43088562b24e8acce044b03e27a4b50802a0b0724b6ef",
+   "hash": "6877d4a65a8db8929c82a6b377ae2c2295ef7d63775caf0a4dd48b53dede530b",
    "history": [
     {
      "at": "2026-12-02T12:30:29+09:00",
      "hash": "b60bdcc91d744a2aadf43088562b24e8acce044b03e27a4b50802a0b0724b6ef",
      "title": "남해창선 고령자복지주택(영구) 입주자 모집 공고(2026.12.02.공고일)",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-17T01:20:25+09:00",
+     "hash": "6877d4a65a8db8929c82a6b377ae2c2295ef7d63775caf0a4dd48b53dede530b",
+     "title": "남해창선 고령자복지주택(영구) 입주자 모집 공고(2026.12.02.공고일)",
+     "status": "접수마감"
     }
    ]
   },
@@ -29274,12 +29298,12 @@
     "title": "[서울지역본부] 26년 4차 기숙사형 청년주택 예비입주자 모집 공고",
     "published": "2026-12-03",
     "postingEnd": "2026-12-16",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "서울특별시",
     "type": "매입임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "[서울지역본부] 26년 4차 기숙사형 청년주택 예비입주자 모집 공고",
    "units": [],
    "attachments": [
@@ -29302,10 +29326,10 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-14T23:09:09+09:00",
-   "sourceTextSha256": "bcad53678090b57e716efd6f02559c07661683668a4a60da6698380d3f082e33",
+   "detailCheckedAt": "2026-12-17T01:20:14+09:00",
+   "sourceTextSha256": "1c83e74b8c11947bf5e09bfe32562ca6423f6826614b1bef916344dc5a20d041",
    "reviewRequired": true,
-   "hash": "99742efa55923ba39b01581afecc3420d1e66e5bf2ebe611ddece4a43fb7f3f6",
+   "hash": "3be442b1d3074a140bb2fcf42617a8cfc2f64994689d952d670ad63e5c526366",
    "history": [
     {
      "at": "2026-12-03T19:25:28+09:00",
@@ -29318,6 +29342,12 @@
      "hash": "99742efa55923ba39b01581afecc3420d1e66e5bf2ebe611ddece4a43fb7f3f6",
      "title": "[서울지역본부] 26년 4차 기숙사형 청년주택 예비입주자 모집 공고",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-17T01:20:25+09:00",
+     "hash": "3be442b1d3074a140bb2fcf42617a8cfc2f64994689d952d670ad63e5c526366",
+     "title": "[서울지역본부] 26년 4차 기숙사형 청년주택 예비입주자 모집 공고",
+     "status": "접수마감"
     }
    ]
   },
@@ -29334,12 +29364,12 @@
     "title": "[서울지역본부] 26년 4차 신혼·신생아 매입임대Ⅰ 예비입주자 모집공고",
     "published": "2026-12-03",
     "postingEnd": "2026-12-16",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "서울특별시",
     "type": "매입임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021156&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "[서울지역본부] 26년 4차 신혼·신생아 매입임대Ⅰ 예비입주자 모집공고",
    "units": [],
    "attachments": [
@@ -29362,10 +29392,10 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-14T23:09:17+09:00",
-   "sourceTextSha256": "8472a7e6dbab9193f3fd3606e773f8b2a9b9e4c281c12574fbe8dcdd19ba25e2",
+   "detailCheckedAt": "2026-12-17T01:20:21+09:00",
+   "sourceTextSha256": "d78a17a65ac00a6c7389c7ee9c3db4ffa58f2f61b27da02f16b9dab43c379c11",
    "reviewRequired": true,
-   "hash": "47b6ca4e3e1076398b75a583fefb0c5d462822159079d9d0a3ed37a6629acd17",
+   "hash": "a91d75a9c0999a6b27a268db7e7838b9c382ba96410c9f84a03dff5f4a0a0a1c",
    "history": [
     {
      "at": "2026-12-03T19:25:28+09:00",
@@ -29378,6 +29408,12 @@
      "hash": "47b6ca4e3e1076398b75a583fefb0c5d462822159079d9d0a3ed37a6629acd17",
      "title": "[서울지역본부] 26년 4차 신혼·신생아 매입임대Ⅰ 예비입주자 모집공고",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-17T01:20:25+09:00",
+     "hash": "a91d75a9c0999a6b27a268db7e7838b9c382ba96410c9f84a03dff5f4a0a0a1c",
+     "title": "[서울지역본부] 26년 4차 신혼·신생아 매입임대Ⅰ 예비입주자 모집공고",
+     "status": "접수마감"
     }
    ]
   },
@@ -29394,12 +29430,12 @@
     "title": "[서울지역본부] 26년 4차 신혼·신생아매입임대주택Ⅱ(전세형) 예비입주자 모집공고",
     "published": "2026-12-03",
     "postingEnd": "2026-12-16",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "서울특별시",
     "type": "매입임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021157&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "[서울지역본부] 26년 4차 신혼·신생아매입임대주택Ⅱ(전세형) 예비입주자 모집공고",
    "units": [],
    "attachments": [
@@ -29422,10 +29458,10 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-14T23:09:13+09:00",
-   "sourceTextSha256": "55822ada73f655dd0469b74cb20f165504fe753d33d7b2936682d0fed8747ecb",
+   "detailCheckedAt": "2026-12-17T01:20:18+09:00",
+   "sourceTextSha256": "56dcf19880d9dace7a5e010d0e46d09be1ad754089ca16ab38befbca601cab5a",
    "reviewRequired": true,
-   "hash": "56e3810bb7b820b058b5c9080306d15d50edf7e58f59b695a96a362e3431dbbc",
+   "hash": "b8912435b8d05bec53d4734ef7f8bf7eb1b3111ed8b84750972544c264d02a18",
    "history": [
     {
      "at": "2026-12-03T19:25:28+09:00",
@@ -29438,6 +29474,12 @@
      "hash": "56e3810bb7b820b058b5c9080306d15d50edf7e58f59b695a96a362e3431dbbc",
      "title": "[서울지역본부] 26년 4차 신혼·신생아매입임대주택Ⅱ(전세형) 예비입주자 모집공고",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-17T01:20:25+09:00",
+     "hash": "b8912435b8d05bec53d4734ef7f8bf7eb1b3111ed8b84750972544c264d02a18",
+     "title": "[서울지역본부] 26년 4차 신혼·신생아매입임대주택Ⅱ(전세형) 예비입주자 모집공고",
+     "status": "접수마감"
     }
    ]
   },
@@ -29454,12 +29496,12 @@
     "title": "[서울지역본부] 26년 4차 청년 매입임대주택 예비입주자 모집공고",
     "published": "2026-12-03",
     "postingEnd": "2026-12-16",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "서울특별시",
     "type": "매입임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021160&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "[서울지역본부] 26년 4차 청년 매입임대주택 예비입주자 모집공고",
    "units": [],
    "attachments": [
@@ -29486,10 +29528,10 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-14T23:09:21+09:00",
-   "sourceTextSha256": "9422357f5e60929c41715dabbcb2c6fd6ac3aa092e3a836118926703c6489158",
+   "detailCheckedAt": "2026-12-17T01:20:25+09:00",
+   "sourceTextSha256": "0eea35f37d83dfb66e89970420ab41d1bdef9a2d923da2c509b96a2e269485c2",
    "reviewRequired": true,
-   "hash": "0f2ffdc48be8193f0998119efef8a1b3c86c21cc08b534728f6b578d2c53bbc3",
+   "hash": "46c5e6dac4d69ed35f93950054a5e352b13e1d561254e7a5494249a40023f876",
    "history": [
     {
      "at": "2026-12-03T22:01:50+09:00",
@@ -29502,6 +29544,12 @@
      "hash": "0f2ffdc48be8193f0998119efef8a1b3c86c21cc08b534728f6b578d2c53bbc3",
      "title": "[서울지역본부] 26년 4차 청년 매입임대주택 예비입주자 모집공고",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-17T01:20:25+09:00",
+     "hash": "46c5e6dac4d69ed35f93950054a5e352b13e1d561254e7a5494249a40023f876",
+     "title": "[서울지역본부] 26년 4차 청년 매입임대주택 예비입주자 모집공고",
+     "status": "접수마감"
     }
    ]
   },
@@ -32900,6 +32948,242 @@
      "at": "2026-12-16T14:15:47+09:00",
      "hash": "9ceef508f655e9eef0b572337ccbd490a42943786968e351173e6c226392f8a6",
      "title": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고",
+     "status": "공고중"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021178",
+   "agency": "LH",
+   "type": "행복주택(신혼희망)",
+   "region": "경기도",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021178&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
+   "published": "2026-12-16",
+   "postingEnd": "2026-12-30",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "과천주암 C2블록 신혼희망타운 행복주택 입주자 모집공고",
+    "published": "2026-12-16",
+    "postingEnd": "2026-12-30",
+    "status": "공고중",
+    "region": "경기도",
+    "type": "행복주택(신혼희망)",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021178&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026"
+   },
+   "status": "공고중",
+   "title": "과천주암 C2블록 신혼희망타운 행복주택 입주자 모집공고",
+   "units": [
+    {
+     "complex": "과천주암 C2블록 신혼희망타운 행복주택",
+     "address": "경기도 과천시 주암동 142",
+     "lat": 37.4526993,
+     "lng": 127.0199228,
+     "name": "과천주암 C2블록 신혼희망타운 행복주택 46A",
+     "unitType": "46A",
+     "group": null,
+     "area": 46.79,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69867770",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021178&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026"
+    },
+    {
+     "complex": "과천주암 C2블록 신혼희망타운 행복주택",
+     "address": "경기도 과천시 주암동 142",
+     "lat": 37.4526993,
+     "lng": 127.0199228,
+     "name": "과천주암 C2블록 신혼희망타운 행복주택 55A",
+     "unitType": "55A",
+     "group": null,
+     "area": 55.98,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69867772",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021178&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026"
+    },
+    {
+     "complex": "과천주암 C2블록 신혼희망타운 행복주택",
+     "address": "경기도 과천시 주암동 142",
+     "lat": 37.4526993,
+     "lng": 127.0199228,
+     "name": "과천주암 C2블록 신혼희망타운 행복주택 55AS",
+     "unitType": "55AS",
+     "group": "주거약자",
+     "area": 55.96,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69867773",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021178&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026"
+    },
+    {
+     "complex": "과천주암 C2블록 신혼희망타운 행복주택",
+     "address": "경기도 과천시 주암동 142",
+     "lat": 37.4526993,
+     "lng": 127.0199228,
+     "name": "과천주암 C2블록 신혼희망타운 행복주택 55B",
+     "unitType": "55B",
+     "group": null,
+     "area": 55.99,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69867774",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021178&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026"
+    },
+    {
+     "complex": "과천주암 C2블록 신혼희망타운 행복주택",
+     "address": "경기도 과천시 주암동 142",
+     "lat": 37.4526993,
+     "lng": 127.0199228,
+     "name": "과천주암 C2블록 신혼희망타운 행복주택 55C",
+     "unitType": "55C",
+     "group": null,
+     "area": 55.99,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69867775",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021178&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "과천주암_C2블록_신혼희망타운_행복주택_입주자모집공고문.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69948398"
+    },
+    {
+     "title": "과천주암_C2블록_신혼희망타운_행복주택_입주자모집공고문.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69948406"
+    },
+    {
+     "title": "과천주암_C2블록_신혼희망타운_행복주택_팸플릿.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69948417"
+    },
+    {
+     "title": "별첨1.공통제출서류(개인정보,자산,금융정보,예비자)_전원필수제출.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69948422"
+    },
+    {
+     "title": "별첨2.예비신혼부부신청확인서,세대구성확인서_예비신혼부부만제출.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69948431"
+    },
+    {
+     "title": "별첨3.위임장(양식)_해당자만제출.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69948437"
+    },
+    {
+     "title": "별첨4.본인행정정보제공요구서.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69948445"
+    }
+   ],
+   "start": "2026-12-28",
+   "end": "2026-12-30",
+   "documentResult": "2027-01-12",
+   "winnerDate": "2027-04-27",
+   "detailCheckedAt": "2026-12-17T01:20:02+09:00",
+   "sourceTextSha256": "3cda09a7ce6c523e3614ab2d19d2fad7c0b2f680804e46d33fcdd5ec91c88b95",
+   "reviewRequired": true,
+   "hash": "9b77d52dcec7c690e7206716a3aa0c5281f3ee011ab46ca01e8fbd0a5995148e",
+   "history": [
+    {
+     "at": "2026-12-17T01:20:25+09:00",
+     "hash": "9b77d52dcec7c690e7206716a3aa0c5281f3ee011ab46ca01e8fbd0a5995148e",
+     "title": "과천주암 C2블록 신혼희망타운 행복주택 입주자 모집공고",
+     "status": "공고중"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021215",
+   "agency": "LH",
+   "type": "행복주택",
+   "region": "경상북도",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021215&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+   "published": "2026-12-16",
+   "postingEnd": "2027-01-08",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "경북서부권 김천삼락 행복주택 입주자격완화 예비입주자 모집",
+    "published": "2026-12-16",
+    "postingEnd": "2027-01-08",
+    "status": "공고중",
+    "region": "경상북도",
+    "type": "행복주택",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021215&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
+   },
+   "status": "공고중",
+   "title": "경북서부권 김천삼락 행복주택 입주자격완화 예비입주자 모집",
+   "units": [
+    {
+     "complex": "김천삼락 1블록 행복주택",
+     "address": "경상북도 김천시 물망골길 71(삼락동,김천삼락엘에이치아파트)",
+     "lat": 36.1445969,
+     "lng": 128.097527,
+     "name": "김천삼락 1블록 행복주택 16A",
+     "unitType": "16A",
+     "group": "대학생, 청년",
+     "area": 16.87,
+     "floorplan": null,
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 30,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021215&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "261216김천삼락행복주택입주자격완화예비입주자모집.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69934705"
+    },
+    {
+     "title": "261216김천삼락행복주택입주자격완화예비입주자모집.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69934708"
+    },
+    {
+     "title": "김천삼락행복주택.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69934731"
+    },
+    {
+     "title": "(샘플)행복주택신청서류작성방법.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69934719"
+    },
+    {
+     "title": "(양식)행복주택신청서류.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69934725"
+    },
+    {
+     "title": "MyMy서비스고객매뉴얼.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69935129"
+    }
+   ],
+   "start": "2027-01-05",
+   "end": "2027-01-08",
+   "documentResult": "2027-01-18",
+   "winnerDate": "2027-04-29",
+   "detailCheckedAt": "2026-12-17T01:20:00+09:00",
+   "sourceTextSha256": "bfd64d6c8e94ca8820b6457498ed5c462f1340cb61f52fb410a6aa4c1683433f",
+   "reviewRequired": true,
+   "hash": "b0e5644c5e79418fc4328168c6853a390b0a40558aecfd23bbb7f2da0a178dd3",
+   "history": [
+    {
+     "at": "2026-12-17T01:20:25+09:00",
+     "hash": "b0e5644c5e79418fc4328168c6853a390b0a40558aecfd23bbb7f2da0a178dd3",
+     "title": "경북서부권 김천삼락 행복주택 입주자격완화 예비입주자 모집",
      "status": "공고중"
     }
    ]
