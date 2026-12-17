@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T08:16:04+09:00",
+ "updatedAt": "2026-12-17T12:34:38+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -2611,8 +2611,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-09T14:48:13+09:00",
-   "sourceTextSha256": "36ee558f2f6cdb0e4e25c51b764c0344987cd3456f65f239b0c85462ee75e34a",
+   "detailCheckedAt": "2026-12-17T12:34:20+09:00",
+   "sourceTextSha256": "4a82b4d2890c96b5af30191d7e748adb6b60bd7ef6b2ee2c6a2bfe1bc52bc87b",
    "reviewRequired": true,
    "hash": "9f2adb8cafd92540899d3da7b2411f9c86b11c3eb83c6d4f8a39751298733b97",
    "history": [
@@ -4131,8 +4131,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-17T08:15:36+09:00",
-   "sourceTextSha256": "65e7956c1508134ffc589766a009dbbe056db3018d845cad224126bb7353ecc5",
+   "detailCheckedAt": "2026-12-17T12:34:02+09:00",
+   "sourceTextSha256": "1782d06dbcfdb9c038f070064518a0c6defbd99f928b08b2fa5ce96f6731db97",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -4800,8 +4800,8 @@
    "end": "2026-12-03",
    "documentResult": "2026-12-07",
    "winnerDate": "2027-03-11",
-   "detailCheckedAt": "2026-12-09T14:48:16+09:00",
-   "sourceTextSha256": "c3d8ad1173b964cb0dc8f2fd0ab8925d73b25f1f165b40bc4e5b36f1c5e60e49",
+   "detailCheckedAt": "2026-12-17T12:34:23+09:00",
+   "sourceTextSha256": "675b77d092e63d49adabc8995ed1cf3ef9071f39aa74f895e7dacb0151d389b3",
    "reviewRequired": true,
    "hash": "8ee9bae9c1ebfedc8dc31bfa64262e0c952ea695879ad875222ed872c97f0909",
    "history": [
@@ -4885,8 +4885,8 @@
    "start": null,
    "end": null,
    "supersededBy": "2015122300021134",
-   "detailCheckedAt": "2026-12-09T14:48:24+09:00",
-   "sourceTextSha256": "0a7263dc1e4b0fec99fbcceb0e8282b74a1e3512f9b250dd5289c0a0d91fdc2e",
+   "detailCheckedAt": "2026-12-17T12:34:31+09:00",
+   "sourceTextSha256": "948a7232d8be530d62f62b55936af97e6651daf7efcc4be55ef7d0742268f7ef",
    "reviewRequired": true,
    "hash": "4df0c4229309107eb17b697d87c12ac9443056a8ecf37646c2402ff9590cfc67",
    "history": [
@@ -4963,8 +4963,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-09T14:48:20+09:00",
-   "sourceTextSha256": "b9b0017a03aeb46e107dc10e3f845f10357f9ecf86c75979156bd98d8f7fa4d4",
+   "detailCheckedAt": "2026-12-17T12:34:27+09:00",
+   "sourceTextSha256": "9758ad7a9773edea815dbb71490674969dae2b26aaa978055b2cd0749c41ad9e",
    "reviewRequired": true,
    "hash": "58b54ebad6f6c18da473fccf0aded160929ea7fbb9755451ef8377232567d946",
    "history": [
@@ -5056,8 +5056,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-17T08:15:34+09:00",
-   "sourceTextSha256": "9ffc68eefee2f1829730964494a4909203c27475c8ca2ada538776c4c0b97be6",
+   "detailCheckedAt": "2026-12-17T12:33:59+09:00",
+   "sourceTextSha256": "27ddbf7fc825c945064134e3319c2f2e17ec36448b611620b61d5db6a56a8694",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -5256,8 +5256,8 @@
    "start": "2026-12-02",
    "end": "2026-12-03",
    "winnerDate": "2026-12-08",
-   "detailCheckedAt": "2026-12-09T14:48:27+09:00",
-   "sourceTextSha256": "66d85accd70870580416fe9b7256de0d5c983bd142c7ce91e6181c730bd3f403",
+   "detailCheckedAt": "2026-12-17T12:34:34+09:00",
+   "sourceTextSha256": "baf65db0d53e49620ce11fca1ce5391a3622a2f108dad09773733bfcae6cdda0",
    "reviewRequired": true,
    "hash": "8e98d865782d5b116a052fedb1b670bfa96b9e37808dc342df5053e711b15b40",
    "history": [
@@ -30189,8 +30189,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-09T17:00:21+09:00",
-   "sourceTextSha256": "f8ff969e136d9e592b6247cca837bca64ad99fc889d8b107a4c30b5e690ff45c",
+   "detailCheckedAt": "2026-12-17T12:34:38+09:00",
+   "sourceTextSha256": "406fba3b707ee143de0ea0115c524fec50cd7e4d6a82350c6ac1a46271bc8bab",
    "reviewRequired": true,
    "hash": "c32c5e7a3d7017c44c7d4f56f5811b2c54451d250e688a6e2c8bbf223f5a7dc2",
    "history": [
@@ -33184,6 +33184,238 @@
      "at": "2026-12-17T01:20:25+09:00",
      "hash": "b0e5644c5e79418fc4328168c6853a390b0a40558aecfd23bbb7f2da0a178dd3",
      "title": "경북서부권 김천삼락 행복주택 입주자격완화 예비입주자 모집",
+     "status": "공고중"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021221",
+   "agency": "LH",
+   "type": "매입임대",
+   "region": "경상남도",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021221&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "published": "2026-12-17",
+   "postingEnd": "2026-12-30",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "[경남지역본부]26년 4차 청년매입임대 예비입주자 모집공고",
+    "published": "2026-12-17",
+    "postingEnd": "2026-12-30",
+    "status": "공고중",
+    "region": "경상남도",
+    "type": "매입임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021221&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+   },
+   "status": "공고중",
+   "title": "[경남지역본부]26년 4차 청년매입임대 예비입주자 모집공고",
+   "units": [],
+   "attachments": [
+    {
+     "title": "(경남지역본부)2026년4차청년매입임대예비입주자모집공고문.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69968696"
+    },
+    {
+     "title": "(경남지역본부)2026년4차청년매입임대예비입주자모집공고문.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69968697"
+    },
+    {
+     "title": "(경남지역본부)26-4차청년매입임대공급주택목록.xlsx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69968695"
+    },
+    {
+     "title": "(경남지역본부)26-4차청년매입임대공급주택목록요약.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69968694"
+    },
+    {
+     "title": "(필독)청년매입임대신청시유의사항.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69968698"
+    },
+    {
+     "title": "청년매입임대_QnA.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69968699"
+    }
+   ],
+   "start": null,
+   "end": null,
+   "detailCheckedAt": "2026-12-17T12:34:06+09:00",
+   "sourceTextSha256": "4daf23bc5c951cdb7e66a09275ea325021c28d6ba07dd8be0dfaffe0ff06de06",
+   "reviewRequired": true,
+   "hash": "10471d6e329f610b4bc5a396d49a9493f74f7cb73e989ad77868b1f655449dd3",
+   "history": [
+    {
+     "at": "2026-12-17T12:34:38+09:00",
+     "hash": "10471d6e329f610b4bc5a396d49a9493f74f7cb73e989ad77868b1f655449dd3",
+     "title": "[경남지역본부]26년 4차 청년매입임대 예비입주자 모집공고",
+     "status": "공고중"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021218",
+   "agency": "LH",
+   "type": "매입임대",
+   "region": "경상남도",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021218&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "published": "2026-12-17",
+   "postingEnd": "2026-12-30",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "[경남지역본부]26년 4차 신혼·신생아매입임대Ⅱ(전세형) 예비입주자 모집공고",
+    "published": "2026-12-17",
+    "postingEnd": "2026-12-30",
+    "status": "공고중",
+    "region": "경상남도",
+    "type": "매입임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021218&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+   },
+   "status": "공고중",
+   "title": "[경남지역본부]26년 4차 신혼·신생아매입임대Ⅱ(전세형) 예비입주자 모집공고",
+   "units": [],
+   "attachments": [
+    {
+     "title": "(경남지역본부)26년4차신혼·신생아매입임대Ⅱ(전세형)예비입주자모집공고문.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69969151"
+    },
+    {
+     "title": "(경남지역본부)26년4차신혼·신생아매입임대Ⅱ(전세형)예비입주자모집공고문.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69969152"
+    },
+    {
+     "title": "(경남지역본부)26-4차신혼·신생아매입임대Ⅱ(전세형)공급주택목록.xlsx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69969150"
+    },
+    {
+     "title": "(경남지역본부)26-4차신혼·신생아매입임대Ⅱ(전세형)공급주택목록요약.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69969149"
+    },
+    {
+     "title": "신혼·신생아매입임대Ⅱ(전세형)_QnA.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69969153"
+    }
+   ],
+   "start": null,
+   "end": null,
+   "detailCheckedAt": "2026-12-17T12:34:09+09:00",
+   "sourceTextSha256": "75743c723df8cf8e5a6463132f5293b3108a93247713aa9802d5b9703fcf4304",
+   "reviewRequired": true,
+   "hash": "52f479330713de85c32080059d61413f26bd27ed7b4854d062a2cf4223750685",
+   "history": [
+    {
+     "at": "2026-12-17T12:34:38+09:00",
+     "hash": "52f479330713de85c32080059d61413f26bd27ed7b4854d062a2cf4223750685",
+     "title": "[경남지역본부]26년 4차 신혼·신생아매입임대Ⅱ(전세형) 예비입주자 모집공고",
+     "status": "공고중"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021217",
+   "agency": "LH",
+   "type": "매입임대",
+   "region": "경상남도",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021217&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "published": "2026-12-17",
+   "postingEnd": "2026-12-30",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "[경남지역본부]26년 4차 신혼·신생아매입임대Ⅰ 예비입주자 모집공고",
+    "published": "2026-12-17",
+    "postingEnd": "2026-12-30",
+    "status": "공고중",
+    "region": "경상남도",
+    "type": "매입임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021217&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+   },
+   "status": "공고중",
+   "title": "[경남지역본부]26년 4차 신혼·신생아매입임대Ⅰ 예비입주자 모집공고",
+   "units": [],
+   "attachments": [
+    {
+     "title": "(경남지역본부)2026년4차신혼·신생아매입임대Ⅰ예비입주자모집공고문.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69968848"
+    },
+    {
+     "title": "(경남지역본부)2026년4차신혼·신생아매입임대Ⅰ예비입주자모집공고문.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69968849"
+    },
+    {
+     "title": "(경남지역본부)26-4차신혼·신생아매입임대Ⅰ공급주택목록.xlsx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69968847"
+    },
+    {
+     "title": "(경남지역본부)26-4차신혼·신생아매입임대Ⅰ공급주택목록요약.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69968846"
+    },
+    {
+     "title": "신혼·신생아매입임대Ⅰ_QnA.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69968850"
+    }
+   ],
+   "start": null,
+   "end": null,
+   "detailCheckedAt": "2026-12-17T12:34:13+09:00",
+   "sourceTextSha256": "9bb3a7682223c66d9847b4e78bf47030dd048cb12e9d23cb26634f9011070379",
+   "reviewRequired": true,
+   "hash": "cc533ce32ec01803f02a792b994234e93758bf4db9920c327978f5c32cae2a3b",
+   "history": [
+    {
+     "at": "2026-12-17T12:34:38+09:00",
+     "hash": "cc533ce32ec01803f02a792b994234e93758bf4db9920c327978f5c32cae2a3b",
+     "title": "[경남지역본부]26년 4차 신혼·신생아매입임대Ⅰ 예비입주자 모집공고",
+     "status": "공고중"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021216",
+   "agency": "LH",
+   "type": "매입임대",
+   "region": "경상남도",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021216&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "published": "2026-12-17",
+   "postingEnd": "2026-12-30",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "[경남지역본부] 기숙사형 청년주택(여성전용) 예비입주자 모집공고",
+    "published": "2026-12-17",
+    "postingEnd": "2026-12-30",
+    "status": "공고중",
+    "region": "경상남도",
+    "type": "매입임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021216&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+   },
+   "status": "공고중",
+   "title": "[경남지역본부] 기숙사형 청년주택(여성전용) 예비입주자 모집공고",
+   "units": [],
+   "attachments": [
+    {
+     "title": "(경남지역본부)2026년4차기숙사형청년주택(여성전용)예비입주자모집공고문.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69968724"
+    },
+    {
+     "title": "(경남지역본부)2026년4차기숙사형청년주택(여성전용)예비입주자모집공고문.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69968725"
+    },
+    {
+     "title": "(경남지역본부)26-4차기숙사형매입임대(여성전용)공급주택목록.xlsx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69968723"
+    },
+    {
+     "title": "기숙사형청년주택_QnA.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69968726"
+    }
+   ],
+   "start": null,
+   "end": null,
+   "detailCheckedAt": "2026-12-17T12:34:16+09:00",
+   "sourceTextSha256": "d068cd235fad50945a35f04bff4a09c421bb240493bc7ca3824902e498bc4652",
+   "reviewRequired": true,
+   "hash": "45b9b381882800a6df4926a2735bb0bc17a66d22c18f59bcc28e4764b7bcc8ca",
+   "history": [
+    {
+     "at": "2026-12-17T12:34:38+09:00",
+     "hash": "45b9b381882800a6df4926a2735bb0bc17a66d22c18f59bcc28e4764b7bcc8ca",
+     "title": "[경남지역본부] 기숙사형 청년주택(여성전용) 예비입주자 모집공고",
      "status": "공고중"
     }
    ]
