@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T15:35:39+09:00",
+ "updatedAt": "2026-12-18T22:25:41+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -4131,8 +4131,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-18T15:35:13+09:00",
-   "sourceTextSha256": "0c93752328c2e66a6a46a3a630b7a0bc645361e04fea19d93440d231ec666cb1",
+   "detailCheckedAt": "2026-12-18T22:25:08+09:00",
+   "sourceTextSha256": "63ca178e0d5c9efa862c15beb67b8b908a0d0d03b28b27e902eafd0f9650c138",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -5056,8 +5056,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-18T15:35:10+09:00",
-   "sourceTextSha256": "39969faff31f155e893c04604f9a3357ce9e6c2fdde7c49622205bb07b1a7e23",
+   "detailCheckedAt": "2026-12-18T22:25:04+09:00",
+   "sourceTextSha256": "2be725acb32b41a00e39fd962d3868e12857a74a41b94441c3ad556f3577bb4f",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -7804,8 +7804,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-10T05:34:01+09:00",
-   "sourceTextSha256": "d52891f6a7343d0de78c571214f87d94595d2e9a478027f21df333e11374d189",
+   "detailCheckedAt": "2026-12-18T22:25:24+09:00",
+   "sourceTextSha256": "e2df741ac8be2719a0d7f42ce829787e28114fd49556a56d0a20fd1ac5fa2abd",
    "reviewRequired": true,
    "hash": "cd4bb640fa166c6cf1fed02d7ee4516eb9587bb328532c51cdd8c1d4d50822d6",
    "history": [
@@ -7926,8 +7926,8 @@
    "end": "2026-11-26",
    "documentResult": "2026-12-22",
    "winnerDate": "2027-03-25",
-   "detailCheckedAt": "2026-12-10T05:34:13+09:00",
-   "sourceTextSha256": "644986bbe7807351f599707618bad98db520cc40e4ace32414f4d4dbd5a1848c",
+   "detailCheckedAt": "2026-12-18T22:25:37+09:00",
+   "sourceTextSha256": "86acc0f324306b897bc9d7e232f64b3f7b7c6bf206276c80b3f78484f48b8cc8",
    "reviewRequired": true,
    "hash": "e79b0e99817e4a987f3caf0f172c24a10d5e830ec4a4d364980773fa220a13c1",
    "history": [
@@ -9490,8 +9490,8 @@
    "start": "2026-11-23",
    "end": "2026-11-25",
    "winnerDate": "2027-03-31",
-   "detailCheckedAt": "2026-12-10T05:33:57+09:00",
-   "sourceTextSha256": "ef02e1bca715b55a4817a6f73ee3faefe280a65403631924ec6768dbb2f88712",
+   "detailCheckedAt": "2026-12-18T22:25:20+09:00",
+   "sourceTextSha256": "3b539e4b179cf6331a9120a2347802e17eda19d6be911bef451d7adae31bb4fb",
    "reviewRequired": true,
    "hash": "98bcc6ad5207c86850d17e06d6255913a23505d0a460722dd3dbd599293941ad",
    "history": [
@@ -10150,8 +10150,8 @@
    "end": "2026-11-26",
    "documentResult": "2026-12-16",
    "winnerDate": "2027-04-09",
-   "detailCheckedAt": "2026-12-10T05:34:07+09:00",
-   "sourceTextSha256": "128d3a76e7df83209c0a4b9bcec80bf736a8d4863975a981ff292f495dec561b",
+   "detailCheckedAt": "2026-12-18T22:25:31+09:00",
+   "sourceTextSha256": "3d8edc8bd5a6c1ca6ef7ffb5f286f4d60674f13391546bbdc2d2f161cb656e82",
    "reviewRequired": true,
    "hash": "c69eb49225342e72ac92ba03620678a6db702cd62fa9c0a8d0cb43d100573228",
    "history": [
@@ -10289,8 +10289,8 @@
    "end": "2026-11-26",
    "documentResult": "2026-12-15",
    "winnerDate": "2027-03-25",
-   "detailCheckedAt": "2026-12-10T03:45:35+09:00",
-   "sourceTextSha256": "2d552692380926748db8d24c79677bd38ecc114c7425042dc993b875d0a89d97",
+   "detailCheckedAt": "2026-12-18T22:25:17+09:00",
+   "sourceTextSha256": "a05f562742767db32407e2f0f4208c219b9ad2247a7fb796affacbfe4920a5aa",
    "reviewRequired": true,
    "hash": "e5da92e2deef2975f2a6c361ffa289bf881e4309fb7fe6948cda02b317f5022f",
    "history": [
@@ -11677,8 +11677,8 @@
    "end": "2026-11-27",
    "documentResult": "2026-12-08",
    "winnerDate": "2027-03-03",
-   "detailCheckedAt": "2026-12-10T05:34:04+09:00",
-   "sourceTextSha256": "e6a4dd85dd2935d39b4e63913da3764281e56c41a2180a29a83eeb7283433e76",
+   "detailCheckedAt": "2026-12-18T22:25:28+09:00",
+   "sourceTextSha256": "6af03beed5ec36e12775d935bfade3bc6877fb6deba2d7f298f8cf2dd18058e0",
    "reviewRequired": true,
    "hash": "7e3e363508bf9ae2de79a584039e7a7c730fd47f8b8734b397e96f5732c63c4c",
    "history": [
@@ -12590,8 +12590,8 @@
    "end": "2026-11-25",
    "documentResult": "2026-12-02",
    "winnerDate": "2026-12-16",
-   "detailCheckedAt": "2026-12-10T05:34:10+09:00",
-   "sourceTextSha256": "f0cec589bd76d9b614969c34c6d7e5819d7e6735a5a79ae5f9a308256bcb4976",
+   "detailCheckedAt": "2026-12-18T22:25:34+09:00",
+   "sourceTextSha256": "e0647daff1fb6aaa9b637ea9546607b47b9a4821f2cb20eb3ee9adbe2a8b1715",
    "reviewRequired": true,
    "hash": "bb7e112d1db6677949ce4a948dc21d880641146fab5e5925039e79916bdf4c2e",
    "history": [
@@ -12779,8 +12779,8 @@
    "end": "2026-11-25",
    "documentResult": "2026-12-02",
    "winnerDate": "2026-12-16",
-   "detailCheckedAt": "2026-12-10T05:34:16+09:00",
-   "sourceTextSha256": "c6a15856fa8313c1ebc326bf4fd431959f7c3f2d10a9cd03806c1ec654aa5a71",
+   "detailCheckedAt": "2026-12-18T22:25:41+09:00",
+   "sourceTextSha256": "1c187deb985fea9ad7eed3b10f5ec10d6a37e13069daed75c8a3d5f48e14e311",
    "reviewRequired": true,
    "hash": "cf4e1163218f3bfa7a84f14d2c4ccef462b4696cfc8e62586d86daf86831d712",
    "history": [
@@ -33708,6 +33708,154 @@
      "at": "2026-12-18T15:35:39+09:00",
      "hash": "1e8ce2290e2e688bbdb5a729eeb60ef451e625decbdda2b535c1e39ad1ff9bcf",
      "title": "충주시지역 국민(매입)임대주택 입주자 모집 공고('26.12.18)",
+     "status": "공고중"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021230",
+   "agency": "LH",
+   "type": "공공임대",
+   "region": "경기도",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021230&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+   "published": "2026-12-18",
+   "postingEnd": "2026-09-30",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "[정정공고]의정부송산3단지 공임50년 예비입주자 표준모집공고문 (당첨자발표일 수정)",
+    "published": "2026-12-18",
+    "postingEnd": "2026-09-30",
+    "status": "접수마감",
+    "region": "경기도",
+    "type": "공공임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021230&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026"
+   },
+   "status": "접수마감",
+   "title": "[정정공고]의정부송산3단지 공임50년 예비입주자 표준모집공고문 (당첨자발표일 수정)",
+   "units": [
+    {
+     "complex": "의정부송산3단지",
+     "address": "경기도 의정부시 효자로 38(민락동,송산주공아파트)",
+     "lat": 37.7439165,
+     "lng": 127.0895055,
+     "name": "의정부송산3단지 112180",
+     "unitType": "112180",
+     "group": null,
+     "area": 49.86,
+     "floorplan": null,
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 25,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021230&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "의정부송산3단지공임50년예비입주자표준모집공고문(수정).hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70043836"
+    },
+    {
+     "title": "의정부송산3단지공임50년예비입주자표준모집공고문(수정).pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70043837"
+    }
+   ],
+   "start": "2026-09-30",
+   "end": "2026-09-30",
+   "documentResult": "2026-10-20",
+   "winnerDate": "2026-12-18",
+   "detailCheckedAt": "2026-12-18T22:25:11+09:00",
+   "sourceTextSha256": "da34068c035c56fe76f47ecc6319aeacce8beba5fa5ab8cd19219cdb268bce83",
+   "reviewRequired": true,
+   "hash": "3d621c7859e995b5d45c8340fc7a5772e434829fc140b0b7c675a1186ebad6e2",
+   "history": [
+    {
+     "at": "2026-12-18T22:25:41+09:00",
+     "hash": "3d621c7859e995b5d45c8340fc7a5772e434829fc140b0b7c675a1186ebad6e2",
+     "title": "[정정공고]의정부송산3단지 공임50년 예비입주자 표준모집공고문 (당첨자발표일 수정)",
+     "status": "접수마감"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021170",
+   "agency": "LH",
+   "type": "영구임대",
+   "region": "전북특별자치도",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021170&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
+   "published": "2026-12-18",
+   "postingEnd": "2027-01-22",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "정읍수성1 영구임대주택 모집공고",
+    "published": "2026-12-18",
+    "postingEnd": "2027-01-22",
+    "status": "공고중",
+    "region": "전북특별자치도",
+    "type": "영구임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021170&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
+   },
+   "status": "공고중",
+   "title": "정읍수성1 영구임대주택 모집공고",
+   "units": [
+    {
+     "complex": "정읍수성1단지",
+     "address": "전북특별자치도 정읍시 수성2로 13-12(수성동) 주공1단지아파트",
+     "lat": 35.5829345,
+     "lng": 126.8538113,
+     "name": "정읍수성1단지 37.1300",
+     "unitType": "37.1300",
+     "group": null,
+     "area": 26.37,
+     "floorplan": null,
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 200,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021170&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
+    },
+    {
+     "complex": "정읍수성1단지",
+     "address": "전북특별자치도 정읍시 수성2로 13-12(수성동) 주공1단지아파트",
+     "lat": 35.5829345,
+     "lng": 126.8538113,
+     "name": "정읍수성1단지 42.1900",
+     "unitType": "42.1900",
+     "group": null,
+     "area": 31.32,
+     "floorplan": null,
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 50,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021170&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "정읍수성1영구임대예비입주자모집공고문.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69779130"
+    },
+    {
+     "title": "정읍수성1영구임대예비입주자모집공고문.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69779135"
+    }
+   ],
+   "start": "2027-01-11",
+   "end": "2027-01-22",
+   "winnerDate": "2027-04-23",
+   "detailCheckedAt": "2026-12-18T22:25:14+09:00",
+   "sourceTextSha256": "7af7929fd57c4d1745550eccde2867730b7c331b8ae3e3470921166337111926",
+   "reviewRequired": true,
+   "hash": "8fb2cc318437b3b3d0d0d608d268aa31fc9d9bea7310c3e0c37b907be2d3ab50",
+   "history": [
+    {
+     "at": "2026-12-18T22:25:41+09:00",
+     "hash": "8fb2cc318437b3b3d0d0d608d268aa31fc9d9bea7310c3e0c37b907be2d3ab50",
+     "title": "정읍수성1 영구임대주택 모집공고",
      "status": "공고중"
     }
    ]
