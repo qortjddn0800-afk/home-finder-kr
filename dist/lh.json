@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T11:42:32+09:00",
+ "updatedAt": "2026-12-21T18:45:50+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -896,8 +896,8 @@
    "start": "2026-12-16",
    "end": "2026-12-16",
    "winnerDate": "2027-03-16",
-   "detailCheckedAt": "2026-12-17T01:20:07+09:00",
-   "sourceTextSha256": "642e9644a55d84687f92707359610eea85e7238091c307a41a43eda9c04c6219",
+   "detailCheckedAt": "2026-12-21T18:45:39+09:00",
+   "sourceTextSha256": "ab6ce63152c63dafe4b28c22660e8956833a528f21ff2ff3971d36f4a40d97f6",
    "reviewRequired": true,
    "hash": "9aa11f0893e67cb0304e2b2b2a9bc6dc39e86b521562488d8630533e191025b7",
    "history": [
@@ -4143,8 +4143,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-21T11:41:59+09:00",
-   "sourceTextSha256": "24ec787512796b90c5c9c2619e0d42d1e5173c44e0ea59a6f8504a5ed3d6dbc5",
+   "detailCheckedAt": "2026-12-21T18:45:22+09:00",
+   "sourceTextSha256": "550f48a22bd89e57a08a17ac8c753541ff045cae10d7c8c2baaa7c8c7edb2a25",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -5068,8 +5068,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-21T11:41:55+09:00",
-   "sourceTextSha256": "ec0350014e1a32e0b7a6b128ecd24a981cf85d819951e8a7adfd281a74e6a5ef",
+   "detailCheckedAt": "2026-12-21T18:45:19+09:00",
+   "sourceTextSha256": "876bfbba1876d5fec35ebd40a257dde7aefb1006486938b97956f2d75c4c32fe",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -16098,8 +16098,8 @@
    "start": "2026-11-25",
    "end": "2026-12-16",
    "winnerDate": "2027-07-06",
-   "detailCheckedAt": "2026-12-17T01:20:12+09:00",
-   "sourceTextSha256": "50602b69493aa5085a60b9d48df746df6044e15840b6876c689b14026e28d668",
+   "detailCheckedAt": "2026-12-21T18:45:43+09:00",
+   "sourceTextSha256": "7590c9d071b349ec0a89aabcf062ed37df314afec3020995260381e4ecee6391",
    "reviewRequired": true,
    "hash": "a7bef4d76e01ba02264c4ed67c0bb95ced89e32489b263c3b954c5c6d8204747",
    "history": [
@@ -29081,8 +29081,8 @@
    "end": "2026-12-16",
    "documentResult": "2026-12-23",
    "winnerDate": "2027-03-16",
-   "detailCheckedAt": "2026-12-17T01:20:09+09:00",
-   "sourceTextSha256": "3a5e16a7b038734a142fe56ed45c55e18fba4be1ce7234da39d76c8029ce05e1",
+   "detailCheckedAt": "2026-12-21T18:45:41+09:00",
+   "sourceTextSha256": "561ac8521a0e6b356c178db5eb8ce241037dfe5f0c1e3f424e06d2e8384a8da6",
    "reviewRequired": true,
    "hash": "6877d4a65a8db8929c82a6b377ae2c2295ef7d63775caf0a4dd48b53dede530b",
    "history": [
@@ -29350,8 +29350,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-17T01:20:14+09:00",
-   "sourceTextSha256": "1c83e74b8c11947bf5e09bfe32562ca6423f6826614b1bef916344dc5a20d041",
+   "detailCheckedAt": "2026-12-21T18:45:46+09:00",
+   "sourceTextSha256": "63d21b0545ed24e7898e7e9932828550d8ba20d5f66acccf11218d026b02fcbf",
    "reviewRequired": true,
    "hash": "3be442b1d3074a140bb2fcf42617a8cfc2f64994689d952d670ad63e5c526366",
    "history": [
@@ -29482,8 +29482,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-17T01:20:18+09:00",
-   "sourceTextSha256": "56dcf19880d9dace7a5e010d0e46d09be1ad754089ca16ab38befbca601cab5a",
+   "detailCheckedAt": "2026-12-21T18:45:50+09:00",
+   "sourceTextSha256": "c9ecf3ffcbc35674c891bc345ec9c19dd76b52036706a5cafd92ee2f81dc7829",
    "reviewRequired": true,
    "hash": "b8912435b8d05bec53d4734ef7f8bf7eb1b3111ed8b84750972544c264d02a18",
    "history": [
@@ -32916,12 +32916,12 @@
     "title": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고",
     "published": "2026-12-16",
     "postingEnd": "2026-12-23",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "경기도",
     "type": "장기전세",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021224&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고",
    "units": [
     {
@@ -32993,10 +32993,10 @@
    "start": "2026-12-21",
    "end": "2026-12-23",
    "winnerDate": "2027-04-08",
-   "detailCheckedAt": "2026-12-21T11:42:20+09:00",
-   "sourceTextSha256": "ba6b7e27e9f54de7c7fe3a41ec25f15c266820b852800f72826ca29349231cda",
+   "detailCheckedAt": "2026-12-21T18:45:36+09:00",
+   "sourceTextSha256": "b002c5e104653cd5094a26a11b81330277f603919b335e4271004012ad2fb65c",
    "reviewRequired": true,
-   "hash": "d5493726f83773a0d23ae649fe31716f2e1595ece1051f8b666297edc269ac79",
+   "hash": "18a3ad252449b2f0a55d9bda3a7821f706c175c8d18ab2271ff2783258bca041",
    "history": [
     {
      "at": "2026-12-16T14:15:47+09:00",
@@ -33009,6 +33009,12 @@
      "hash": "d5493726f83773a0d23ae649fe31716f2e1595ece1051f8b666297edc269ac79",
      "title": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-21T18:45:50+09:00",
+     "hash": "18a3ad252449b2f0a55d9bda3a7821f706c175c8d18ab2271ff2783258bca041",
+     "title": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고",
+     "status": "접수마감"
     }
    ]
   },
@@ -33381,12 +33387,12 @@
     "title": "[경남지역본부]26년 4차 신혼·신생아매입임대Ⅰ 예비입주자 모집공고",
     "published": "2026-12-17",
     "postingEnd": "2026-12-30",
-    "status": "공고중",
+    "status": "정정공고중",
     "region": "경상남도",
     "type": "매입임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021217&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
    },
-   "status": "공고중",
+   "status": "대체공고 있음",
    "title": "[경남지역본부]26년 4차 신혼·신생아매입임대Ⅰ 예비입주자 모집공고",
    "units": [],
    "attachments": [
@@ -33413,16 +33419,23 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-17T12:34:13+09:00",
-   "sourceTextSha256": "9bb3a7682223c66d9847b4e78bf47030dd048cb12e9d23cb26634f9011070379",
+   "supersededBy": "2015122300021231",
+   "detailCheckedAt": "2026-12-21T18:45:31+09:00",
+   "sourceTextSha256": "fb77b6a0e4907dd3b1432f3dbf3c95e4a672a901aee6dac86b338afd746fbd1e",
    "reviewRequired": true,
-   "hash": "cc533ce32ec01803f02a792b994234e93758bf4db9920c327978f5c32cae2a3b",
+   "hash": "8f8434997c0e8ea8d4e16f9098f29cb28c9a87ed8621b01d9ba717b5dbc625a0",
    "history": [
     {
      "at": "2026-12-17T12:34:38+09:00",
      "hash": "cc533ce32ec01803f02a792b994234e93758bf4db9920c327978f5c32cae2a3b",
      "title": "[경남지역본부]26년 4차 신혼·신생아매입임대Ⅰ 예비입주자 모집공고",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-21T18:45:50+09:00",
+     "hash": "8f8434997c0e8ea8d4e16f9098f29cb28c9a87ed8621b01d9ba717b5dbc625a0",
+     "title": "[경남지역본부]26년 4차 신혼·신생아매입임대Ⅰ 예비입주자 모집공고",
+     "status": "대체공고 있음"
     }
    ]
   },
@@ -33681,66 +33694,14 @@
     "title": "충주시지역 국민(매입)임대주택 입주자 모집 공고('26.12.18)",
     "published": "2026-12-18",
     "postingEnd": "2026-12-30",
-    "status": "공고중",
+    "status": "정정공고중",
     "region": "충청북도",
     "type": "국민임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021229&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
    },
-   "status": "공고중",
+   "status": "대체공고 있음",
    "title": "충주시지역 국민(매입)임대주택 입주자 모집 공고('26.12.18)",
-   "units": [
-    {
-     "complex": "충주호암부강",
-     "address": "충청북도 충주시 호암중앙2로 31  (부강아파트)",
-     "lat": 36.9556604,
-     "lng": 127.9403057,
-     "name": "충주호암부강 26,27㎡형",
-     "unitType": "26,27㎡형",
-     "group": null,
-     "area": 26.01,
-     "floorplan": null,
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 17,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021229&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-    },
-    {
-     "complex": "더푸른리버뷰(구.충주쉼터리버타운)",
-     "address": "충청북도 충주시 창현로 1336(용관동,더푸른리버뷰아파트)",
-     "lat": 36.9518604,
-     "lng": 127.887786,
-     "name": "더푸른리버뷰(구.충주쉼터리버타운) 28",
-     "unitType": "28",
-     "group": null,
-     "area": 28.56,
-     "floorplan": null,
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 46,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021229&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-    },
-    {
-     "complex": "더푸른리버뷰(구.충주쉼터리버타운)",
-     "address": "충청북도 충주시 창현로 1336(용관동,더푸른리버뷰아파트)",
-     "lat": 36.9518604,
-     "lng": 127.887786,
-     "name": "더푸른리버뷰(구.충주쉼터리버타운) 38",
-     "unitType": "38",
-     "group": null,
-     "area": 38.65,
-     "floorplan": null,
-     "deposit": null,
-     "rent": null,
-     "count": null,
-     "reserve": null,
-     "combinedCount": 17,
-     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021229&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
-    }
-   ],
+   "units": [],
    "attachments": [
     {
      "title": "(최종)2026년충주시부도임대입주자모집공고(공고일261218).hwpx",
@@ -33753,16 +33714,23 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-18T15:35:16+09:00",
-   "sourceTextSha256": "697351416e44240a6d8eaf7f4a4bfc8b989d02cff84b2373a80c9b5dcf240a1b",
+   "supersededBy": "2015122300021233",
+   "detailCheckedAt": "2026-12-21T18:45:33+09:00",
+   "sourceTextSha256": "3708b5b9766f78af9d760a5189c82e564cabeb3e1d0926906dbb4a7aef0f9282",
    "reviewRequired": true,
-   "hash": "1e8ce2290e2e688bbdb5a729eeb60ef451e625decbdda2b535c1e39ad1ff9bcf",
+   "hash": "c5fd98a0b43496243e0a3947f73271e0845094695c083f7ac164eb861f2e660f",
    "history": [
     {
      "at": "2026-12-18T15:35:39+09:00",
      "hash": "1e8ce2290e2e688bbdb5a729eeb60ef451e625decbdda2b535c1e39ad1ff9bcf",
      "title": "충주시지역 국민(매입)임대주택 입주자 모집 공고('26.12.18)",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-21T18:45:50+09:00",
+     "hash": "c5fd98a0b43496243e0a3947f73271e0845094695c083f7ac164eb861f2e660f",
+     "title": "충주시지역 국민(매입)임대주택 입주자 모집 공고('26.12.18)",
+     "status": "대체공고 있음"
     }
    ]
   },
@@ -33910,6 +33878,162 @@
      "at": "2026-12-18T22:25:41+09:00",
      "hash": "8fb2cc318437b3b3d0d0d608d268aa31fc9d9bea7310c3e0c37b907be2d3ab50",
      "title": "정읍수성1 영구임대주택 모집공고",
+     "status": "공고중"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021231",
+   "agency": "LH",
+   "type": "매입임대",
+   "region": "경상남도",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021231&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "published": "2026-12-21",
+   "postingEnd": "2026-12-30",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "[정정공고][경남지역본부]26년 4차 신혼·신생아매입임대Ⅰ 예비입주자 모집공고",
+    "published": "2026-12-21",
+    "postingEnd": "2026-12-30",
+    "status": "공고중",
+    "region": "경상남도",
+    "type": "매입임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021231&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+   },
+   "status": "공고중",
+   "title": "[정정공고][경남지역본부]26년 4차 신혼·신생아매입임대Ⅰ 예비입주자 모집공고",
+   "units": [],
+   "attachments": [
+    {
+     "title": "(경남지역본부)2026년4차신혼·신생아매입임대Ⅰ예비입주자모집공고문.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70050979"
+    },
+    {
+     "title": "(경남지역본부)2026년4차신혼·신생아매입임대Ⅰ예비입주자모집공고문.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70050980"
+    },
+    {
+     "title": "(경남지역본부)26-4차신혼·신생아매입임대Ⅰ공급주택목록(정정).xlsx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70050978"
+    },
+    {
+     "title": "(경남지역본부)26-4차신혼·신생아매입임대Ⅰ공급주택목록요약.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70050977"
+    },
+    {
+     "title": "신혼·신생아매입임대Ⅰ_QnA.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70050981"
+    }
+   ],
+   "start": null,
+   "end": null,
+   "detailCheckedAt": "2026-12-21T18:45:28+09:00",
+   "sourceTextSha256": "0020fe22a7a2f9eeee39082bafaa897d0421bca8e1ca6691cea2c7b5bae95ad7",
+   "reviewRequired": true,
+   "hash": "aefa42f6c51c1430864fcf5a8bf6027dbb13e1caa2c72dc369de498b32e5e09c",
+   "history": [
+    {
+     "at": "2026-12-21T18:45:50+09:00",
+     "hash": "aefa42f6c51c1430864fcf5a8bf6027dbb13e1caa2c72dc369de498b32e5e09c",
+     "title": "[정정공고][경남지역본부]26년 4차 신혼·신생아매입임대Ⅰ 예비입주자 모집공고",
+     "status": "공고중"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021233",
+   "agency": "LH",
+   "type": "국민임대",
+   "region": "충청북도",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021233&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+   "published": "2026-12-21",
+   "postingEnd": "2026-12-30",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "[정정공고]충주시지역 국민(매입)임대주택 자격완화 입주자 모집 공고('26.12.18)",
+    "published": "2026-12-21",
+    "postingEnd": "2026-12-30",
+    "status": "공고중",
+    "region": "충청북도",
+    "type": "국민임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021233&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+   },
+   "status": "공고중",
+   "title": "[정정공고]충주시지역 국민(매입)임대주택 자격완화 입주자 모집 공고('26.12.18)",
+   "units": [
+    {
+     "complex": "충주호암부강",
+     "address": "충청북도 충주시 호암중앙2로 31  (부강아파트)",
+     "lat": 36.9556604,
+     "lng": 127.9403057,
+     "name": "충주호암부강 26,27㎡형",
+     "unitType": "26,27㎡형",
+     "group": null,
+     "area": 26.01,
+     "floorplan": null,
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 17,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021233&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+    },
+    {
+     "complex": "더푸른리버뷰(구.충주쉼터리버타운)",
+     "address": "충청북도 충주시 창현로 1336(용관동,더푸른리버뷰아파트)",
+     "lat": 36.9518604,
+     "lng": 127.887786,
+     "name": "더푸른리버뷰(구.충주쉼터리버타운) 28",
+     "unitType": "28",
+     "group": null,
+     "area": 28.56,
+     "floorplan": null,
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 46,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021233&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+    },
+    {
+     "complex": "더푸른리버뷰(구.충주쉼터리버타운)",
+     "address": "충청북도 충주시 창현로 1336(용관동,더푸른리버뷰아파트)",
+     "lat": 36.9518604,
+     "lng": 127.887786,
+     "name": "더푸른리버뷰(구.충주쉼터리버타운) 38",
+     "unitType": "38",
+     "group": null,
+     "area": 38.65,
+     "floorplan": null,
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 17,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021233&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "2026년충주시부도임대입주자모집공고(공고일261218).hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70064744"
+    },
+    {
+     "title": "2026년충주시부도임대입주자모집공고(공고일261218).pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70064748"
+    }
+   ],
+   "start": null,
+   "end": null,
+   "detailCheckedAt": "2026-12-21T18:45:25+09:00",
+   "sourceTextSha256": "af8e184f4f11b4a3c3bfe3cce9b5bfee42e1bc8fac72fe2d2c4dfcb2a50a74ce",
+   "reviewRequired": true,
+   "hash": "447e7914b797f1c44d0c54cacff232ef08dc67bebac17736fb9f960d326c2888",
+   "history": [
+    {
+     "at": "2026-12-21T18:45:50+09:00",
+     "hash": "447e7914b797f1c44d0c54cacff232ef08dc67bebac17736fb9f960d326c2888",
+     "title": "[정정공고]충주시지역 국민(매입)임대주택 자격완화 입주자 모집 공고('26.12.18)",
      "status": "공고중"
     }
    ]
