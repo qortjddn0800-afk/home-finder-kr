@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T08:34:54+09:00",
+ "updatedAt": "2026-12-21T11:42:32+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -172,8 +172,8 @@
    "start": "2026-12-14",
    "end": "2026-12-16",
    "winnerDate": "2027-04-26",
-   "detailCheckedAt": "2026-12-17T01:20:04+09:00",
-   "sourceTextSha256": "65eb01c35982ea1e0a5af791517a5e05f50dac60fd02cb3066ba74b50333be06",
+   "detailCheckedAt": "2026-12-21T11:42:32+09:00",
+   "sourceTextSha256": "49bf11bd0fef7ee15057730b4d564ebd45ad5a55ab1d4bcf88912ca157269a85",
    "reviewRequired": true,
    "hash": "109bb8bc3257cb0d87732c2efb31968f55d58edd718aa737ea8f1dea710f61e9",
    "history": [
@@ -4143,8 +4143,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-21T08:34:29+09:00",
-   "sourceTextSha256": "36f23a58777bbe45d0a83a948cc265bf73f044f3a4ac72353d16477fe81d918e",
+   "detailCheckedAt": "2026-12-21T11:41:59+09:00",
+   "sourceTextSha256": "24ec787512796b90c5c9c2619e0d42d1e5173c44e0ea59a6f8504a5ed3d6dbc5",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -5068,8 +5068,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-21T08:34:26+09:00",
-   "sourceTextSha256": "9678907b0b0544ad655384b6187e96464e1f94d49eed7b2bdd3a3d71a411d05e",
+   "detailCheckedAt": "2026-12-21T11:41:55+09:00",
+   "sourceTextSha256": "ec0350014e1a32e0b7a6b128ecd24a981cf85d819951e8a7adfd281a74e6a5ef",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -19807,8 +19807,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-16T14:15:47+09:00",
-   "sourceTextSha256": "f205885af676eda6d7b168720a408027046ceda80fd2197d66d3761b77f7992d",
+   "detailCheckedAt": "2026-12-21T11:42:23+09:00",
+   "sourceTextSha256": "a1b925de8f615bd38211263d102d62a115507ffe260ba41d3a6a4fd4b8759147",
    "reviewRequired": true,
    "hash": "5e6ebafddbc4f7600d7a07db47022848282004dbd467e688cf3a8326e1cd08dd",
    "history": [
@@ -29590,12 +29590,12 @@
     "title": "[경기남부] 집주인 임대주택 예비입주자 모집공고",
     "published": "2026-12-04",
     "postingEnd": "2026-12-22",
-    "status": "공고중",
+    "status": "접수중",
     "region": "경기도",
     "type": "집주인임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021166&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=36&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수중",
    "title": "[경기남부] 집주인 임대주택 예비입주자 모집공고",
    "units": [],
    "attachments": [
@@ -29610,16 +29610,22 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-18T09:44:27+09:00",
-   "sourceTextSha256": "20175f6e3eafe40bdc28aa692fab3dc0ebf3d2674755669c08035d1de420f5d7",
+   "detailCheckedAt": "2026-12-21T11:42:03+09:00",
+   "sourceTextSha256": "d83dabf8f4a3b816a44764653b9c04475182f6410a3687dfd1707bb2240b793b",
    "reviewRequired": true,
-   "hash": "10844925f14fab1b2952072f11bde0dbfaa7b9dff91bc0fcf2abc0a4f3f78068",
+   "hash": "244647631c4062ecfcbbf254ae6f42f4f3731f45eb34adab097df906f9e23af6",
    "history": [
     {
      "at": "2026-12-04T11:30:53+09:00",
      "hash": "10844925f14fab1b2952072f11bde0dbfaa7b9dff91bc0fcf2abc0a4f3f78068",
      "title": "[경기남부] 집주인 임대주택 예비입주자 모집공고",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-21T11:42:32+09:00",
+     "hash": "244647631c4062ecfcbbf254ae6f42f4f3731f45eb34adab097df906f9e23af6",
+     "title": "[경기남부] 집주인 임대주택 예비입주자 모집공고",
+     "status": "접수중"
     }
    ]
   },
@@ -30619,12 +30625,12 @@
     "title": "[경기북부] 2026년 기숙사형 청년주택 예비입주자 모집공고 (구리시, 남성전용)",
     "published": "2026-12-10",
     "postingEnd": "2026-12-23",
-    "status": "공고중",
+    "status": "접수중",
     "region": "경기도",
     "type": "매입임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021150&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수중",
    "title": "[경기북부] 2026년 기숙사형 청년주택 예비입주자 모집공고 (구리시, 남성전용)",
    "units": [],
    "attachments": [
@@ -30647,16 +30653,22 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-19T16:01:36+09:00",
-   "sourceTextSha256": "0af62fb395fde4881dee520231282563e8f3de08237805d054ae7b6c90384897",
+   "detailCheckedAt": "2026-12-21T11:42:14+09:00",
+   "sourceTextSha256": "f190e2b6dc0c80c6a862e7c34a2141338459b75c6f958189f3f63a0c73b4ebac",
    "reviewRequired": true,
-   "hash": "5c959fdee4570c5914a399c68ecab7db815c73987054699dd75df91051b9a285",
+   "hash": "e29134be1854d16fc23dfce81151c2070e047ede20b3d2d082e629ac92f92c88",
    "history": [
     {
      "at": "2026-12-10T12:04:07+09:00",
      "hash": "5c959fdee4570c5914a399c68ecab7db815c73987054699dd75df91051b9a285",
      "title": "[경기북부] 2026년 기숙사형 청년주택 예비입주자 모집공고 (구리시, 남성전용)",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-21T11:42:32+09:00",
+     "hash": "e29134be1854d16fc23dfce81151c2070e047ede20b3d2d082e629ac92f92c88",
+     "title": "[경기북부] 2026년 기숙사형 청년주택 예비입주자 모집공고 (구리시, 남성전용)",
+     "status": "접수중"
     }
    ]
   },
@@ -30673,12 +30685,12 @@
     "title": "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집공고",
     "published": "2026-12-10",
     "postingEnd": "2026-12-23",
-    "status": "공고중",
+    "status": "접수중",
     "region": "경기도",
     "type": "매입임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021154&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수중",
    "title": "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집공고",
    "units": [],
    "attachments": [
@@ -30701,16 +30713,22 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-19T16:01:33+09:00",
-   "sourceTextSha256": "acc9a2e06a6cf19738e185247696d95b740ab6c8c8219cf54e2acbe2bfd354bd",
+   "detailCheckedAt": "2026-12-21T11:42:10+09:00",
+   "sourceTextSha256": "43f7132a4a8efc42d4be0063e84ac8b0336b49caa3858fe894af6cae493ac232",
    "reviewRequired": true,
-   "hash": "437313c8886d64e3dbc908a06857aab6d53c6094596fdd265fac72de43358bdc",
+   "hash": "72e387307f63e170369794037c4c408b6baa98a3b70a10ceea6b0ecad30415a5",
    "history": [
     {
      "at": "2026-12-10T12:04:07+09:00",
      "hash": "437313c8886d64e3dbc908a06857aab6d53c6094596fdd265fac72de43358bdc",
      "title": "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집공고",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-21T11:42:32+09:00",
+     "hash": "72e387307f63e170369794037c4c408b6baa98a3b70a10ceea6b0ecad30415a5",
+     "title": "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집공고",
+     "status": "접수중"
     }
    ]
   },
@@ -30727,12 +30745,12 @@
     "title": "[정정공고]20261207_부천시 행복주택 예비입주자 모집공고",
     "published": "2026-12-10",
     "postingEnd": "2026-12-23",
-    "status": "공고중",
+    "status": "접수중",
     "region": "경기도",
     "type": "행복주택",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수중",
    "title": "[정정공고]20261207_부천시 행복주택 예비입주자 모집공고",
    "units": [
     {
@@ -30952,16 +30970,22 @@
    "start": "2026-12-21",
    "end": "2026-12-23",
    "winnerDate": "2027-05-14",
-   "detailCheckedAt": "2026-12-19T16:01:28+09:00",
-   "sourceTextSha256": "8ea2ecb3036ba294480e042b6f7dab2770ccbbb6dba0a2d0da5519d131d5cf17",
+   "detailCheckedAt": "2026-12-21T11:42:07+09:00",
+   "sourceTextSha256": "250585a193ab1bead5767ea1f277cd6e46b4916c09869e1fa437df81fc0f2eae",
    "reviewRequired": true,
-   "hash": "718c003330746093711c2a90603980fd4e587c45f820685fe970d97a0e47db7b",
+   "hash": "a857014a0db83cc26f048ede8c7d1cc6ce89d303b30b5f438278d0c11f58b654",
    "history": [
     {
      "at": "2026-12-10T12:04:07+09:00",
      "hash": "718c003330746093711c2a90603980fd4e587c45f820685fe970d97a0e47db7b",
      "title": "[정정공고]20261207_부천시 행복주택 예비입주자 모집공고",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-21T11:42:32+09:00",
+     "hash": "a857014a0db83cc26f048ede8c7d1cc6ce89d303b30b5f438278d0c11f58b654",
+     "title": "[정정공고]20261207_부천시 행복주택 예비입주자 모집공고",
+     "status": "접수중"
     }
    ]
   },
@@ -31081,12 +31105,12 @@
     "title": "[대전충남] 2026년 12월 청년 매입임대주택 예비입주자 모집공고",
     "published": "2026-12-10",
     "postingEnd": "2026-12-23",
-    "status": "공고중",
+    "status": "접수중",
     "region": "대전광역시 외",
     "type": "매입임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021186&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수중",
    "title": "[대전충남] 2026년 12월 청년 매입임대주택 예비입주자 모집공고",
    "units": [],
    "attachments": [
@@ -31109,16 +31133,22 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-20T02:56:06+09:00",
-   "sourceTextSha256": "f6c47d82caabdc39c1ab2fa92f891eca1530db14551a8dbe95a848eb74da33fd",
+   "detailCheckedAt": "2026-12-21T11:42:17+09:00",
+   "sourceTextSha256": "c5d85be652d2eb4d6a93f10253f28dc02de9b84acc1c2bad3652ad112c5b3f50",
    "reviewRequired": true,
-   "hash": "cb305a1d5d5ac7c67a61dc2fd9811de1d41854092d3f4c0157bc21021b167018",
+   "hash": "0887632d71a4210a182f6d9fe0e277d90eaac43e53a3b1f23b2029cab3edede3",
    "history": [
     {
      "at": "2026-12-11T05:54:06+09:00",
      "hash": "cb305a1d5d5ac7c67a61dc2fd9811de1d41854092d3f4c0157bc21021b167018",
      "title": "[대전충남] 2026년 12월 청년 매입임대주택 예비입주자 모집공고",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-21T11:42:32+09:00",
+     "hash": "0887632d71a4210a182f6d9fe0e277d90eaac43e53a3b1f23b2029cab3edede3",
+     "title": "[대전충남] 2026년 12월 청년 매입임대주택 예비입주자 모집공고",
+     "status": "접수중"
     }
    ]
   },
@@ -32886,12 +32916,12 @@
     "title": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고",
     "published": "2026-12-16",
     "postingEnd": "2026-12-23",
-    "status": "공고중",
+    "status": "접수중",
     "region": "경기도",
     "type": "장기전세",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021224&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수중",
    "title": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고",
    "units": [
     {
@@ -32963,16 +32993,22 @@
    "start": "2026-12-21",
    "end": "2026-12-23",
    "winnerDate": "2027-04-08",
-   "detailCheckedAt": "2026-12-21T08:34:36+09:00",
-   "sourceTextSha256": "878f1a9f2eac3806f9b96926da4425e84fbedeab29150fcc8b93c20c696912ca",
+   "detailCheckedAt": "2026-12-21T11:42:20+09:00",
+   "sourceTextSha256": "ba6b7e27e9f54de7c7fe3a41ec25f15c266820b852800f72826ca29349231cda",
    "reviewRequired": true,
-   "hash": "9ceef508f655e9eef0b572337ccbd490a42943786968e351173e6c226392f8a6",
+   "hash": "d5493726f83773a0d23ae649fe31716f2e1595ece1051f8b666297edc269ac79",
    "history": [
     {
      "at": "2026-12-16T14:15:47+09:00",
      "hash": "9ceef508f655e9eef0b572337ccbd490a42943786968e351173e6c226392f8a6",
      "title": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-21T11:42:32+09:00",
+     "hash": "d5493726f83773a0d23ae649fe31716f2e1595ece1051f8b666297edc269ac79",
+     "title": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고",
+     "status": "접수중"
     }
    ]
   },
@@ -33117,8 +33153,8 @@
    "end": "2026-12-30",
    "documentResult": "2027-01-12",
    "winnerDate": "2027-04-27",
-   "detailCheckedAt": "2026-12-17T01:20:02+09:00",
-   "sourceTextSha256": "3cda09a7ce6c523e3614ab2d19d2fad7c0b2f680804e46d33fcdd5ec91c88b95",
+   "detailCheckedAt": "2026-12-21T11:42:29+09:00",
+   "sourceTextSha256": "a503fc3ee56ad9de79b0b4eab15b0d6875fdafb22db56e8fdd11856c54d530af",
    "reviewRequired": true,
    "hash": "9b77d52dcec7c690e7206716a3aa0c5281f3ee011ab46ca01e8fbd0a5995148e",
    "history": [
@@ -33199,8 +33235,8 @@
    "end": "2027-01-08",
    "documentResult": "2027-01-18",
    "winnerDate": "2027-04-29",
-   "detailCheckedAt": "2026-12-17T01:20:00+09:00",
-   "sourceTextSha256": "bfd64d6c8e94ca8820b6457498ed5c462f1340cb61f52fb410a6aa4c1683433f",
+   "detailCheckedAt": "2026-12-21T11:42:27+09:00",
+   "sourceTextSha256": "ec08412d458380ae88c9044a96f3961239cfc6fae71b1d893dd8649fa66a4935",
    "reviewRequired": true,
    "hash": "b0e5644c5e79418fc4328168c6853a390b0a40558aecfd23bbb7f2da0a178dd3",
    "history": [
