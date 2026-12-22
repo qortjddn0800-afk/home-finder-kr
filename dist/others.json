@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T17:58:51+09:00",
+  "updatedAt": "2026-12-23T01:49:58+09:00",
   "verifiedAt": "2026-11-30T11:57:48+09:00",
   "notices": [
     {
@@ -5026,7 +5026,7 @@
       "winnerDate": "2027-03-18",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "aff7b3f523f90584823ef509041218a647a8e2783868df3f0e4d3b297da2a318",
-      "lastSeenAt": "2026-12-22T17:58:42+09:00",
+      "lastSeenAt": "2026-12-23T01:49:48+09:00",
       "version": 2,
       "history": [
         {
@@ -5053,7 +5053,7 @@
       "winnerDate": "2027-03-25",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "c7afb0cfee6240e11ad5a9f6be26db4595a42bf42824e79c1f301a4cd055c640",
-      "lastSeenAt": "2026-12-22T17:58:42+09:00",
+      "lastSeenAt": "2026-12-23T01:49:48+09:00",
       "version": 2,
       "history": [
         {
@@ -5305,7 +5305,7 @@
       "totalSupply": 900,
       "supplySource": "https://www.khug.or.kr/hug/homepage_file_upload/jeonse_notice_260930.pdf#page=2",
       "digest": "bbfbccd4e2204d7a47ad3b3abdab461ce3067015a29bf7b8d3daf4689675ffa8",
-      "lastSeenAt": "2026-12-22T17:58:51+09:00",
+      "lastSeenAt": "2026-12-23T01:49:58+09:00",
       "version": 1,
       "history": []
     },
@@ -5325,7 +5325,7 @@
       "winnerDate": "2027-03-16",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "3f258a0d1fcceb19fed497dd13644bfa90a229633f76301a2f09b94eefb2a1ab",
-      "lastSeenAt": "2026-12-22T17:58:42+09:00",
+      "lastSeenAt": "2026-12-23T01:49:48+09:00",
       "version": 1,
       "history": []
     },
@@ -5345,7 +5345,7 @@
       "winnerDate": "2027-02-19",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "f9dd16fc017d1bf6fcb342e5aa2cc4fc06830fa00657fa0cbbcf9d7ae9061880",
-      "lastSeenAt": "2026-12-22T17:58:42+09:00",
+      "lastSeenAt": "2026-12-23T01:49:48+09:00",
       "version": 1,
       "history": []
     },
@@ -5365,7 +5365,7 @@
       "winnerDate": null,
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "bfc422c2ce067005392bc39b7b643d0fa4aeca70c5c48a8c1e004c2f7ea878fd",
-      "lastSeenAt": "2026-12-22T17:58:42+09:00",
+      "lastSeenAt": "2026-12-23T01:49:48+09:00",
       "version": 1,
       "history": []
     },
@@ -7238,7 +7238,7 @@
       "winnerDate": "2026-12-11",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "2d917dbb747f72d7172e3bde183ac5aa3f106149c7604b3e91ec420f4b6d1a65",
-      "lastSeenAt": "2026-12-22T17:58:42+09:00",
+      "lastSeenAt": "2026-12-23T01:49:48+09:00",
       "version": 1,
       "history": []
     },
@@ -7258,7 +7258,7 @@
       "winnerDate": null,
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "e52f55a13dfb034bad4c8d3fbe8aca14ac0ae4c40cd3328bf5374a3a5a125f82",
-      "lastSeenAt": "2026-12-22T17:58:42+09:00",
+      "lastSeenAt": "2026-12-23T01:49:48+09:00",
       "version": 1,
       "history": []
     },
@@ -8104,7 +8104,7 @@
       "winnerDate": "2027-05-31",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "deb0a996056cc4e95ef9eb1027135c40650f22872c9a271f20779747750eba95",
-      "lastSeenAt": "2026-12-22T17:58:42+09:00",
+      "lastSeenAt": "2026-12-23T01:49:48+09:00",
       "version": 1,
       "history": []
     },
@@ -8124,7 +8124,27 @@
       "winnerDate": "2027-07-16",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "d228cdf910d4a1e5ad4352616c79ad7171bbb0bc29be6e5afce859713be9a584",
-      "lastSeenAt": "2026-12-22T17:58:42+09:00",
+      "lastSeenAt": "2026-12-23T01:49:48+09:00",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "sh-315353",
+      "agency": "SH",
+      "title": "2026-2차 희망하우징(공공기숙사) 입주자 모집공고(2026. 9. 17.) 당첨자 및 예비자 발표",
+      "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315353",
+      "region": "서울",
+      "published": "2026-12-22",
+      "start": null,
+      "end": null,
+      "status": "모집마감",
+      "units": [],
+      "attachments": [],
+      "type": "희망하우징",
+      "winnerDate": "2026-12-14",
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
+      "digest": "91f64b712d77ac8a8a3159091f129bef1648f9a72f4f7444803504d26b1651c3",
+      "lastSeenAt": "2026-12-23T01:49:48+09:00",
       "version": 1,
       "history": []
     }
@@ -8132,16 +8152,17 @@
   "sources": [
     {
       "agency": "서울시 청년안심주택",
-      "status": "수집 성공",
+      "status": "수집 실패",
       "updatedAt": "2026-12-22T17:56:51+09:00",
-      "attemptedAt": "2026-12-22T17:54:21+09:00",
-      "count": 10
+      "attemptedAt": "2026-12-23T01:46:11+09:00",
+      "count": 10,
+      "error": "공식 서버 연결 실패"
     },
     {
       "agency": "GH",
       "status": "수집 실패",
       "updatedAt": "2026-12-21T18:47:25+09:00",
-      "attemptedAt": "2026-12-22T17:56:51+09:00",
+      "attemptedAt": "2026-12-23T01:48:36+09:00",
       "count": 20,
       "error": "공식 서버 연결 실패"
     },
@@ -8149,20 +8170,20 @@
       "agency": "마이홈",
       "status": "인증키 필요",
       "updatedAt": null,
-      "attemptedAt": "2026-12-22T17:58:51+09:00"
+      "attemptedAt": "2026-12-23T01:49:58+09:00"
     },
     {
       "agency": "HUG",
       "status": "수집 성공",
-      "updatedAt": "2026-12-22T17:58:51+09:00",
-      "attemptedAt": "2026-12-22T17:58:42+09:00",
+      "updatedAt": "2026-12-23T01:49:58+09:00",
+      "attemptedAt": "2026-12-23T01:49:48+09:00",
       "count": 1
     },
     {
       "agency": "SH",
       "status": "수집 성공",
-      "updatedAt": "2026-12-22T17:58:42+09:00",
-      "attemptedAt": "2026-12-22T17:58:41+09:00",
+      "updatedAt": "2026-12-23T01:49:48+09:00",
+      "attemptedAt": "2026-12-23T01:49:45+09:00",
       "count": 10
     },
     {
