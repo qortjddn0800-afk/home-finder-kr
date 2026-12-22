@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T04:50:37+09:00",
+ "updatedAt": "2026-12-22T11:09:44+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -1065,8 +1065,8 @@
    "start": null,
    "end": null,
    "supersededBy": "2015122300021182",
-   "detailCheckedAt": "2026-12-17T19:36:00+09:00",
-   "sourceTextSha256": "2143ffde5e3340f3f8803b29fd318d3e7c8dbb71d9a3dde99db189bb45efe552",
+   "detailCheckedAt": "2026-12-22T11:09:37+09:00",
+   "sourceTextSha256": "088e8065174490a87285f943abb2dfaa94509298952ed76ace1fa2dc1e907b8e",
    "reviewRequired": true,
    "hash": "6ec2254cb3537c0ac4e0f3af8d6e5f787841ee84c9a3d80df0bc0fa44bcbb49e",
    "history": [
@@ -4143,8 +4143,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-22T04:50:02+09:00",
-   "sourceTextSha256": "9778cd4781d80ad887ae03ea9f8a212e1dc41e57ee840607dd81a786e867c113",
+   "detailCheckedAt": "2026-12-22T11:09:10+09:00",
+   "sourceTextSha256": "7685a8cffd95d7bc2a49c6f0a63d6bc712a87aa7b5ff45674ebab5b720756500",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -4812,8 +4812,8 @@
    "end": "2026-12-03",
    "documentResult": "2026-12-07",
    "winnerDate": "2027-03-11",
-   "detailCheckedAt": "2026-12-17T12:34:23+09:00",
-   "sourceTextSha256": "675b77d092e63d49adabc8995ed1cf3ef9071f39aa74f895e7dacb0151d389b3",
+   "detailCheckedAt": "2026-12-22T11:09:20+09:00",
+   "sourceTextSha256": "aecdb48cbfad85dd251b0ca0297675f7b6299825159384946f78b751aa3b36eb",
    "reviewRequired": true,
    "hash": "8ee9bae9c1ebfedc8dc31bfa64262e0c952ea695879ad875222ed872c97f0909",
    "history": [
@@ -4897,8 +4897,8 @@
    "start": null,
    "end": null,
    "supersededBy": "2015122300021134",
-   "detailCheckedAt": "2026-12-17T12:34:31+09:00",
-   "sourceTextSha256": "948a7232d8be530d62f62b55936af97e6651daf7efcc4be55ef7d0742268f7ef",
+   "detailCheckedAt": "2026-12-22T11:09:27+09:00",
+   "sourceTextSha256": "2832e79989343bb608bdb0bdd170b77b6395cad2c209a10b36d4a791e039d25b",
    "reviewRequired": true,
    "hash": "4df0c4229309107eb17b697d87c12ac9443056a8ecf37646c2402ff9590cfc67",
    "history": [
@@ -4975,8 +4975,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-17T12:34:27+09:00",
-   "sourceTextSha256": "9758ad7a9773edea815dbb71490674969dae2b26aaa978055b2cd0749c41ad9e",
+   "detailCheckedAt": "2026-12-22T11:09:23+09:00",
+   "sourceTextSha256": "b791ee651e7794e8fc226ad5377c390fadf717b689b9d07f88daef6727873559",
    "reviewRequired": true,
    "hash": "58b54ebad6f6c18da473fccf0aded160929ea7fbb9755451ef8377232567d946",
    "history": [
@@ -5068,8 +5068,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-22T04:49:58+09:00",
-   "sourceTextSha256": "83851991adaac33c824ec7d32236e30d0fb91ec86d2e99099881265f5f5590b1",
+   "detailCheckedAt": "2026-12-22T11:09:06+09:00",
+   "sourceTextSha256": "85d7dc76d77cf03bfa614aa91d26a2eeed54175b6c57c75029f6d7f985e6d4cd",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -5268,8 +5268,8 @@
    "start": "2026-12-02",
    "end": "2026-12-03",
    "winnerDate": "2026-12-08",
-   "detailCheckedAt": "2026-12-17T12:34:34+09:00",
-   "sourceTextSha256": "baf65db0d53e49620ce11fca1ce5391a3622a2f108dad09773733bfcae6cdda0",
+   "detailCheckedAt": "2026-12-22T11:09:30+09:00",
+   "sourceTextSha256": "7dcb01da584c5910814ef3b9967b1e0d065597ca339f34ce9f5b571b6522aff6",
    "reviewRequired": true,
    "hash": "8e98d865782d5b116a052fedb1b670bfa96b9e37808dc342df5053e711b15b40",
    "history": [
@@ -5951,8 +5951,8 @@
    "end": "2026-12-09",
    "documentResult": "2026-12-23",
    "winnerDate": "2027-03-31",
-   "detailCheckedAt": "2026-12-17T19:36:03+09:00",
-   "sourceTextSha256": "e8968f0abf7b3be5321f8dcfe6118a9559d1ef41fc44727bf100f767695bd2a3",
+   "detailCheckedAt": "2026-12-22T11:09:41+09:00",
+   "sourceTextSha256": "03f3a25b433042f8d2cac2b59eb5adf805aed5176fa5549120d76ba2289c45fe",
    "reviewRequired": true,
    "hash": "5f64d00f74fe99deeb37ce78acc9c707db837a6c78f8d99bfeaa43f4b6d75b5f",
    "history": [
@@ -9104,8 +9104,8 @@
    "documentResult": "2026-12-23",
    "winnerDate": "2027-03-31",
    "supersededBy": "2015122300021111",
-   "detailCheckedAt": "2026-12-17T19:36:07+09:00",
-   "sourceTextSha256": "472b7690ca50994c396e68ca9370416336ace9529e1f9e2d6b750e3c25cfc7d6",
+   "detailCheckedAt": "2026-12-22T11:09:44+09:00",
+   "sourceTextSha256": "47e80f373170560fd5c783976273132379aab68496a0a58cfd90f2ca92ddd3be",
    "reviewRequired": true,
    "hash": "a6bb076eb8feed58402df6e07b671770b6d4739c38eae92bd52d54a404717709",
    "history": [
@@ -29754,12 +29754,12 @@
     "title": "구미인의 50년 공공임대주택 예비입주자 모집 공고",
     "published": "2026-12-04",
     "postingEnd": "2026-12-22",
-    "status": "공고중",
+    "status": "접수중",
     "region": "경상북도",
     "type": "공공임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021164&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수중",
    "title": "구미인의 50년 공공임대주택 예비입주자 모집 공고",
    "units": [
     {
@@ -29794,16 +29794,22 @@
    "end": "2026-12-22",
    "documentResult": "2026-12-29",
    "winnerDate": "2027-02-19",
-   "detailCheckedAt": "2026-12-18T09:44:30+09:00",
-   "sourceTextSha256": "b1c8006dd6fbf2753a0a404f9fbb52bee49d677c6f4f8c1252833a278af52ee8",
+   "detailCheckedAt": "2026-12-22T11:09:13+09:00",
+   "sourceTextSha256": "523b0bc2f7525977024682bddaa3d4b5d8e10eda8aa886cfc8b46a94d45d4748",
    "reviewRequired": true,
-   "hash": "901c7e50b15660a7fedd07cf4b9485c221e4155dd3ca99e807d570aff4f11011",
+   "hash": "ea1d37161c4eb92f1345e0e612a0f51193b729d4045b480d073d3437cf43a154",
    "history": [
     {
      "at": "2026-12-04T11:30:53+09:00",
      "hash": "901c7e50b15660a7fedd07cf4b9485c221e4155dd3ca99e807d570aff4f11011",
      "title": "구미인의 50년 공공임대주택 예비입주자 모집 공고",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-22T11:09:44+09:00",
+     "hash": "ea1d37161c4eb92f1345e0e612a0f51193b729d4045b480d073d3437cf43a154",
+     "title": "구미인의 50년 공공임대주택 예비입주자 모집 공고",
+     "status": "접수중"
     }
    ]
   },
@@ -30219,8 +30225,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-17T12:34:38+09:00",
-   "sourceTextSha256": "406fba3b707ee143de0ea0115c524fec50cd7e4d6a82350c6ac1a46271bc8bab",
+   "detailCheckedAt": "2026-12-22T11:09:34+09:00",
+   "sourceTextSha256": "f497b309a347899fbf3327dc0e4aac97f3ee6d1aa2382fa84d1edc005a115dc2",
    "reviewRequired": true,
    "hash": "c32c5e7a3d7017c44c7d4f56f5811b2c54451d250e688a6e2c8bbf223f5a7dc2",
    "history": [
@@ -31597,12 +31603,12 @@
     "title": "전주평화1 영구임대주택 입주자격완화 예비입주자 모집 공고",
     "published": "2026-12-14",
     "postingEnd": "2026-12-22",
-    "status": "공고중",
+    "status": "접수중",
     "region": "전북특별자치도",
     "type": "영구임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021175&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수중",
    "title": "전주평화1 영구임대주택 입주자격완화 예비입주자 모집 공고",
    "units": [
     {
@@ -31636,16 +31642,22 @@
    "start": "2026-12-22",
    "end": "2026-12-22",
    "winnerDate": "2027-03-17",
-   "detailCheckedAt": "2026-12-21T01:10:01+09:00",
-   "sourceTextSha256": "a4f0880c2b9f41af51f4c7c009ab301c42cadec37e013205423fadf906f4d549",
+   "detailCheckedAt": "2026-12-22T11:09:17+09:00",
+   "sourceTextSha256": "a7e2fec076ec392a23b0f48c9ca24475409dda136c6c666b19170e95f9e8c59f",
    "reviewRequired": true,
-   "hash": "094d5751fa3b8c63572f8cb716be42c28bc1f3e6b733291d272d94cf5706759c",
+   "hash": "7865eea96df03d5045e8015a1e4b6cd432e0374b72e10cef6a4b69787a7ac809",
    "history": [
     {
      "at": "2026-12-14T23:09:32+09:00",
      "hash": "094d5751fa3b8c63572f8cb716be42c28bc1f3e6b733291d272d94cf5706759c",
      "title": "전주평화1 영구임대주택 입주자격완화 예비입주자 모집 공고",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-22T11:09:44+09:00",
+     "hash": "7865eea96df03d5045e8015a1e4b6cd432e0374b72e10cef6a4b69787a7ac809",
+     "title": "전주평화1 영구임대주택 입주자격완화 예비입주자 모집 공고",
+     "status": "접수중"
     }
    ]
   },
