@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:12:58+09:00",
+  "updatedAt": "2026-12-22T17:58:51+09:00",
   "verifiedAt": "2026-11-30T11:57:48+09:00",
   "notices": [
     {
@@ -5026,7 +5026,7 @@
       "winnerDate": "2027-03-18",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "aff7b3f523f90584823ef509041218a647a8e2783868df3f0e4d3b297da2a318",
-      "lastSeenAt": "2026-12-22T11:12:49+09:00",
+      "lastSeenAt": "2026-12-22T17:58:42+09:00",
       "version": 2,
       "history": [
         {
@@ -5053,7 +5053,7 @@
       "winnerDate": "2027-03-25",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "c7afb0cfee6240e11ad5a9f6be26db4595a42bf42824e79c1f301a4cd055c640",
-      "lastSeenAt": "2026-12-22T11:12:49+09:00",
+      "lastSeenAt": "2026-12-22T17:58:42+09:00",
       "version": 2,
       "history": [
         {
@@ -5188,7 +5188,7 @@
       "winnerDate": "2027-01-26",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "737117321aa75b6fb448e12a67897419f6db95db12828ab93755dbdfe621ddde",
-      "lastSeenAt": "2026-12-22T11:12:49+09:00",
+      "lastSeenAt": "2026-12-22T17:58:42+09:00",
       "version": 2,
       "history": [
         {
@@ -5305,7 +5305,7 @@
       "totalSupply": 900,
       "supplySource": "https://www.khug.or.kr/hug/homepage_file_upload/jeonse_notice_260930.pdf#page=2",
       "digest": "bbfbccd4e2204d7a47ad3b3abdab461ce3067015a29bf7b8d3daf4689675ffa8",
-      "lastSeenAt": "2026-12-22T11:12:58+09:00",
+      "lastSeenAt": "2026-12-22T17:58:51+09:00",
       "version": 1,
       "history": []
     },
@@ -5325,7 +5325,7 @@
       "winnerDate": "2027-03-16",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "3f258a0d1fcceb19fed497dd13644bfa90a229633f76301a2f09b94eefb2a1ab",
-      "lastSeenAt": "2026-12-22T11:12:49+09:00",
+      "lastSeenAt": "2026-12-22T17:58:42+09:00",
       "version": 1,
       "history": []
     },
@@ -5345,7 +5345,7 @@
       "winnerDate": "2027-02-19",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "f9dd16fc017d1bf6fcb342e5aa2cc4fc06830fa00657fa0cbbcf9d7ae9061880",
-      "lastSeenAt": "2026-12-22T11:12:49+09:00",
+      "lastSeenAt": "2026-12-22T17:58:42+09:00",
       "version": 1,
       "history": []
     },
@@ -5365,7 +5365,7 @@
       "winnerDate": null,
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "bfc422c2ce067005392bc39b7b643d0fa4aeca70c5c48a8c1e004c2f7ea878fd",
-      "lastSeenAt": "2026-12-22T11:12:49+09:00",
+      "lastSeenAt": "2026-12-22T17:58:42+09:00",
       "version": 1,
       "history": []
     },
@@ -7238,7 +7238,7 @@
       "winnerDate": "2026-12-11",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "2d917dbb747f72d7172e3bde183ac5aa3f106149c7604b3e91ec420f4b6d1a65",
-      "lastSeenAt": "2026-12-22T11:12:49+09:00",
+      "lastSeenAt": "2026-12-22T17:58:42+09:00",
       "version": 1,
       "history": []
     },
@@ -7258,7 +7258,7 @@
       "winnerDate": null,
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "e52f55a13dfb034bad4c8d3fbe8aca14ac0ae4c40cd3328bf5374a3a5a125f82",
-      "lastSeenAt": "2026-12-22T11:12:49+09:00",
+      "lastSeenAt": "2026-12-22T17:58:42+09:00",
       "version": 1,
       "history": []
     },
@@ -7271,7 +7271,7 @@
       "published": "2026-12-17",
       "start": "2026-12-21T10:00:00+09:00",
       "end": "2026-12-21T23:00:00+09:00",
-      "status": "접수예정",
+      "status": "마감",
       "units": [
         {
           "complex": "상봉역 상봉동양엔파트",
@@ -7338,10 +7338,17 @@
       "reviewNeeded": true,
       "documentResult": "2026-12-22T16:00:00+09:00",
       "scheduleSource": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6945&menuNo=400008&optn1=2026-12-17",
-      "digest": "0a6f24827bde9e49c6028d9704a7f72d67c8a5431d719b89c9dc9651dd919566",
-      "lastSeenAt": "2026-12-20T13:59:58+09:00",
-      "version": 1,
-      "history": []
+      "digest": "475f90d38515ac47345925437e3d69cfd2976c37475cab90edf485b185174b88",
+      "lastSeenAt": "2026-12-22T17:56:51+09:00",
+      "version": 2,
+      "history": [
+        {
+          "at": "2026-12-20T13:59:58+09:00",
+          "digest": "0a6f24827bde9e49c6028d9704a7f72d67c8a5431d719b89c9dc9651dd919566",
+          "title": "[민간임대] 상봉역 상봉동양엔파트 추가모집공고",
+          "status": "접수예정"
+        }
+      ]
     },
     {
       "id": "seoul-6944",
@@ -7352,7 +7359,7 @@
       "published": "2026-12-17",
       "start": "2026-12-21T00:00:00+09:00",
       "end": "2026-12-22T23:00:00+09:00",
-      "status": "접수예정",
+      "status": "접수중",
       "units": [
         {
           "complex": "숭곡초교역(예정) 성북 펠릭스",
@@ -7413,10 +7420,17 @@
       "scheduleSource": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6944&menuNo=400008&optn1=2026-12-17",
       "applyUrl": "https://naver.me/FqIA6dOe",
       "applyLinkKind": "공고 지정 신청 경로",
-      "digest": "59d04986031a394bfaad5d34c9127f0ddb72c2112ad798afa3aea3f84c27e196",
-      "lastSeenAt": "2026-12-20T13:59:58+09:00",
-      "version": 1,
-      "history": []
+      "digest": "da77bbf70059978b4f02c6e77f3c386141faa243d24460726b57bb8861dbe50b",
+      "lastSeenAt": "2026-12-22T17:56:51+09:00",
+      "version": 2,
+      "history": [
+        {
+          "at": "2026-12-20T13:59:58+09:00",
+          "digest": "59d04986031a394bfaad5d34c9127f0ddb72c2112ad798afa3aea3f84c27e196",
+          "title": "[민간임대] 숭곡초교역(예정) 성북펠릭스 추가모집공고",
+          "status": "접수예정"
+        }
+      ]
     },
     {
       "id": "seoul-6943",
@@ -7427,7 +7441,7 @@
       "published": "2026-12-17",
       "start": "2026-12-21T10:00:00+09:00",
       "end": "2026-12-21T18:00:00+09:00",
-      "status": "접수예정",
+      "status": "마감",
       "units": [
         {
           "complex": "노량진역 더써밋타워",
@@ -7492,10 +7506,17 @@
       "scheduleSource": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6943&menuNo=400008&optn1=2026-12-17",
       "applyUrl": "https://thesummittower.co.kr/",
       "applyLinkKind": "사업자 홈페이지",
-      "digest": "3b831e4a7cd7a8b42da6a599e5456a29c082af73c88a79cfb5083b0dd4e3b58e",
-      "lastSeenAt": "2026-12-20T13:59:58+09:00",
-      "version": 1,
-      "history": []
+      "digest": "369075577478e0a6bca3274c84014023b09dff120db0d96ea3c268dfb8f2441b",
+      "lastSeenAt": "2026-12-22T17:56:51+09:00",
+      "version": 2,
+      "history": [
+        {
+          "at": "2026-12-20T13:59:58+09:00",
+          "digest": "3b831e4a7cd7a8b42da6a599e5456a29c082af73c88a79cfb5083b0dd4e3b58e",
+          "title": "[민간임대] 노량진역 더써밋타워 추가모집공고",
+          "status": "접수예정"
+        }
+      ]
     },
     {
       "id": "seoul-6942",
@@ -7506,7 +7527,7 @@
       "published": "2026-12-17",
       "start": "2026-12-21T10:00:00+09:00",
       "end": "2026-12-22T23:00:00+09:00",
-      "status": "접수예정",
+      "status": "접수중",
       "units": [
         {
           "complex": "연신내역 루체스테이션",
@@ -7567,10 +7588,17 @@
       "scheduleSource": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6942&menuNo=400008&optn1=2026-12-17",
       "applyUrl": "https://naver.me/FQurRkGs",
       "applyLinkKind": "공고 지정 신청 경로",
-      "digest": "a8dae2788c194937125ffc3954d77d4ef38185f64253bcac5c3d1bc9fb98dc30",
-      "lastSeenAt": "2026-12-20T13:59:58+09:00",
-      "version": 1,
-      "history": []
+      "digest": "ea80b00a3a83aa4c24473e278989030904fda414c8ab97cec54a5931882b60ca",
+      "lastSeenAt": "2026-12-22T17:56:51+09:00",
+      "version": 2,
+      "history": [
+        {
+          "at": "2026-12-20T13:59:58+09:00",
+          "digest": "a8dae2788c194937125ffc3954d77d4ef38185f64253bcac5c3d1bc9fb98dc30",
+          "title": "[민간임대] 연신내역 루체스테이션 추가모집공고",
+          "status": "접수예정"
+        }
+      ]
     },
     {
       "id": "seoul-6941",
@@ -7581,7 +7609,7 @@
       "published": "2026-12-17",
       "start": "2026-12-21T09:00:00+09:00",
       "end": "2026-12-23T17:00:00+09:00",
-      "status": "접수예정",
+      "status": "접수중",
       "units": [
         {
           "complex": "미아사거리역 미아 헤리츠타워",
@@ -7634,10 +7662,17 @@
       "scheduleSource": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6941&menuNo=400008&optn1=2026-12-17",
       "applyUrl": "https://naver.me/GIIkBuu3",
       "applyLinkKind": "공고 지정 신청 경로",
-      "digest": "024cb59e48c602c97d2fda4c757cffc7fe7ea5a9a035c6a9c065e44ea04f07b4",
-      "lastSeenAt": "2026-12-20T13:59:58+09:00",
-      "version": 1,
-      "history": []
+      "digest": "ee219f7b425708a3adff9f5c08452335fe0b8f188df3dde9ad1ec2723bf76c06",
+      "lastSeenAt": "2026-12-22T17:56:51+09:00",
+      "version": 2,
+      "history": [
+        {
+          "at": "2026-12-20T13:59:58+09:00",
+          "digest": "024cb59e48c602c97d2fda4c757cffc7fe7ea5a9a035c6a9c065e44ea04f07b4",
+          "title": "[민간임대] 미아사거리역 미아 헤리츠타워 추가모집공고",
+          "status": "접수예정"
+        }
+      ]
     },
     {
       "id": "seoul-6940",
@@ -7648,7 +7683,7 @@
       "published": "2026-12-17",
       "start": "2026-12-21T10:00:00+09:00",
       "end": "2026-12-21T18:00:00+09:00",
-      "status": "접수예정",
+      "status": "마감",
       "units": [
         {
           "complex": "노량진역 한강더퍼스트타워",
@@ -7701,10 +7736,17 @@
       "scheduleSource": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6940&menuNo=400008&optn1=2026-12-17",
       "applyUrl": "https://thefirsttower.imweb.me/",
       "applyLinkKind": "사업자 홈페이지",
-      "digest": "68c21fb8c54da168fa0f257b45f3c0453d4c8277efc480222db3fd72b29783d3",
-      "lastSeenAt": "2026-12-20T13:59:58+09:00",
-      "version": 1,
-      "history": []
+      "digest": "72f6747f9dfa00823e96cd07b565d55166418c8c99fd7a9590f32061917f1c59",
+      "lastSeenAt": "2026-12-22T17:56:51+09:00",
+      "version": 2,
+      "history": [
+        {
+          "at": "2026-12-20T13:59:58+09:00",
+          "digest": "68c21fb8c54da168fa0f257b45f3c0453d4c8277efc480222db3fd72b29783d3",
+          "title": "[민간임대] 노량진역 한강더퍼스트타워 추가모집공고",
+          "status": "접수예정"
+        }
+      ]
     },
     {
       "id": "seoul-6939",
@@ -7715,7 +7757,7 @@
       "published": "2026-12-17",
       "start": "2026-12-21T10:00:00+09:00",
       "end": "2026-12-21T16:00:00+09:00",
-      "status": "접수예정",
+      "status": "마감",
       "units": [
         {
           "complex": "강변역 비바힐스 강변",
@@ -7776,10 +7818,17 @@
       "scheduleSource": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6939&menuNo=400008&optn1=2026-12-17",
       "applyUrl": "https://naver.me/Fpwqxrrm",
       "applyLinkKind": "공고 지정 신청 경로",
-      "digest": "2435f7637ad4c6b710193c0aa63f10c4bd15f67e76e9f59c3bd11b1e3c14459f",
-      "lastSeenAt": "2026-12-20T13:59:58+09:00",
-      "version": 1,
-      "history": []
+      "digest": "bde792dedf6ecfc9ed54d489b089aca0235e0455bb3e3552fadf5c2f398a1fb0",
+      "lastSeenAt": "2026-12-22T17:56:51+09:00",
+      "version": 2,
+      "history": [
+        {
+          "at": "2026-12-20T13:59:58+09:00",
+          "digest": "2435f7637ad4c6b710193c0aa63f10c4bd15f67e76e9f59c3bd11b1e3c14459f",
+          "title": "[민간임대] 강변역 비바힐스강변 추가모집공고",
+          "status": "접수예정"
+        }
+      ]
     },
     {
       "id": "seoul-6938",
@@ -7790,7 +7839,7 @@
       "published": "2026-12-17",
       "start": "2026-12-18T00:00:00+09:00",
       "end": "2026-12-21T23:00:00+09:00",
-      "status": "접수중",
+      "status": "마감",
       "units": [
         {
           "complex": "아차산역 백악관타워",
@@ -7863,10 +7912,17 @@
       "scheduleSource": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6938&menuNo=400008&optn1=2026-12-17",
       "applyUrl": "https://naver.me/5zU9IvuR",
       "applyLinkKind": "공고 지정 신청 경로",
-      "digest": "febfbde7ece19ce55dd325d68b798688b19920affac689452a72fb7c88510700",
-      "lastSeenAt": "2026-12-20T13:59:58+09:00",
-      "version": 1,
-      "history": []
+      "digest": "5841d344ff11a86d9a9bf48dd0d257bf9a00f7a135d9c89b97bef75fcfb2b57f",
+      "lastSeenAt": "2026-12-22T17:56:51+09:00",
+      "version": 2,
+      "history": [
+        {
+          "at": "2026-12-20T13:59:58+09:00",
+          "digest": "febfbde7ece19ce55dd325d68b798688b19920affac689452a72fb7c88510700",
+          "title": "[민간임대] 아차산역 백악관타워 추가모집공고",
+          "status": "접수중"
+        }
+      ]
     },
     {
       "id": "seoul-6937",
@@ -7877,7 +7933,7 @@
       "published": "2026-12-17",
       "start": "2026-12-18T10:00:00+09:00",
       "end": "2026-12-21T10:00:00+09:00",
-      "status": "접수중",
+      "status": "마감",
       "units": [
         {
           "complex": "왕십리역 라봄성동",
@@ -7944,15 +8000,21 @@
       "reviewNeeded": true,
       "documentResult": "2026-12-23T13:00:00+09:00",
       "scheduleSource": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6937&menuNo=400008&optn1=2026-12-17",
-      "digest": "7c76a55f2501dcad3c3d71c766ed9a802a2785c9bc1d564196b37a9128a0961e",
-      "lastSeenAt": "2026-12-20T13:59:58+09:00",
-      "version": 2,
+      "digest": "678dc22db912983f111726e2ed643aae8041d2e436d3485a7d31bb083d8ece81",
+      "lastSeenAt": "2026-12-22T17:56:51+09:00",
+      "version": 3,
       "history": [
         {
           "at": "2026-12-18T09:46:57+09:00",
           "digest": "a078277c629a316c7fb085e95cb3b61553b1de3e6c756967a6cf1e1d2d189a05",
           "title": "[민간임대] 왕십리역 라봄성동 추가모집공고",
           "status": "접수예정"
+        },
+        {
+          "at": "2026-12-20T13:59:58+09:00",
+          "digest": "7c76a55f2501dcad3c3d71c766ed9a802a2785c9bc1d564196b37a9128a0961e",
+          "title": "[민간임대] 왕십리역 라봄성동 추가모집공고",
+          "status": "접수중"
         }
       ]
     },
@@ -7965,7 +8027,7 @@
       "published": "2026-12-17",
       "start": "2026-12-21T00:00:00+09:00",
       "end": "2026-12-21T23:00:00+09:00",
-      "status": "접수예정",
+      "status": "마감",
       "units": [
         {
           "complex": "연신내역 더스튜디오 163(THE STUDIO 163)",
@@ -8014,10 +8076,17 @@
       "scheduleSource": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6936&menuNo=400008&optn1=2026-12-17",
       "applyUrl": "https://naver.me/GJZINjgj",
       "applyLinkKind": "공고 지정 신청 경로",
-      "digest": "185f67a6438e6df2cc966a272ae21db178e13a07b0a211196447a27e0d15b2ea",
-      "lastSeenAt": "2026-12-20T13:59:58+09:00",
-      "version": 1,
-      "history": []
+      "digest": "b028e74127834509b399e97d611dd6297fa85f8545446937d748b9c96a6579cf",
+      "lastSeenAt": "2026-12-22T17:56:51+09:00",
+      "version": 2,
+      "history": [
+        {
+          "at": "2026-12-20T13:59:58+09:00",
+          "digest": "185f67a6438e6df2cc966a272ae21db178e13a07b0a211196447a27e0d15b2ea",
+          "title": "[민간임대] 연신내역 더스튜디오163 추가모집공고",
+          "status": "접수예정"
+        }
+      ]
     },
     {
       "id": "sh-315160",
@@ -8035,7 +8104,7 @@
       "winnerDate": "2027-05-31",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "deb0a996056cc4e95ef9eb1027135c40650f22872c9a271f20779747750eba95",
-      "lastSeenAt": "2026-12-22T11:12:49+09:00",
+      "lastSeenAt": "2026-12-22T17:58:42+09:00",
       "version": 1,
       "history": []
     },
@@ -8055,7 +8124,7 @@
       "winnerDate": "2027-07-16",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "d228cdf910d4a1e5ad4352616c79ad7171bbb0bc29be6e5afce859713be9a584",
-      "lastSeenAt": "2026-12-22T11:12:49+09:00",
+      "lastSeenAt": "2026-12-22T17:58:42+09:00",
       "version": 1,
       "history": []
     }
@@ -8063,17 +8132,16 @@
   "sources": [
     {
       "agency": "서울시 청년안심주택",
-      "status": "수집 실패",
-      "updatedAt": "2026-12-20T13:59:58+09:00",
-      "attemptedAt": "2026-12-22T11:09:45+09:00",
-      "count": 10,
-      "error": "공식 서버 연결 실패"
+      "status": "수집 성공",
+      "updatedAt": "2026-12-22T17:56:51+09:00",
+      "attemptedAt": "2026-12-22T17:54:21+09:00",
+      "count": 10
     },
     {
       "agency": "GH",
       "status": "수집 실패",
       "updatedAt": "2026-12-21T18:47:25+09:00",
-      "attemptedAt": "2026-12-22T11:12:10+09:00",
+      "attemptedAt": "2026-12-22T17:56:51+09:00",
       "count": 20,
       "error": "공식 서버 연결 실패"
     },
@@ -8081,20 +8149,20 @@
       "agency": "마이홈",
       "status": "인증키 필요",
       "updatedAt": null,
-      "attemptedAt": "2026-12-22T11:12:58+09:00"
+      "attemptedAt": "2026-12-22T17:58:51+09:00"
     },
     {
       "agency": "HUG",
       "status": "수집 성공",
-      "updatedAt": "2026-12-22T11:12:58+09:00",
-      "attemptedAt": "2026-12-22T11:12:49+09:00",
+      "updatedAt": "2026-12-22T17:58:51+09:00",
+      "attemptedAt": "2026-12-22T17:58:42+09:00",
       "count": 1
     },
     {
       "agency": "SH",
       "status": "수집 성공",
-      "updatedAt": "2026-12-22T11:12:49+09:00",
-      "attemptedAt": "2026-12-22T11:12:46+09:00",
+      "updatedAt": "2026-12-22T17:58:42+09:00",
+      "attemptedAt": "2026-12-22T17:58:41+09:00",
       "count": 10
     },
     {
