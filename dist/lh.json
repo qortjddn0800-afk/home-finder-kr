@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T11:20:15+09:00",
+ "updatedAt": "2026-12-23T18:08:51+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -72,8 +72,8 @@
    "start": "2026-12-15",
    "end": "2027-01-15",
    "winnerDate": "2027-04-27",
-   "detailCheckedAt": "2026-12-18T09:44:22+09:00",
-   "sourceTextSha256": "507963a0e3c202d93f0bd0be5822d55c40fdcbeea00dbb71c75df9f6c33761d7",
+   "detailCheckedAt": "2026-12-23T18:08:44+09:00",
+   "sourceTextSha256": "1dee648d67a72216dd790c45a99630f5bc6348a28288ca6df8e26315f115b9d1",
    "reviewRequired": true,
    "hash": "e8e71ce3738418b67acc51c9ad7db35ff73b3b2275d5edf736c6e68018bb7b14",
    "history": [
@@ -4155,8 +4155,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-23T11:19:44+09:00",
-   "sourceTextSha256": "ccdca36211c08ae6fa6dc1bac1f614b226104ae2ec230fd564e2ac3638aa1667",
+   "detailCheckedAt": "2026-12-23T18:08:18+09:00",
+   "sourceTextSha256": "80bdc14ef1c7cf4511664599d78bcc4aab9dcf1587d1d13d2ae6c87c7fafefaa",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -4291,8 +4291,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-18T09:44:25+09:00",
-   "sourceTextSha256": "2830b7ce5b206f508e51e01f62957633ced4303f25f80f3378384fb444e52e2f",
+   "detailCheckedAt": "2026-12-23T18:08:48+09:00",
+   "sourceTextSha256": "d74ea12de314f50a4dc67be29c1424e798fda0e4901fe588c72d0bc2b4034b6a",
    "reviewRequired": true,
    "hash": "6447cb7301f78979e0a391a06af516143d05257923fdc32b554d82fe83213272",
    "history": [
@@ -5080,8 +5080,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-23T11:19:40+09:00",
-   "sourceTextSha256": "a1fb2ecc359a2c009401dca72317525e2741bd2f166adcc549ae5cb877d21c42",
+   "detailCheckedAt": "2026-12-23T18:08:14+09:00",
+   "sourceTextSha256": "e93eb8cd6953d555f3787050cd128ee52252b17ce5c631ae65690dd08907839d",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -29196,12 +29196,12 @@
     "title": "고흥도양 통합공공임대(고령자복지주택) 최초 입주자모집(2026.12.03.공고)",
     "published": "2026-12-03",
     "postingEnd": "2026-12-23",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "전남광주통합특별시",
     "type": "통합공공임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021116&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "고흥도양 통합공공임대(고령자복지주택) 최초 입주자모집(2026.12.03.공고)",
    "units": [
     {
@@ -29302,10 +29302,10 @@
    "end": "2026-12-23",
    "documentResult": "2027-01-05",
    "winnerDate": "2027-04-20",
-   "detailCheckedAt": "2026-12-18T15:35:21+09:00",
-   "sourceTextSha256": "61244821f47c772468ef92bb024348708c817f1369bc02982779a780d97e4a86",
+   "detailCheckedAt": "2026-12-23T18:08:24+09:00",
+   "sourceTextSha256": "0743e6f497a391ab379cde661b5e870dbe41e52675448ed050670ccf0f0f6499",
    "reviewRequired": true,
-   "hash": "144720a1bb2d918274f168ed2607c8f75c90d1326fcd593d7fa2505bb79a1919",
+   "hash": "db995029a70186a3c4ecd6600ca3a128eb4af0789727d7b2b9bf196c4f31557f",
    "history": [
     {
      "at": "2026-12-03T16:36:17+09:00",
@@ -29318,6 +29318,12 @@
      "hash": "144720a1bb2d918274f168ed2607c8f75c90d1326fcd593d7fa2505bb79a1919",
      "title": "고흥도양 통합공공임대(고령자복지주택) 최초 입주자모집(2026.12.03.공고)",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-23T18:08:51+09:00",
+     "hash": "db995029a70186a3c4ecd6600ca3a128eb4af0789727d7b2b9bf196c4f31557f",
+     "title": "고흥도양 통합공공임대(고령자복지주택) 최초 입주자모집(2026.12.03.공고)",
+     "status": "접수마감"
     }
    ]
   },
@@ -30033,7 +30039,7 @@
     "title": "20261207_부천시 행복주택 예비입주자 모집공고",
     "published": "2026-12-07",
     "postingEnd": "2026-12-23",
-    "status": "정정공고중",
+    "status": "접수마감",
     "region": "경기도",
     "type": "행복주택",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
@@ -30067,10 +30073,10 @@
    "end": "2026-12-23",
    "winnerDate": "2027-05-14",
    "supersededBy": "2015122300021191",
-   "detailCheckedAt": "2026-12-19T16:01:38+09:00",
-   "sourceTextSha256": "3c3a90e3b44552f71d0ff7c7dd7755a702e5e53ed60b3cd9c06a534645356d0f",
+   "detailCheckedAt": "2026-12-23T18:08:27+09:00",
+   "sourceTextSha256": "6d6adeeeb4761328585a47f972cccc2e8d3de2733c7efbcaf9219d2d2db94cb7",
    "reviewRequired": true,
-   "hash": "697acf5a2f9f215eeaa2cb984599b92dc32afa396ac7e288382c9147c4511074",
+   "hash": "1c8196737725b0243e5f18ea5cc243a4cfa38222abe3e13f72fb0a48036b345d",
    "history": [
     {
      "at": "2026-12-07T11:45:35+09:00",
@@ -30081,6 +30087,12 @@
     {
      "at": "2026-12-10T12:04:07+09:00",
      "hash": "697acf5a2f9f215eeaa2cb984599b92dc32afa396ac7e288382c9147c4511074",
+     "title": "20261207_부천시 행복주택 예비입주자 모집공고",
+     "status": "대체공고 있음"
+    },
+    {
+     "at": "2026-12-23T18:08:51+09:00",
+     "hash": "1c8196737725b0243e5f18ea5cc243a4cfa38222abe3e13f72fb0a48036b345d",
      "title": "20261207_부천시 행복주택 예비입주자 모집공고",
      "status": "대체공고 있음"
     }
@@ -30655,12 +30667,12 @@
     "title": "[경기북부] 2026년 기숙사형 청년주택 예비입주자 모집공고 (구리시, 남성전용)",
     "published": "2026-12-10",
     "postingEnd": "2026-12-23",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "경기도",
     "type": "매입임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021150&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "[경기북부] 2026년 기숙사형 청년주택 예비입주자 모집공고 (구리시, 남성전용)",
    "units": [],
    "attachments": [
@@ -30683,10 +30695,10 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-21T11:42:14+09:00",
-   "sourceTextSha256": "f190e2b6dc0c80c6a862e7c34a2141338459b75c6f958189f3f63a0c73b4ebac",
+   "detailCheckedAt": "2026-12-23T18:08:37+09:00",
+   "sourceTextSha256": "097cf320ebdf6c7d17910aca90020c4bb2e8db6f1a52924bdb28d90a1b38aa48",
    "reviewRequired": true,
-   "hash": "e29134be1854d16fc23dfce81151c2070e047ede20b3d2d082e629ac92f92c88",
+   "hash": "397fe5aba10813e56b3c699f8c32e7f22a3582e2610682bc0352e01a420288cf",
    "history": [
     {
      "at": "2026-12-10T12:04:07+09:00",
@@ -30699,6 +30711,12 @@
      "hash": "e29134be1854d16fc23dfce81151c2070e047ede20b3d2d082e629ac92f92c88",
      "title": "[경기북부] 2026년 기숙사형 청년주택 예비입주자 모집공고 (구리시, 남성전용)",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-23T18:08:51+09:00",
+     "hash": "397fe5aba10813e56b3c699f8c32e7f22a3582e2610682bc0352e01a420288cf",
+     "title": "[경기북부] 2026년 기숙사형 청년주택 예비입주자 모집공고 (구리시, 남성전용)",
+     "status": "접수마감"
     }
    ]
   },
@@ -30715,12 +30733,12 @@
     "title": "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집공고",
     "published": "2026-12-10",
     "postingEnd": "2026-12-23",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "경기도",
     "type": "매입임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021154&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집공고",
    "units": [],
    "attachments": [
@@ -30743,10 +30761,10 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-21T11:42:10+09:00",
-   "sourceTextSha256": "43f7132a4a8efc42d4be0063e84ac8b0336b49caa3858fe894af6cae493ac232",
+   "detailCheckedAt": "2026-12-23T18:08:34+09:00",
+   "sourceTextSha256": "d9af9b0a199703f6ef875a2eb922dbdbf836d585b04198ef8be1b7da592777d1",
    "reviewRequired": true,
-   "hash": "72e387307f63e170369794037c4c408b6baa98a3b70a10ceea6b0ecad30415a5",
+   "hash": "ddf4c84a9dd58f732d23b8f43fbd13a04d0d6fa8d9673b07fcf7d245740c364f",
    "history": [
     {
      "at": "2026-12-10T12:04:07+09:00",
@@ -30759,6 +30777,12 @@
      "hash": "72e387307f63e170369794037c4c408b6baa98a3b70a10ceea6b0ecad30415a5",
      "title": "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집공고",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-23T18:08:51+09:00",
+     "hash": "ddf4c84a9dd58f732d23b8f43fbd13a04d0d6fa8d9673b07fcf7d245740c364f",
+     "title": "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집공고",
+     "status": "접수마감"
     }
    ]
   },
@@ -30775,12 +30799,12 @@
     "title": "[정정공고]20261207_부천시 행복주택 예비입주자 모집공고",
     "published": "2026-12-10",
     "postingEnd": "2026-12-23",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "경기도",
     "type": "행복주택",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "[정정공고]20261207_부천시 행복주택 예비입주자 모집공고",
    "units": [
     {
@@ -31000,10 +31024,10 @@
    "start": "2026-12-21",
    "end": "2026-12-23",
    "winnerDate": "2027-05-14",
-   "detailCheckedAt": "2026-12-21T11:42:07+09:00",
-   "sourceTextSha256": "250585a193ab1bead5767ea1f277cd6e46b4916c09869e1fa437df81fc0f2eae",
+   "detailCheckedAt": "2026-12-23T18:08:30+09:00",
+   "sourceTextSha256": "c5dbfa25a95c6a7c8015743e4da5f13574ec3c6df15aa14345353fef9a90d3cf",
    "reviewRequired": true,
-   "hash": "a857014a0db83cc26f048ede8c7d1cc6ce89d303b30b5f438278d0c11f58b654",
+   "hash": "3a6c50a6451fa09d5dca81473f413b7575596b7a73c724b692537cd3cb6cb3a4",
    "history": [
     {
      "at": "2026-12-10T12:04:07+09:00",
@@ -31016,6 +31040,12 @@
      "hash": "a857014a0db83cc26f048ede8c7d1cc6ce89d303b30b5f438278d0c11f58b654",
      "title": "[정정공고]20261207_부천시 행복주택 예비입주자 모집공고",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-23T18:08:51+09:00",
+     "hash": "3a6c50a6451fa09d5dca81473f413b7575596b7a73c724b692537cd3cb6cb3a4",
+     "title": "[정정공고]20261207_부천시 행복주택 예비입주자 모집공고",
+     "status": "접수마감"
     }
    ]
   },
@@ -31135,12 +31165,12 @@
     "title": "[대전충남] 2026년 12월 청년 매입임대주택 예비입주자 모집공고",
     "published": "2026-12-10",
     "postingEnd": "2026-12-23",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "대전광역시 외",
     "type": "매입임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021186&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "[대전충남] 2026년 12월 청년 매입임대주택 예비입주자 모집공고",
    "units": [],
    "attachments": [
@@ -31163,10 +31193,10 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-21T11:42:17+09:00",
-   "sourceTextSha256": "c5d85be652d2eb4d6a93f10253f28dc02de9b84acc1c2bad3652ad112c5b3f50",
+   "detailCheckedAt": "2026-12-23T18:08:41+09:00",
+   "sourceTextSha256": "91f83427b835ccf7e285af3cf73f4b5079d90b41c0e0015723b3410cc52294a8",
    "reviewRequired": true,
-   "hash": "0887632d71a4210a182f6d9fe0e277d90eaac43e53a3b1f23b2029cab3edede3",
+   "hash": "4abc5bf9c983d4c339f825b44bc289226fcc81e89dbf0f800a41d6352b5f4514",
    "history": [
     {
      "at": "2026-12-11T05:54:06+09:00",
@@ -31179,6 +31209,12 @@
      "hash": "0887632d71a4210a182f6d9fe0e277d90eaac43e53a3b1f23b2029cab3edede3",
      "title": "[대전충남] 2026년 12월 청년 매입임대주택 예비입주자 모집공고",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-23T18:08:51+09:00",
+     "hash": "4abc5bf9c983d4c339f825b44bc289226fcc81e89dbf0f800a41d6352b5f4514",
+     "title": "[대전충남] 2026년 12월 청년 매입임대주택 예비입주자 모집공고",
+     "status": "접수마감"
     }
    ]
   },
@@ -33716,8 +33752,8 @@
    "end": "2026-12-30",
    "documentResult": "2027-01-06",
    "winnerDate": "2027-01-21",
-   "detailCheckedAt": "2026-12-18T15:35:19+09:00",
-   "sourceTextSha256": "815170de016af0557e0b51a8341919cf54304b05ed30eae70f00891277d48667",
+   "detailCheckedAt": "2026-12-23T18:08:51+09:00",
+   "sourceTextSha256": "f47f1490542e55181ea2eb8db7ce97455e9f0441a384ed41f972a3dbb4875f00",
    "reviewRequired": true,
    "hash": "c6d7f9f95ef4d12d901b3285ae9b402e61b3970a67a78d2109640d51b062f5c3",
    "history": [
@@ -34620,6 +34656,177 @@
      "at": "2026-12-23T11:20:15+09:00",
      "hash": "085a0188283ca6d1869a1404f2f8a58d2d7c6d64b0aede44b70316fdca7f08c1",
      "title": "[부산]신혼부부Ⅱ(전세형) 매입임대주택 예비입주자 모집공고",
+     "status": "공고중"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021238",
+   "agency": "LH",
+   "type": "행복주택(신혼희망)",
+   "region": "경기도",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021238&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
+   "published": "2026-12-23",
+   "postingEnd": "2027-01-07",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "수원당수 A-5블록 신혼희망타운 행복주택 예비입주자 모집공고",
+    "published": "2026-12-23",
+    "postingEnd": "2027-01-07",
+    "status": "공고중",
+    "region": "경기도",
+    "type": "행복주택(신혼희망)",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021238&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026"
+   },
+   "status": "공고중",
+   "title": "수원당수 A-5블록 신혼희망타운 행복주택 예비입주자 모집공고",
+   "units": [
+    {
+     "complex": "수원당수 A-5블록 신혼희망타운 행복주택",
+     "address": "경기도 수원시 권선구 당수동 388-19",
+     "lat": 37.2842537,
+     "lng": 126.9449074,
+     "name": "수원당수 A-5블록 신혼희망타운 행복주택 46A-s",
+     "unitType": "46A-s",
+     "group": "주거약자용",
+     "area": 46.9,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=64192594",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021238&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026"
+    },
+    {
+     "complex": "수원당수 A-5블록 신혼희망타운 행복주택",
+     "address": "경기도 수원시 권선구 당수동 388-19",
+     "lat": 37.2842537,
+     "lng": 126.9449074,
+     "name": "수원당수 A-5블록 신혼희망타운 행복주택 46B",
+     "unitType": "46B",
+     "group": null,
+     "area": 46.75,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=64192593",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021238&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026"
+    },
+    {
+     "complex": "수원당수 A-5블록 신혼희망타운 행복주택",
+     "address": "경기도 수원시 권선구 당수동 388-19",
+     "lat": 37.2842537,
+     "lng": 126.9449074,
+     "name": "수원당수 A-5블록 신혼희망타운 행복주택 55A-s",
+     "unitType": "55A-s",
+     "group": "주거약자용",
+     "area": 55.87,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=64192596",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021238&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026"
+    },
+    {
+     "complex": "수원당수 A-5블록 신혼희망타운 행복주택",
+     "address": "경기도 수원시 권선구 당수동 388-19",
+     "lat": 37.2842537,
+     "lng": 126.9449074,
+     "name": "수원당수 A-5블록 신혼희망타운 행복주택 55B-s",
+     "unitType": "55B-s",
+     "group": "주거약자용",
+     "area": 55.91,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=64192599",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021238&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026"
+    },
+    {
+     "complex": "수원당수 A-5블록 신혼희망타운 행복주택",
+     "address": "경기도 수원시 권선구 당수동 388-19",
+     "lat": 37.2842537,
+     "lng": 126.9449074,
+     "name": "수원당수 A-5블록 신혼희망타운 행복주택 55D",
+     "unitType": "55D",
+     "group": null,
+     "area": 55.75,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=64192601",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021238&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026"
+    },
+    {
+     "complex": "수원당수 A-5블록 신혼희망타운 행복주택",
+     "address": "경기도 수원시 권선구 당수동 388-19",
+     "lat": 37.2842537,
+     "lng": 126.9449074,
+     "name": "수원당수 A-5블록 신혼희망타운 행복주택 55D-s",
+     "unitType": "55D-s",
+     "group": "주거약자용",
+     "area": 55.75,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=64192603",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021238&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "수원당수A-5블록신혼희망타운행복주택예비입주자공고문.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70119375"
+    },
+    {
+     "title": "수원당수A-5블록신혼희망타운행복주택예비입주자공고문.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70119381"
+    },
+    {
+     "title": "수원당수A-5블록행복주택_카다로그Fn(웹용).pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70078116"
+    },
+    {
+     "title": "별첨1.(필수)개인정보수집이용및제3자제공동의서등.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70078112"
+    },
+    {
+     "title": "별첨2.예비신혼부부신청확인서,세대구성확인서.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70078113"
+    },
+    {
+     "title": "별첨3.본인행정정보제공요구서.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70078114"
+    },
+    {
+     "title": "별첨4.위임장(양식).hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70078115"
+    }
+   ],
+   "start": "2027-01-05",
+   "end": "2027-01-07",
+   "documentResult": "2027-01-13",
+   "winnerDate": "2027-04-15",
+   "detailCheckedAt": "2026-12-23T18:08:21+09:00",
+   "sourceTextSha256": "406c616ada6cd4cd0f8512ead40857c579e3308ea4b4b2ef6af144696981287c",
+   "reviewRequired": true,
+   "hash": "f9c2d82e5be377860474fa5da22d391b0a9b47c3b3d82e97cdc32ab7af34f8d0",
+   "history": [
+    {
+     "at": "2026-12-23T18:08:51+09:00",
+     "hash": "f9c2d82e5be377860474fa5da22d391b0a9b47c3b3d82e97cdc32ab7af34f8d0",
+     "title": "수원당수 A-5블록 신혼희망타운 행복주택 예비입주자 모집공고",
      "status": "공고중"
     }
    ]
