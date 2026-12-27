@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T18:28:37+09:00",
+ "updatedAt": "2026-12-28T01:39:47+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -4155,8 +4155,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-27T18:28:03+09:00",
-   "sourceTextSha256": "cfdc9f1b2d202fa07008db0fd5cebd88e8009f900f8db92a9fb2736995005e32",
+   "detailCheckedAt": "2026-12-28T01:39:15+09:00",
+   "sourceTextSha256": "b0bf3f45c1f683f6bdb85038aaa51578a89a6eb7e71c8fa9f18fe1eefae64b80",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -5080,8 +5080,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-27T18:28:00+09:00",
-   "sourceTextSha256": "d16ae96d0c6b55bfb18ecf21100f148bab2e48c5d43d7efb9ba5f16ec625e054",
+   "detailCheckedAt": "2026-12-28T01:39:11+09:00",
+   "sourceTextSha256": "262177d93d23939a0f382fbadd3c6b4f88026000b0b329f6725cf61657d68746",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -9116,8 +9116,8 @@
    "documentResult": "2026-12-23",
    "winnerDate": "2027-03-31",
    "supersededBy": "2015122300021111",
-   "detailCheckedAt": "2026-12-22T11:09:44+09:00",
-   "sourceTextSha256": "47e80f373170560fd5c783976273132379aab68496a0a58cfd90f2ca92ddd3be",
+   "detailCheckedAt": "2026-12-28T01:39:28+09:00",
+   "sourceTextSha256": "808f617f7d284c6ee33f2a5b601bcdd3d64998dd385a2aff5c78f2888b64aefe",
    "reviewRequired": true,
    "hash": "a6bb076eb8feed58402df6e07b671770b6d4739c38eae92bd52d54a404717709",
    "history": [
@@ -9736,8 +9736,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-22T17:54:08+09:00",
-   "sourceTextSha256": "8d0a344c401669095f98e4e1c681b79ec83bd06b87c922ae12d8e589af4f7250",
+   "detailCheckedAt": "2026-12-28T01:39:47+09:00",
+   "sourceTextSha256": "0c578064ca20b2fd0eb58bd94aec8fef65cd4b61d9a6030fbe7138893f8e2767",
    "reviewRequired": true,
    "hash": "9c8647e717c671200379494809b9275354d895622b7e1df76231d17a9aa2fabf",
    "history": [
@@ -29628,8 +29628,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-22T17:53:58+09:00",
-   "sourceTextSha256": "c02d85e50002d1788a782fb921051ca4d30d8d926791ce09c6e01717707957f6",
+   "detailCheckedAt": "2026-12-28T01:39:38+09:00",
+   "sourceTextSha256": "350fae033bea5a428467f9888b7e0f1b8058c0ed947557ee2609d4cd532d710f",
    "reviewRequired": true,
    "hash": "056b67d409801c1257ad7773be67c62bcca3bfc3b338648f07255b11b7f14433",
    "history": [
@@ -29818,8 +29818,8 @@
    "end": "2026-12-22",
    "documentResult": "2026-12-29",
    "winnerDate": "2027-02-19",
-   "detailCheckedAt": "2026-12-22T17:54:01+09:00",
-   "sourceTextSha256": "a4414f59bf3005d0dda5acb80a25451cd1ba87078c3f2df90cba3ae9162eb02e",
+   "detailCheckedAt": "2026-12-28T01:39:41+09:00",
+   "sourceTextSha256": "2cec1925dc478d50ee07d508f5b32d582f01e2f915f05f76d1b3ac97a401e0bf",
    "reviewRequired": true,
    "hash": "939d99d8c4abcd574b8b4c8f1b0906e67a18bd749deaedcc8c6d0160799e89db",
    "history": [
@@ -31720,8 +31720,8 @@
    "start": "2026-12-22",
    "end": "2026-12-22",
    "winnerDate": "2027-03-17",
-   "detailCheckedAt": "2026-12-22T17:54:04+09:00",
-   "sourceTextSha256": "78ec04db10ec6214b184b05277a9e0e484024af876d8c8c013297e575dbbac7a",
+   "detailCheckedAt": "2026-12-28T01:39:43+09:00",
+   "sourceTextSha256": "740455bb911a125712cb0b4f0d2c7e3a17b2d58589933a60fc4acb11f247a3e8",
    "reviewRequired": true,
    "hash": "2f3d9630b22ddcf4adcf7e463915110185aff9ceb57cb0fb626abe9723c573e8",
    "history": [
@@ -32724,12 +32724,12 @@
     "title": "[충북지역본부]신혼·신생아 매입임대주택Ⅰ 예비입주자 모집공고(261215)",
     "published": "2026-12-15",
     "postingEnd": "2026-12-30",
-    "status": "공고중",
+    "status": "접수중",
     "region": "충청북도",
     "type": "매입임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021202&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수중",
    "title": "[충북지역본부]신혼·신생아 매입임대주택Ⅰ 예비입주자 모집공고(261215)",
    "units": [],
    "attachments": [
@@ -32752,16 +32752,22 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-27T04:44:02+09:00",
-   "sourceTextSha256": "538342f4d0d6e4773af804258edecffd562e962ac946672384686ec47e572747",
+   "detailCheckedAt": "2026-12-28T01:39:25+09:00",
+   "sourceTextSha256": "c3385818d1074bb3d03534a57b133a8e9732d4cbb20f327eeb1a62d1805937b0",
    "reviewRequired": true,
-   "hash": "0fc7d049510d490169be854f8ee914e078d515c1c41331dff3a4e562d4ad7408",
+   "hash": "4ed9cf8f16bd98c4ccdb521812cb8b7267c2023bc642594e31f84a7085132632",
    "history": [
     {
      "at": "2026-12-15T20:27:49+09:00",
      "hash": "0fc7d049510d490169be854f8ee914e078d515c1c41331dff3a4e562d4ad7408",
      "title": "[충북지역본부]신혼·신생아 매입임대주택Ⅰ 예비입주자 모집공고(261215)",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-28T01:39:47+09:00",
+     "hash": "4ed9cf8f16bd98c4ccdb521812cb8b7267c2023bc642594e31f84a7085132632",
+     "title": "[충북지역본부]신혼·신생아 매입임대주택Ⅰ 예비입주자 모집공고(261215)",
+     "status": "접수중"
     }
    ]
   },
@@ -32778,12 +32784,12 @@
     "title": "[충북지역본부]청년 매입임대주택 예비입주자 모집 공고(261215)",
     "published": "2026-12-15",
     "postingEnd": "2026-12-30",
-    "status": "공고중",
+    "status": "접수중",
     "region": "충청북도",
     "type": "매입임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021212&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수중",
    "title": "[충북지역본부]청년 매입임대주택 예비입주자 모집 공고(261215)",
    "units": [],
    "attachments": [
@@ -32806,16 +32812,22 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-27T00:19:10+09:00",
-   "sourceTextSha256": "be25d8acd1a23f478d97f5e48c86aeaffa8ddf7fac6740d34d9919fde00cb997",
+   "detailCheckedAt": "2026-12-28T01:39:19+09:00",
+   "sourceTextSha256": "66e4b2f1a5ecc6f034b6d348fd3eab64361404a929cf685fd9ae4499d07f6626",
    "reviewRequired": true,
-   "hash": "4951ba143d061beec0a86b4d5a6a57af7426e7aa2c7149c647662c27cb8be18d",
+   "hash": "a5757f0610b32d5018464de63057624b06ebb5c0de27a2af793a127b2ab546cd",
    "history": [
     {
      "at": "2026-12-15T20:27:49+09:00",
      "hash": "4951ba143d061beec0a86b4d5a6a57af7426e7aa2c7149c647662c27cb8be18d",
      "title": "[충북지역본부]청년 매입임대주택 예비입주자 모집 공고(261215)",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-28T01:39:47+09:00",
+     "hash": "a5757f0610b32d5018464de63057624b06ebb5c0de27a2af793a127b2ab546cd",
+     "title": "[충북지역본부]청년 매입임대주택 예비입주자 모집 공고(261215)",
+     "status": "접수중"
     }
    ]
   },
@@ -32832,12 +32844,12 @@
     "title": "[충북지역본부]신혼·신생아 매입임대주택Ⅱ(전세형) 예비입주자 모집공고(261215)",
     "published": "2026-12-15",
     "postingEnd": "2026-12-30",
-    "status": "공고중",
+    "status": "접수중",
     "region": "충청북도",
     "type": "매입임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021204&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수중",
    "title": "[충북지역본부]신혼·신생아 매입임대주택Ⅱ(전세형) 예비입주자 모집공고(261215)",
    "units": [],
    "attachments": [
@@ -32860,16 +32872,22 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-27T04:43:58+09:00",
-   "sourceTextSha256": "60d698cee8c5ad03c1da1b6b363f75689876df762f3330751a3cfe63a3f2151d",
+   "detailCheckedAt": "2026-12-28T01:39:22+09:00",
+   "sourceTextSha256": "05be9fcc39ec1453a2a4f02fb1890270190c82ab8b7926affff3d9194f6bb6bc",
    "reviewRequired": true,
-   "hash": "d1b510a373bccfcfba373f5cbed3d63ad764186c51802f8060c9856386d2cce5",
+   "hash": "8e1c2e36bf0d45df17c49448b6896ad686cb5a6a5ca42c6723be046e250963f8",
    "history": [
     {
      "at": "2026-12-15T20:27:49+09:00",
      "hash": "d1b510a373bccfcfba373f5cbed3d63ad764186c51802f8060c9856386d2cce5",
      "title": "[충북지역본부]신혼·신생아 매입임대주택Ⅱ(전세형) 예비입주자 모집공고(261215)",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-28T01:39:47+09:00",
+     "hash": "8e1c2e36bf0d45df17c49448b6896ad686cb5a6a5ca42c6723be046e250963f8",
+     "title": "[충북지역본부]신혼·신생아 매입임대주택Ⅱ(전세형) 예비입주자 모집공고(261215)",
+     "status": "접수중"
     }
    ]
   },
@@ -34241,8 +34259,8 @@
    "end": "2027-01-06",
    "documentResult": "2027-01-12",
    "winnerDate": "2027-05-27",
-   "detailCheckedAt": "2026-12-22T17:53:52+09:00",
-   "sourceTextSha256": "9c87b23ef22fa9a84d8a073b4b63d48bfc93ea45eeca178a07a3e52f3c5ed5e9",
+   "detailCheckedAt": "2026-12-28T01:39:31+09:00",
+   "sourceTextSha256": "05e3c0bd152e043306fff5988bdeb2d7e319b6fe7b3c5db64349bc37224796ff",
    "reviewRequired": true,
    "hash": "a549d166522911f93431ad1f5230fffc81b5211cdcf096e92d0752fd46b9ee0b",
    "history": [
@@ -34455,8 +34473,8 @@
    "end": "2027-01-06",
    "documentResult": "2027-01-12",
    "winnerDate": "2027-05-27",
-   "detailCheckedAt": "2026-12-22T17:53:55+09:00",
-   "sourceTextSha256": "c7c6c1db4761f02e484e56d6d97ff3ed8b938fa13ff678a978deda8e5160a23e",
+   "detailCheckedAt": "2026-12-28T01:39:35+09:00",
+   "sourceTextSha256": "a11c1de9f299f2e51672df8506a3c8e3686c470c92b8221233d2830dd2208923",
    "reviewRequired": true,
    "hash": "ff098cb5adae1e17178727c9d9fe93998c5cf0c9b001bdbc3f0d99eb7e651038",
    "history": [
