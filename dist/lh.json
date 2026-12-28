@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T17:07:02+09:00",
+ "updatedAt": "2026-12-29T04:00:54+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -1735,8 +1735,8 @@
    "start": "2026-12-08",
    "end": "2026-12-09",
    "winnerDate": "2027-02-24",
-   "detailCheckedAt": "2026-12-23T06:57:43+09:00",
-   "sourceTextSha256": "d777905b26a0e0214f102455f99034df73ea72bbcb3ce38faf7978871a3b3948",
+   "detailCheckedAt": "2026-12-29T04:00:42+09:00",
+   "sourceTextSha256": "91e1abf47ef1f28162d5d4d3eff03c0cd9b1a63f771adc437ebf6d7c8e7adefa",
    "reviewRequired": true,
    "hash": "ea29d996dde04be16ce4641056b8c10aba628f3ce1fb6436468e6707c92a844b",
    "history": [
@@ -1852,8 +1852,8 @@
    "start": "2026-12-08",
    "end": "2026-12-09",
    "winnerDate": "2027-02-24",
-   "detailCheckedAt": "2026-12-23T06:57:40+09:00",
-   "sourceTextSha256": "62bdca8c1572dea29406c0b8fd9910ecf52a8493a53a773f9137fed803c83a2d",
+   "detailCheckedAt": "2026-12-29T04:00:39+09:00",
+   "sourceTextSha256": "e72402ccd47eb120103684ce05e0c83379e5eb4eb363ee359b424448e2de1a86",
    "reviewRequired": true,
    "hash": "15b67141b6dba39f4114df15e679145b0dab6f001926f6b3f452fbcbc78e3197",
    "history": [
@@ -4155,8 +4155,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-28T17:06:31+09:00",
-   "sourceTextSha256": "a8de5b3cef70487744b5b969b2cf0fe7d178c8b2980cb5b87bbfd3109e968a1b",
+   "detailCheckedAt": "2026-12-29T04:00:24+09:00",
+   "sourceTextSha256": "312700ae4db75d1f317844db5fafee3c50b254ede65c5a8ccc581f3e74bf27fc",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -5080,8 +5080,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-28T17:06:27+09:00",
-   "sourceTextSha256": "c3ce79dd129cb92f95ffa7df6ca5aaed01d337078381e5d7acc955451a5cb12c",
+   "detailCheckedAt": "2026-12-29T04:00:21+09:00",
+   "sourceTextSha256": "c5a3521f53e2b00bffa1ff8b854c093b7867d57f8186bea964dbc6804ea8f9ff",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -9212,8 +9212,8 @@
    "end": "2026-12-02",
    "documentResult": "2026-12-17",
    "winnerDate": "2027-03-31",
-   "detailCheckedAt": "2026-12-23T06:57:34+09:00",
-   "sourceTextSha256": "e52fd45c6b84083eced98bdf81b80587f527310ff03f58971d4555880a677f4d",
+   "detailCheckedAt": "2026-12-29T04:00:33+09:00",
+   "sourceTextSha256": "77d5632f2264729e2bfef7218ffce618f76fb54800b5000f2848c7ab784ccd64",
    "reviewRequired": true,
    "hash": "9d87d38f05ea543d60268a7f967c92e086417e77990b4236607b20452f57217a",
    "history": [
@@ -10010,8 +10010,8 @@
    "end": "2026-12-01",
    "documentResult": "2026-12-15",
    "winnerDate": "2027-03-25",
-   "detailCheckedAt": "2026-12-23T06:57:32+09:00",
-   "sourceTextSha256": "f5db82f0eb30f8d23f04ac1680a094bbab3aebaa8b5be4a354c741f6b2f8c9c8",
+   "detailCheckedAt": "2026-12-29T04:00:30+09:00",
+   "sourceTextSha256": "b70ba4f7da0b7cdad3d32b3c5d5e28a03ac3b2d9f6e365d82093720bab8e6888",
    "reviewRequired": true,
    "hash": "786c5e913178a3c3427cd9cc0780226c0cae42981b35f0991f6319c0fe9c8ca9",
    "history": [
@@ -11015,8 +11015,8 @@
    "end": "2026-12-01",
    "documentResult": "2026-12-24",
    "winnerDate": "2027-03-26",
-   "detailCheckedAt": "2026-12-23T06:57:37+09:00",
-   "sourceTextSha256": "a161c9d423192b6f2d64079e86d471126539c314d32d6ecc8e3baaa008032ece",
+   "detailCheckedAt": "2026-12-29T04:00:36+09:00",
+   "sourceTextSha256": "476a192f1ccc4a35607f58845724b032d91d2be78ff919b1e883a0be6103f36a",
    "reviewRequired": true,
    "hash": "91efa1b1ff7d274d7fdf20f166cd20d9bb73cad491688ebb75ed85be9ab58721",
    "history": [
@@ -11117,8 +11117,8 @@
    "end": "2026-12-01",
    "documentResult": "2026-12-15",
    "winnerDate": "2027-04-02",
-   "detailCheckedAt": "2026-12-23T06:57:46+09:00",
-   "sourceTextSha256": "c0fca0d6158559a0196b3452f47ff4d20f991d8fefb73ac27a819c6b165c5ad4",
+   "detailCheckedAt": "2026-12-29T04:00:45+09:00",
+   "sourceTextSha256": "04fe4576bbd4f447d84a1ebecdac95d8c5c7eabb74f9bcd46da8603a7013a551",
    "reviewRequired": true,
    "hash": "72460f840081c43162dcf5ec0341f330fab750658ea1182e619cfe3f2d06f265",
    "history": [
@@ -16942,8 +16942,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-23T06:57:53+09:00",
-   "sourceTextSha256": "200904b20736ad4d683b6b26faa00646b47ceb4ae37e2509a7d713c2261426ee",
+   "detailCheckedAt": "2026-12-29T04:00:48+09:00",
+   "sourceTextSha256": "54a61deb83d3178d3388178ae04b948a811fbf1707e82ceb457f58c96039690d",
    "reviewRequired": true,
    "hash": "2ce9833852d1e2b243c8da7905c0613519746e3a008a3b93864fabf2805534df",
    "history": [
@@ -33012,12 +33012,12 @@
     "title": "장애인 자립특화형 주택 여기가 입주자 모집공고(경기도 김포시)",
     "published": "2026-12-15",
     "postingEnd": "2026-12-28",
-    "status": "접수중",
+    "status": "접수마감",
     "region": "전국",
     "type": "매입임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021213&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
    },
-   "status": "접수중",
+   "status": "접수마감",
    "title": "장애인 자립특화형 주택 여기가 입주자 모집공고(경기도 김포시)",
    "units": [],
    "attachments": [
@@ -33040,10 +33040,10 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-28T06:03:23+09:00",
-   "sourceTextSha256": "02d841746584c38febd7c6c7fb5e5543244640e2de4f1514bbc7596f964fdac4",
+   "detailCheckedAt": "2026-12-29T04:00:27+09:00",
+   "sourceTextSha256": "6377d8ed5f94060c3e94ebf981e6d5498e51dbdd86eb3829af012144e5002f5a",
    "reviewRequired": true,
-   "hash": "8e12240557c942f7383423111562b5af16dc327eec35b58a0c9fe8db662d0549",
+   "hash": "d979a78e9fe0da610192d49748e6682d32d3c3412aaf6dfffaf0a2fe513ec623",
    "history": [
     {
      "at": "2026-12-15T20:27:49+09:00",
@@ -33056,6 +33056,12 @@
      "hash": "8e12240557c942f7383423111562b5af16dc327eec35b58a0c9fe8db662d0549",
      "title": "장애인 자립특화형 주택 여기가 입주자 모집공고(경기도 김포시)",
      "status": "접수중"
+    },
+    {
+     "at": "2026-12-29T04:00:54+09:00",
+     "hash": "d979a78e9fe0da610192d49748e6682d32d3c3412aaf6dfffaf0a2fe513ec623",
+     "title": "장애인 자립특화형 주택 여기가 입주자 모집공고(경기도 김포시)",
+     "status": "접수마감"
     }
    ]
   },
@@ -34617,8 +34623,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-23T11:19:50+09:00",
-   "sourceTextSha256": "8f99bb1fc4acefc2bdb85f5e7e72ff5c479e7b290ed6f8a2c70de675e6f1ab64",
+   "detailCheckedAt": "2026-12-29T04:00:54+09:00",
+   "sourceTextSha256": "16a11a29e05f8eae7470846d1edaa595a2bb0e2c27f1aa119bd1eb64ea3a17d7",
    "reviewRequired": true,
    "hash": "bae89bdec102f8011ca6c755843c3397ae3813c4e437789346ce12a09e318255",
    "history": [
@@ -34779,8 +34785,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-23T11:19:47+09:00",
-   "sourceTextSha256": "b7a2ef8d29c73f46e592f17f258bc0f0b5de482156e6a28d9dd2373dc2c135e2",
+   "detailCheckedAt": "2026-12-29T04:00:51+09:00",
+   "sourceTextSha256": "b8de8c1564fd7b1eb1b22616e74be82ffb5f18a80752e226098b955d1c5a9acb",
    "reviewRequired": true,
    "hash": "085a0188283ca6d1869a1404f2f8a58d2d7c6d64b0aede44b70316fdca7f08c1",
    "history": [
