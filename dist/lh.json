@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T04:00:54+09:00",
+ "updatedAt": "2026-12-29T11:25:11+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -2483,8 +2483,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-23T11:20:00+09:00",
-   "sourceTextSha256": "afaaa2254c4c698d19e6ea6abc95d831e4d4820d362c8003333e63688e4d38ce",
+   "detailCheckedAt": "2026-12-29T11:25:06+09:00",
+   "sourceTextSha256": "52731e3b8612151f100be0bbf2a47d9d33b5f3e5c1ab293bcb704ff4f2acf7aa",
    "reviewRequired": true,
    "hash": "a06f7fcf9222cd06868dac1e7e118691a134b413a4f0df7dc77ffa96dbc378a8",
    "history": [
@@ -2557,8 +2557,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-23T11:20:03+09:00",
-   "sourceTextSha256": "0317f3fc19145e028aa47d1ad082ac57c35550fd2a1a9a17698a7df917d19268",
+   "detailCheckedAt": "2026-12-29T11:25:08+09:00",
+   "sourceTextSha256": "20ffa78c4829d2bb1e69a3924756ae0ea99a6f2e5ca4ac6891751f58b28d4de0",
    "reviewRequired": true,
    "hash": "89bd1e15aab053a9ffc8a3356eef25b2d91121148186d435f8613eef4b74e103",
    "history": [
@@ -4155,8 +4155,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-29T04:00:24+09:00",
-   "sourceTextSha256": "312700ae4db75d1f317844db5fafee3c50b254ede65c5a8ccc581f3e74bf27fc",
+   "detailCheckedAt": "2026-12-29T11:24:41+09:00",
+   "sourceTextSha256": "940b51b5fce47b53bcdb65865e1e73c4d987233fe831692a1c8d8eee9c18e859",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -5080,8 +5080,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-29T04:00:21+09:00",
-   "sourceTextSha256": "c5a3521f53e2b00bffa1ff8b854c093b7867d57f8186bea964dbc6804ea8f9ff",
+   "detailCheckedAt": "2026-12-29T11:24:37+09:00",
+   "sourceTextSha256": "9374eab59862832cf4968d6d0adb3fc497852b298935be8f85e70d4002e7c9f7",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -15052,8 +15052,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-23T11:20:06+09:00",
-   "sourceTextSha256": "184dca98b25c4ac1f3bcfda25230909cbf68f95f2e36a09eafdf7d37b1ccf74a",
+   "detailCheckedAt": "2026-12-29T11:25:11+09:00",
+   "sourceTextSha256": "d34b5e082efc16c088094383f69150f29cb3805a2b4e750024d8a7a177e5731e",
    "reviewRequired": true,
    "hash": "bb3d1b764c665f0d51bdb6655095b0d4ff125fd56a7062c250d3c27110514dc6",
    "history": [
@@ -30164,12 +30164,12 @@
     "title": "동해천곡5단지 50년 공공임대 예비입주자 모집",
     "published": "2026-12-08",
     "postingEnd": "2026-12-30",
-    "status": "공고중",
+    "status": "접수중",
     "region": "강원특별자치도",
     "type": "공공임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021167&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수중",
    "title": "동해천곡5단지 50년 공공임대 예비입주자 모집",
    "units": [
     {
@@ -30221,16 +30221,22 @@
    "end": "2026-12-30",
    "documentResult": "2027-01-13",
    "winnerDate": "2027-02-25",
-   "detailCheckedAt": "2026-12-27T11:35:12+09:00",
-   "sourceTextSha256": "df2c47c248ec65c1f8d087d6ab970c2eff364ad0c2912a74a6abc2128668bd29",
+   "detailCheckedAt": "2026-12-29T11:24:57+09:00",
+   "sourceTextSha256": "70988df651cda030c33b0d3146eee4556f4b51b01c58cc7b4ea4c2c677a42218",
    "reviewRequired": true,
-   "hash": "709c4cd3d627c80a401d87c88e2516cb32d817e9613803c3cb4d78d5797f21cb",
+   "hash": "805832fb67ca5e31982b9e36ebaf5ba5a5732657633efae02aa9f6b32f1e09c7",
    "history": [
     {
      "at": "2026-12-08T11:05:00+09:00",
      "hash": "709c4cd3d627c80a401d87c88e2516cb32d817e9613803c3cb4d78d5797f21cb",
      "title": "동해천곡5단지 50년 공공임대 예비입주자 모집",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-29T11:25:11+09:00",
+     "hash": "805832fb67ca5e31982b9e36ebaf5ba5a5732657633efae02aa9f6b32f1e09c7",
+     "title": "동해천곡5단지 50년 공공임대 예비입주자 모집",
+     "status": "접수중"
     }
    ]
   },
@@ -32527,12 +32533,12 @@
     "title": "광주첨단 H-1BL 행복주택 예비입주자 모집(2026.12.15.공고)",
     "published": "2026-12-15",
     "postingEnd": "2026-12-30",
-    "status": "공고중",
+    "status": "접수중",
     "region": "전남광주통합특별시",
     "type": "행복주택",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021210&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수중",
    "title": "광주첨단 H-1BL 행복주택 예비입주자 모집(2026.12.15.공고)",
    "units": [
     {
@@ -32575,16 +32581,22 @@
    "end": "2026-12-30",
    "documentResult": "2027-01-12",
    "winnerDate": "2027-04-22",
-   "detailCheckedAt": "2026-12-27T04:43:51+09:00",
-   "sourceTextSha256": "744f7845e6aba9cf652cb3780407cb73c30a43f82003d479772c147da4630f36",
+   "detailCheckedAt": "2026-12-29T11:24:50+09:00",
+   "sourceTextSha256": "3b2bfced61d72dad7c254f393617979bbc3d1fd621e5ab5400280fd1b0172bef",
    "reviewRequired": true,
-   "hash": "eb072c1441dce9c672842c96f13a4a772d99d3e8bad2135bb28619910ccabebf",
+   "hash": "9ef91155266e00efefa64e4d9495fead880504d7b6eab31806848d9e4909dedd",
    "history": [
     {
      "at": "2026-12-15T20:27:49+09:00",
      "hash": "eb072c1441dce9c672842c96f13a4a772d99d3e8bad2135bb28619910ccabebf",
      "title": "광주첨단 H-1BL 행복주택 예비입주자 모집(2026.12.15.공고)",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-29T11:25:11+09:00",
+     "hash": "9ef91155266e00efefa64e4d9495fead880504d7b6eab31806848d9e4909dedd",
+     "title": "광주첨단 H-1BL 행복주택 예비입주자 모집(2026.12.15.공고)",
+     "status": "접수중"
     }
    ]
   },
@@ -32601,12 +32613,12 @@
     "title": "장성삼계 행복주택 예비입주자 모집(2026.12.15)",
     "published": "2026-12-15",
     "postingEnd": "2026-12-30",
-    "status": "공고중",
+    "status": "접수중",
     "region": "전남광주통합특별시",
     "type": "행복주택",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021211&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수중",
    "title": "장성삼계 행복주택 예비입주자 모집(2026.12.15)",
    "units": [
     {
@@ -32662,16 +32674,22 @@
    "end": "2026-12-30",
    "documentResult": "2027-01-12",
    "winnerDate": "2027-04-22",
-   "detailCheckedAt": "2026-12-27T04:43:47+09:00",
-   "sourceTextSha256": "c73111d1584926e12c1639052dfdd82f7c2e3b7a4671f2e8920225a6ab1cde3c",
+   "detailCheckedAt": "2026-12-29T11:24:47+09:00",
+   "sourceTextSha256": "aab5d0410e54480d5e37b4325586980bfd052e47657eebb41d27cc0d17899978",
    "reviewRequired": true,
-   "hash": "c1484d28d3a0ac8814cba1993a45894ccfe83aa7d7433f7f0e2c3e3d626bb760",
+   "hash": "12493713d509f5033a2a03f5a37fa91276cda3e6920320a379516b3245d6d923",
    "history": [
     {
      "at": "2026-12-15T20:27:49+09:00",
      "hash": "c1484d28d3a0ac8814cba1993a45894ccfe83aa7d7433f7f0e2c3e3d626bb760",
      "title": "장성삼계 행복주택 예비입주자 모집(2026.12.15)",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-29T11:25:11+09:00",
+     "hash": "12493713d509f5033a2a03f5a37fa91276cda3e6920320a379516b3245d6d923",
+     "title": "장성삼계 행복주택 예비입주자 모집(2026.12.15)",
+     "status": "접수중"
     }
    ]
   },
@@ -32940,12 +32958,12 @@
     "title": "원주태장8 행복주택 예비입주자 모집",
     "published": "2026-12-15",
     "postingEnd": "2026-12-30",
-    "status": "공고중",
+    "status": "접수중",
     "region": "강원특별자치도",
     "type": "행복주택",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021185&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
    },
-   "status": "공고중",
+   "status": "접수중",
    "title": "원주태장8 행복주택 예비입주자 모집",
    "units": [
     {
@@ -32980,10 +32998,10 @@
    "end": "2026-12-30",
    "documentResult": "2027-01-14",
    "winnerDate": "2027-04-29",
-   "detailCheckedAt": "2026-12-27T08:06:36+09:00",
-   "sourceTextSha256": "438f8a7ca397fe886f02ee7c005b2eaa364295554f4e75aaba6456e0ab502235",
+   "detailCheckedAt": "2026-12-29T11:24:53+09:00",
+   "sourceTextSha256": "61049ccf7aeb78ae9ad2e7a95210fa011bd86d44f48342d6e4cd4ef5b2f6a674",
    "reviewRequired": true,
-   "hash": "6fa9749a17d469f514e7e95fe1327573e65e6b0f93f8c80b1c94fe9b318d7fa7",
+   "hash": "233eb1fb099a956f17c88eaf004120bbd63f9de227feff10680728ba3779ddf2",
    "history": [
     {
      "at": "2026-12-15T20:27:49+09:00",
@@ -32996,6 +33014,12 @@
      "hash": "6fa9749a17d469f514e7e95fe1327573e65e6b0f93f8c80b1c94fe9b318d7fa7",
      "title": "원주태장8 행복주택 예비입주자 모집",
      "status": "공고중"
+    },
+    {
+     "at": "2026-12-29T11:25:11+09:00",
+     "hash": "233eb1fb099a956f17c88eaf004120bbd63f9de227feff10680728ba3779ddf2",
+     "title": "원주태장8 행복주택 예비입주자 모집",
+     "status": "접수중"
     }
    ]
   },
@@ -34677,8 +34701,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-23T11:19:57+09:00",
-   "sourceTextSha256": "da52a49a61bd75ec9aa90e55489b542cdb2ee80a14e7c6ab4dc8d7a582c4a003",
+   "detailCheckedAt": "2026-12-29T11:25:03+09:00",
+   "sourceTextSha256": "fd7db64a62bf0d05f9b3107b3f1c56730e20d9f1ead42d2d5dead23a4e35dde9",
    "reviewRequired": true,
    "hash": "8d52de45a7c30d81b404c6d1d69950834cd7bdc8b8f550d199e28f5dadb67de0",
    "history": [
@@ -34731,8 +34755,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-23T11:19:53+09:00",
-   "sourceTextSha256": "25a923520e3012958132280814e2d9a1a32f76676f77dd82d35197a7e937438e",
+   "detailCheckedAt": "2026-12-29T11:24:59+09:00",
+   "sourceTextSha256": "520cf4825b21d5d72f20843f4b382d96e9c5a0b2ed04867d4304693da40f67df",
    "reviewRequired": true,
    "hash": "260fd70b89cf5dceca3f2dc99256b5af9459fccb6f11099337f8657e76ea8f0d",
    "history": [
@@ -35533,6 +35557,80 @@
      "at": "2026-12-28T17:07:02+09:00",
      "hash": "a31891b4a62d8c54cdcba3c8f26e5da2bb769994e8807a7c87c076fee22e5a0a",
      "title": "군포시 영구임대주택 예비입주자 모집공고(2026.12.28.)",
+     "status": "공고중"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021232",
+   "agency": "LH",
+   "type": "공공임대",
+   "region": "경기도",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021232&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+   "published": "2026-12-29",
+   "postingEnd": "2027-01-14",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "문산당동1_(공임50년)예비입주자모집",
+    "published": "2026-12-29",
+    "postingEnd": "2027-01-14",
+    "status": "공고중",
+    "region": "경기도",
+    "type": "공공임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021232&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026"
+   },
+   "status": "공고중",
+   "title": "문산당동1_(공임50년)예비입주자모집",
+   "units": [
+    {
+     "complex": "문산당동1단지",
+     "address": "경기도 파주시 문산읍 방촌로 1660(주공아파트)",
+     "lat": 37.8616289,
+     "lng": 126.78039,
+     "name": "문산당동1단지 39",
+     "unitType": "39",
+     "group": null,
+     "area": 39.64,
+     "floorplan": null,
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": 30,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021232&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "2026000663문산당동1단지50년공공임대주택예비입주자모집입주자모집공고문.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70188773"
+    },
+    {
+     "title": "2026000663문산당동1단지50년공공임대주택예비입주자모집입주자모집공고문.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70188775"
+    },
+    {
+     "title": "39.64(평면도).pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70054395"
+    },
+    {
+     "title": "39.94(평면도).pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70054396"
+    }
+   ],
+   "start": "2027-01-13",
+   "end": "2027-01-14",
+   "documentResult": "2027-01-20",
+   "winnerDate": "2027-03-15",
+   "detailCheckedAt": "2026-12-29T11:24:44+09:00",
+   "sourceTextSha256": "a85256f7772d5c132fdfdc2754fafce42195be0747ffa8db33e3db7463f60e2a",
+   "reviewRequired": true,
+   "hash": "1696df126110744ac5a988e32ffb1a7116afa32a79d49cde51953b7a77ba3c1b",
+   "history": [
+    {
+     "at": "2026-12-29T11:25:11+09:00",
+     "hash": "1696df126110744ac5a988e32ffb1a7116afa32a79d49cde51953b7a77ba3c1b",
+     "title": "문산당동1_(공임50년)예비입주자모집",
      "status": "공고중"
     }
    ]
