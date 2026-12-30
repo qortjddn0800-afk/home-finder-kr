@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T08:37:43+09:00",
+ "updatedAt": "2026-12-30T12:45:53+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -4155,8 +4155,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-30T08:37:16+09:00",
-   "sourceTextSha256": "11387fe95d63e45a35b39f10986769413e72975346ea7817b17c45f09c039230",
+   "detailCheckedAt": "2026-12-30T12:45:24+09:00",
+   "sourceTextSha256": "2e68095ffb672cb02eba6f6a4e542074324075b889bf73f251ea4d86f8d5f4dc",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -5080,8 +5080,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-30T08:37:14+09:00",
-   "sourceTextSha256": "da6d5b45db55ffe9d1f656f1199d5a5bba46821003a4851ad85d1497e348da86",
+   "detailCheckedAt": "2026-12-30T12:45:20+09:00",
+   "sourceTextSha256": "f140e7c4cb89af8c996fa8bb7c0ff474647dc56b5dcdca06ecc8ec66386e1bfd",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -7950,8 +7950,8 @@
    "end": "2026-11-26",
    "documentResult": "2026-12-22",
    "winnerDate": "2027-03-25",
-   "detailCheckedAt": "2026-12-24T06:37:05+09:00",
-   "sourceTextSha256": "c6fe370dbbd182f90d5da1e332040a560cbbe41864d0ecb236206256c1344bf1",
+   "detailCheckedAt": "2026-12-30T12:45:32+09:00",
+   "sourceTextSha256": "f7a6852dbbd3daff7518599094fe64d3ee520e747c075123c2755653ea7b024f",
    "reviewRequired": true,
    "hash": "e79b0e99817e4a987f3caf0f172c24a10d5e830ec4a4d364980773fa220a13c1",
    "history": [
@@ -9431,8 +9431,8 @@
    "end": "2026-11-30",
    "documentResult": "2026-12-18",
    "winnerDate": "2027-03-04",
-   "detailCheckedAt": "2026-12-24T06:37:19+09:00",
-   "sourceTextSha256": "abc9bf2c09a1fcc0125f234028da82be707a24d38af3bc68601bbf60d60cdda9",
+   "detailCheckedAt": "2026-12-30T12:45:44+09:00",
+   "sourceTextSha256": "e99092ccd15bd210f9b588212788ea639cff3eb1f9c0d691fffbfe37b6d2e614",
    "reviewRequired": true,
    "hash": "f700e2aa619bce3876819bd00061014c2c29bdd1cd014232fa2900f2668e5ab8",
    "history": [
@@ -12057,8 +12057,8 @@
    "end": "2026-11-26",
    "documentResult": "2026-12-11",
    "winnerDate": "2027-03-25",
-   "detailCheckedAt": "2026-12-24T06:37:16+09:00",
-   "sourceTextSha256": "304335c793caf40413c6d634970ea763c7b42042b74ddf37ac27efa6aba37975",
+   "detailCheckedAt": "2026-12-30T12:45:41+09:00",
+   "sourceTextSha256": "a2dd65365165c9d5276a528c5efa1984a087d5849115ada9931e6a136d800473",
    "reviewRequired": true,
    "hash": "67f8d6b9f1d204c8d5bb1709f06e79cec2d2052c3ae14e3ee61b01d1f7954979",
    "history": [
@@ -12614,8 +12614,8 @@
    "end": "2026-11-25",
    "documentResult": "2026-12-02",
    "winnerDate": "2026-12-16",
-   "detailCheckedAt": "2026-12-24T06:37:02+09:00",
-   "sourceTextSha256": "8ef048eefc0b229ff5123dbcceb07e1889e9139aa33028a98e222520bfbcfead",
+   "detailCheckedAt": "2026-12-30T12:45:29+09:00",
+   "sourceTextSha256": "da227160cadc922e540b00ef2eedba06593179dbbff1fd5eae5ac695ae5cc897",
    "reviewRequired": true,
    "hash": "bb7e112d1db6677949ce4a948dc21d880641146fab5e5925039e79916bdf4c2e",
    "history": [
@@ -12803,8 +12803,8 @@
    "end": "2026-11-25",
    "documentResult": "2026-12-02",
    "winnerDate": "2026-12-16",
-   "detailCheckedAt": "2026-12-24T06:37:09+09:00",
-   "sourceTextSha256": "8ecac976646030809cc189b676ed98602eac8ed2865076f835e93507b0740160",
+   "detailCheckedAt": "2026-12-30T12:45:35+09:00",
+   "sourceTextSha256": "ef3b495f4167c75e1d5c0f698fa507447c8c6348ca228b3091a1162aec76f121",
    "reviewRequired": true,
    "hash": "cf4e1163218f3bfa7a84f14d2c4ccef462b4696cfc8e62586d86daf86831d712",
    "history": [
@@ -29164,8 +29164,8 @@
    "start": "2026-12-14",
    "end": "2026-12-18",
    "winnerDate": "2027-03-31",
-   "detailCheckedAt": "2026-12-24T06:37:12+09:00",
-   "sourceTextSha256": "e5d2afc5e4f2449d9b73a5343cfc8de7e709437d81658e09141d6f7a5036311d",
+   "detailCheckedAt": "2026-12-30T12:45:38+09:00",
+   "sourceTextSha256": "03367b124c726ac34e37dd0a68a800379eff6856deddc0a346c996e48371ba25",
    "reviewRequired": true,
    "hash": "deac80015fd98e552339369e90014c2d0e82df61ce1bfe422e874f5ddb333dab",
    "history": [
@@ -35058,8 +35058,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-24T10:56:34+09:00",
-   "sourceTextSha256": "86368dc6f62825b0f7294f7d52d8f9dccf18bd778eadf6a739c98600677a7f2e",
+   "detailCheckedAt": "2026-12-30T12:45:47+09:00",
+   "sourceTextSha256": "516097814c0e79f5d912c8c78c607b6cb7a5613e6ac8f1c2a59e1285546c777d",
    "reviewRequired": true,
    "hash": "f359d4cbc770c43f82316f6248fb2d1d41287c5bdc2b1fe7c2e092107578470f",
    "history": [
@@ -35116,8 +35116,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-24T10:56:39+09:00",
-   "sourceTextSha256": "46c9c624f173a7166ebbec2fdf5847006bf40c2f2aec79154b11cd8bc246b503",
+   "detailCheckedAt": "2026-12-30T12:45:53+09:00",
+   "sourceTextSha256": "5d3df163b6a58591f163f31605104597bc2156fa2aace31ee4a679abd9bbfbdb",
    "reviewRequired": true,
    "hash": "0fa39a76b96de50304d3fd3af6495f1dfe8f50359c979cb03d8b07f76ba55c61",
    "history": [
@@ -35170,8 +35170,8 @@
    ],
    "start": null,
    "end": null,
-   "detailCheckedAt": "2026-12-24T10:56:36+09:00",
-   "sourceTextSha256": "c9b484b669815433d8eb30061dc9c0e797685d895fccfd58b12c6de66fc2b63b",
+   "detailCheckedAt": "2026-12-30T12:45:50+09:00",
+   "sourceTextSha256": "6c3c228660726d7a0e6c25dfd55de30003687c44749b6e2d08d5ebeb9d6ff0e8",
    "reviewRequired": true,
    "hash": "17fd43d41823a2000af8d59bafcf83f197ab3fe63013d2d880f9f3364546640a",
    "history": [
@@ -35655,6 +35655,52 @@
      "at": "2026-12-29T11:25:11+09:00",
      "hash": "1696df126110744ac5a988e32ffb1a7116afa32a79d49cde51953b7a77ba3c1b",
      "title": "문산당동1_(공임50년)예비입주자모집",
+     "status": "공고중"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021253",
+   "agency": "LH",
+   "type": "매입임대",
+   "region": "전국",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021253&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "published": "2026-12-30",
+   "postingEnd": "2027-01-15",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "경남 함양군 서하면 다자녀 매입임대주택 예비입주자 모집공고",
+    "published": "2026-12-30",
+    "postingEnd": "2027-01-15",
+    "status": "공고중",
+    "region": "전국",
+    "type": "매입임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021253&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+   },
+   "status": "공고중",
+   "title": "경남 함양군 서하면 다자녀 매입임대주택 예비입주자 모집공고",
+   "units": [],
+   "attachments": [
+    {
+     "title": "함양군다자녀매입임대예비입주자모집공고문(261230).hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70202141"
+    },
+    {
+     "title": "함양군다자녀매입임대예비입주자모집공고문(261230).pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70202142"
+    }
+   ],
+   "start": null,
+   "end": null,
+   "detailCheckedAt": "2026-12-30T12:45:27+09:00",
+   "sourceTextSha256": "af30a1f957ea0e7489c26f100af2b1b79dc918996b04de8dc79c5c5665d430b2",
+   "reviewRequired": true,
+   "hash": "86a0b46fc9ee10ec42087076ae36721c2cc3acb601a497decd1fb67b7d2932a0",
+   "history": [
+    {
+     "at": "2026-12-30T12:45:53+09:00",
+     "hash": "86a0b46fc9ee10ec42087076ae36721c2cc3acb601a497decd1fb67b7d2932a0",
+     "title": "경남 함양군 서하면 다자녀 매입임대주택 예비입주자 모집공고",
      "status": "공고중"
     }
    ]
