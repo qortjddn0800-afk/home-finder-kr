@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T09:44:08+09:00",
+ "updatedAt": "2026-12-31T16:27:39+09:00",
  "mode": "LH 공개 목록",
  "detailErrors": [],
  "notices": [
@@ -4155,8 +4155,8 @@
    "moveIn": null,
    "pdfSha256": "d569e5f47fd7d3992675ed2c8fab30fc23f36b7d9cfcf30758f78b6bc6a95acf",
    "reviewedPdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465",
-   "detailCheckedAt": "2026-12-31T09:42:45+09:00",
-   "sourceTextSha256": "454ab2866dd8d269db0896adb4405d647929a33b2dd20a707d14688d1f59b27e",
+   "detailCheckedAt": "2026-12-31T16:27:08+09:00",
+   "sourceTextSha256": "98681c2ca8c196e1c70ba82eb1194a1028fde454b53b3eab1aaae04287c07092",
    "reviewRequired": false,
    "hash": "b86d2a254ca7bf422f20c53147894b101b6f930e77104b1aaf94cf3c4ca5964f",
    "history": [
@@ -5080,8 +5080,8 @@
    "documentResult": "2026-12-04",
    "winnerDate": "2027-03-26",
    "supersededBy": "2015122300021131",
-   "detailCheckedAt": "2026-12-31T09:42:42+09:00",
-   "sourceTextSha256": "b44f3e09002f62f65c1a3f9b72e094c08a796fc0ca7e4699783cd79953668c1c",
+   "detailCheckedAt": "2026-12-31T16:27:05+09:00",
+   "sourceTextSha256": "16fa97f2d366be03d397b581253f51165870be2627c81a3b831f8223aed54d7d",
    "reviewRequired": true,
    "hash": "10accdf3d70ae92608a1db3c17c07fdcbf7a8c4794cfb121858d7e6f14eb71a3",
    "history": [
@@ -36006,16 +36006,10 @@
    "id": "2015122300021250",
    "agency": "LH",
    "type": "매입임대",
-   "title": "[경기남부] 수원시 청년 매입임대주택 예비입주자 모집공고",
    "region": "경기도",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021250&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "published": "2026-12-30",
    "postingEnd": "2027-01-13",
-   "status": "공고중",
-   "start": null,
-   "end": null,
-   "units": [],
-   "attachments": [],
    "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
    "listFields": {
     "title": "[경기남부] 수원시 청년 매입임대주택 예비입주자 모집공고",
@@ -36026,11 +36020,43 @@
     "type": "매입임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021250&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
    },
-   "hash": "dbc3011abb9cdd86b793786bec658c146fee3a2a47a4cad50094a9addd983d40",
+   "status": "공고중",
+   "title": "[경기남부] 수원시 청년 매입임대주택 예비입주자 모집공고",
+   "units": [],
+   "attachments": [
+    {
+     "title": "경기남부지역본부수원시청년매입임대주택예비입주자모집공고문.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70207829"
+    },
+    {
+     "title": "경기남부지역본부수원시청년매입임대주택예비입주자모집공고문.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70207830"
+    },
+    {
+     "title": "'26년수원시청년매입임대공고주택내역_게시용.xlsx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70209227"
+    },
+    {
+     "title": "청년매입임대_QnA.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70207831"
+    }
+   ],
+   "start": null,
+   "end": null,
+   "detailCheckedAt": "2026-12-31T16:27:31+09:00",
+   "sourceTextSha256": "0494a9113289322be2ba2b3702d255ede8e18dd2200ebfd589f99db8e71bc927",
+   "reviewRequired": true,
+   "hash": "89007a74a8bbfca6350f154f746b5d7cb19da51a9ee79e70dec3d255765d387f",
    "history": [
     {
      "at": "2026-12-30T20:53:31+09:00",
      "hash": "dbc3011abb9cdd86b793786bec658c146fee3a2a47a4cad50094a9addd983d40",
+     "title": "[경기남부] 수원시 청년 매입임대주택 예비입주자 모집공고",
+     "status": "공고중"
+    },
+    {
+     "at": "2026-12-31T16:27:39+09:00",
+     "hash": "89007a74a8bbfca6350f154f746b5d7cb19da51a9ee79e70dec3d255765d387f",
      "title": "[경기남부] 수원시 청년 매입임대주택 예비입주자 모집공고",
      "status": "공고중"
     }
@@ -36271,16 +36297,10 @@
    "id": "2015122300021260",
    "agency": "LH",
    "type": "매입임대",
-   "title": "[경기 군포·안산시] 26년 3차 기숙사형 청년주택 예비입주자 모집공고",
    "region": "경기도",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021260&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "published": "2026-12-30",
    "postingEnd": "2027-01-13",
-   "status": "공고중",
-   "start": null,
-   "end": null,
-   "units": [],
-   "attachments": [],
    "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
    "listFields": {
     "title": "[경기 군포·안산시] 26년 3차 기숙사형 청년주택 예비입주자 모집공고",
@@ -36291,11 +36311,43 @@
     "type": "매입임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021260&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
    },
-   "hash": "92250e2961b4585ecf944a53a75f8089bbcd822e35aa76b43fed42da7080c939",
+   "status": "공고중",
+   "title": "[경기 군포·안산시] 26년 3차 기숙사형 청년주택 예비입주자 모집공고",
+   "units": [],
+   "attachments": [
+    {
+     "title": "26년3차경기남부지역본부기숙사형청년주택예비입주자모집공고문.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70209261"
+    },
+    {
+     "title": "26년3차경기남부지역본부기숙사형청년주택예비입주자모집공고문.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70209262"
+    },
+    {
+     "title": "26년3차기숙사형공고주택내역_게시용.xlsx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70209319"
+    },
+    {
+     "title": "기숙사형청년주택_QnA.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70205476"
+    }
+   ],
+   "start": null,
+   "end": null,
+   "detailCheckedAt": "2026-12-31T16:27:15+09:00",
+   "sourceTextSha256": "49d05ac5d984da98914e71da87acde98860fe936a2ab2df5aeb43bc1501bea82",
+   "reviewRequired": true,
+   "hash": "b5b44128364c298c5fecaebf3d0d68adfdfa514b32b5ab84de9e3c4f57c6f6ca",
    "history": [
     {
      "at": "2026-12-30T20:53:31+09:00",
      "hash": "92250e2961b4585ecf944a53a75f8089bbcd822e35aa76b43fed42da7080c939",
+     "title": "[경기 군포·안산시] 26년 3차 기숙사형 청년주택 예비입주자 모집공고",
+     "status": "공고중"
+    },
+    {
+     "at": "2026-12-31T16:27:39+09:00",
+     "hash": "b5b44128364c298c5fecaebf3d0d68adfdfa514b32b5ab84de9e3c4f57c6f6ca",
      "title": "[경기 군포·안산시] 26년 3차 기숙사형 청년주택 예비입주자 모집공고",
      "status": "공고중"
     }
@@ -36413,16 +36465,10 @@
    "id": "2015122300021251",
    "agency": "LH",
    "type": "매입임대",
-   "title": "[전남광주통합특별시 해남군] 다자녀 매입임대주택 예비입주자 모집 공고",
    "region": "전국",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021251&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "published": "2026-12-30",
    "postingEnd": "2027-01-15",
-   "status": "공고중",
-   "start": null,
-   "end": null,
-   "units": [],
-   "attachments": [],
    "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
    "listFields": {
     "title": "[전남광주통합특별시 해남군] 다자녀 매입임대주택 예비입주자 모집 공고",
@@ -36433,11 +36479,39 @@
     "type": "매입임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021251&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
    },
-   "hash": "1fc534449893b668df6a4fcddc52843fb204ce0a50b7b3b556efa9dcff9d918b",
+   "status": "공고중",
+   "title": "[전남광주통합특별시 해남군] 다자녀 매입임대주택 예비입주자 모집 공고",
+   "units": [],
+   "attachments": [
+    {
+     "title": "해남군다자녀매입임대주택예비입주자모집공고문(20261230).hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70209372"
+    },
+    {
+     "title": "해남군다자녀매입임대주택예비입주자모집공고문(20261230).pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70209376"
+    },
+    {
+     "title": "해남군다자녀매입임대주택공급대상주택목록.xlsx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70209381"
+    }
+   ],
+   "start": null,
+   "end": null,
+   "detailCheckedAt": "2026-12-31T16:27:28+09:00",
+   "sourceTextSha256": "37216783ae2707d71dfb97b67b15f12e3fe6ae21b3bdad45abeec0b19f07c397",
+   "reviewRequired": true,
+   "hash": "9b8cb1bfb7fc9836c432df8be87d90cdec7f3904cd58a411ef2a2e50d587f027",
    "history": [
     {
      "at": "2026-12-30T20:53:31+09:00",
      "hash": "1fc534449893b668df6a4fcddc52843fb204ce0a50b7b3b556efa9dcff9d918b",
+     "title": "[전남광주통합특별시 해남군] 다자녀 매입임대주택 예비입주자 모집 공고",
+     "status": "공고중"
+    },
+    {
+     "at": "2026-12-31T16:27:39+09:00",
+     "hash": "9b8cb1bfb7fc9836c432df8be87d90cdec7f3904cd58a411ef2a2e50d587f027",
      "title": "[전남광주통합특별시 해남군] 다자녀 매입임대주택 예비입주자 모집 공고",
      "status": "공고중"
     }
@@ -36447,16 +36521,10 @@
    "id": "2015122300021252",
    "agency": "LH",
    "type": "매입임대",
-   "title": "[전남광주통합특별시 해남군] 일반 매입임대주택 예비입주자 모집 공고",
    "region": "전국",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021252&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "published": "2026-12-30",
    "postingEnd": "2027-01-15",
-   "status": "공고중",
-   "start": null,
-   "end": null,
-   "units": [],
-   "attachments": [],
    "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
    "listFields": {
     "title": "[전남광주통합특별시 해남군] 일반 매입임대주택 예비입주자 모집 공고",
@@ -36467,11 +36535,39 @@
     "type": "매입임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021252&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
    },
-   "hash": "0b91120a9ba4471545f5d8e61790344d3a4f47112fa51531dc0f15f41f0b0646",
+   "status": "공고중",
+   "title": "[전남광주통합특별시 해남군] 일반 매입임대주택 예비입주자 모집 공고",
+   "units": [],
+   "attachments": [
+    {
+     "title": "해남군일반매입임대주택예비입주자모집공고문(20261230).hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70209417"
+    },
+    {
+     "title": "해남군일반매입임대주택예비입주자모집공고문(20261230).pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70209424"
+    },
+    {
+     "title": "해남군일반매입임대주택공급대상주택목록.xlsx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70209438"
+    }
+   ],
+   "start": null,
+   "end": null,
+   "detailCheckedAt": "2026-12-31T16:27:25+09:00",
+   "sourceTextSha256": "55dcfc12ddc6d6e29dc9c5fe64c953e5ad970495bc6858e0f6ccb25b762e7bc1",
+   "reviewRequired": true,
+   "hash": "6ed5a12d2f9280f4bb637f211e3c0510d1cdc6b7f50fdf3ce9a71ae7129343b9",
    "history": [
     {
      "at": "2026-12-30T20:53:31+09:00",
      "hash": "0b91120a9ba4471545f5d8e61790344d3a4f47112fa51531dc0f15f41f0b0646",
+     "title": "[전남광주통합특별시 해남군] 일반 매입임대주택 예비입주자 모집 공고",
+     "status": "공고중"
+    },
+    {
+     "at": "2026-12-31T16:27:39+09:00",
+     "hash": "6ed5a12d2f9280f4bb637f211e3c0510d1cdc6b7f50fdf3ce9a71ae7129343b9",
      "title": "[전남광주통합특별시 해남군] 일반 매입임대주택 예비입주자 모집 공고",
      "status": "공고중"
     }
@@ -36481,16 +36577,10 @@
    "id": "2015122300021249",
    "agency": "LH",
    "type": "통합공공임대",
-   "title": "의왕초평 A-4블록 통합공공임대주택 최초 입주자 모집공고",
    "region": "경기도",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021249&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
    "published": "2026-12-30",
    "postingEnd": "2027-01-13",
-   "status": "공고중",
-   "start": null,
-   "end": null,
-   "units": [],
-   "attachments": [],
    "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
    "listFields": {
     "title": "의왕초평 A-4블록 통합공공임대주택 최초 입주자 모집공고",
@@ -36501,11 +36591,185 @@
     "type": "통합공공임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021249&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
    },
-   "hash": "d1b1945a5b0d50fffee75421a0fcdca338e156ea2498fce3119541f90cdf189c",
+   "status": "공고중",
+   "title": "의왕초평 A-4블록 통합공공임대주택 최초 입주자 모집공고",
+   "units": [
+    {
+     "complex": "의왕초평 A-4블록 통합공공임대주택",
+     "address": "경기도 의왕시 초평동 71-3",
+     "lat": 37.3179825,
+     "lng": 126.9376537,
+     "name": "의왕초평 A-4블록 통합공공임대주택 26A",
+     "unitType": "26A",
+     "group": null,
+     "area": 26.04,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70183062",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021249&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
+    },
+    {
+     "complex": "의왕초평 A-4블록 통합공공임대주택",
+     "address": "경기도 의왕시 초평동 71-3",
+     "lat": 37.3179825,
+     "lng": 126.9376537,
+     "name": "의왕초평 A-4블록 통합공공임대주택 26AS",
+     "unitType": "26AS",
+     "group": null,
+     "area": 26.04,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70183063",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021249&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
+    },
+    {
+     "complex": "의왕초평 A-4블록 통합공공임대주택",
+     "address": "경기도 의왕시 초평동 71-3",
+     "lat": 37.3179825,
+     "lng": 126.9376537,
+     "name": "의왕초평 A-4블록 통합공공임대주택 36A",
+     "unitType": "36A",
+     "group": null,
+     "area": 36.19,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70183065",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021249&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
+    },
+    {
+     "complex": "의왕초평 A-4블록 통합공공임대주택",
+     "address": "경기도 의왕시 초평동 71-3",
+     "lat": 37.3179825,
+     "lng": 126.9376537,
+     "name": "의왕초평 A-4블록 통합공공임대주택 36B",
+     "unitType": "36B",
+     "group": null,
+     "area": 36.07,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70183064",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021249&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
+    },
+    {
+     "complex": "의왕초평 A-4블록 통합공공임대주택",
+     "address": "경기도 의왕시 초평동 71-3",
+     "lat": 37.3179825,
+     "lng": 126.9376537,
+     "name": "의왕초평 A-4블록 통합공공임대주택 46A",
+     "unitType": "46A",
+     "group": null,
+     "area": 46.44,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70183066",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021249&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
+    },
+    {
+     "complex": "의왕초평 A-4블록 통합공공임대주택",
+     "address": "경기도 의왕시 초평동 71-3",
+     "lat": 37.3179825,
+     "lng": 126.9376537,
+     "name": "의왕초평 A-4블록 통합공공임대주택 46B",
+     "unitType": "46B",
+     "group": null,
+     "area": 46.32,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70183067",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021249&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
+    },
+    {
+     "complex": "의왕초평 A-4블록 통합공공임대주택",
+     "address": "경기도 의왕시 초평동 71-3",
+     "lat": 37.3179825,
+     "lng": 126.9376537,
+     "name": "의왕초평 A-4블록 통합공공임대주택 46C",
+     "unitType": "46C",
+     "group": null,
+     "area": 46.32,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70183068",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021249&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "의왕초평A-4블록통합공공임대입주자모집공고문.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70220790"
+    },
+    {
+     "title": "의왕초평A-4블록통합공공임대입주자모집공고문.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70220793"
+    },
+    {
+     "title": "의왕초평A-4블록통합공공임대팸플릿.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70215608"
+    },
+    {
+     "title": "[양식1]개인정보수집이용및제3자제공동의서(필수).hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70220462"
+    },
+    {
+     "title": "[양식2]금융정보등제공동의서(필수).hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70220467"
+    },
+    {
+     "title": "[양식3]자산보유사실확인서(필수).hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70220472"
+    },
+    {
+     "title": "[양식4]예비입주자중복선정불가사항확인서(필수).hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70221328"
+    },
+    {
+     "title": "[양식5]예비신혼부부신청확인서및세대구성확인서(해당자).hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70220478"
+    },
+    {
+     "title": "위임장(양식).hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70216080"
+    }
+   ],
+   "start": "2027-01-11",
+   "end": "2027-01-13",
+   "documentResult": "2027-01-19",
+   "winnerDate": "2027-05-17",
+   "detailCheckedAt": "2026-12-31T16:27:33+09:00",
+   "sourceTextSha256": "141c3a842e8966d003810a37001cd1f809895cb493e51e316c4526d5da44425c",
+   "reviewRequired": true,
+   "hash": "41ecf522b0384549a02bb5dbb813dc01425aea211837ea60dd7c769f58b39acf",
    "history": [
     {
      "at": "2026-12-30T20:53:31+09:00",
      "hash": "d1b1945a5b0d50fffee75421a0fcdca338e156ea2498fce3119541f90cdf189c",
+     "title": "의왕초평 A-4블록 통합공공임대주택 최초 입주자 모집공고",
+     "status": "공고중"
+    },
+    {
+     "at": "2026-12-31T16:27:39+09:00",
+     "hash": "41ecf522b0384549a02bb5dbb813dc01425aea211837ea60dd7c769f58b39acf",
      "title": "의왕초평 A-4블록 통합공공임대주택 최초 입주자 모집공고",
      "status": "공고중"
     }
@@ -36515,16 +36779,10 @@
    "id": "2015122300021254",
    "agency": "LH",
    "type": "매입임대",
-   "title": "[강원지역본부] 26년 4차 기숙사형 청년주택 예비자 모집공고",
    "region": "강원특별자치도",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021254&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "published": "2026-12-30",
    "postingEnd": "2027-01-13",
-   "status": "공고중",
-   "start": null,
-   "end": null,
-   "units": [],
-   "attachments": [],
    "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
    "listFields": {
     "title": "[강원지역본부] 26년 4차 기숙사형 청년주택 예비자 모집공고",
@@ -36535,11 +36793,43 @@
     "type": "매입임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021254&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
    },
-   "hash": "d24ab7ed0505de5660213ac4ec4852f2a7fb51575fd523e943cbbae3bfadaa9f",
+   "status": "공고중",
+   "title": "[강원지역본부] 26년 4차 기숙사형 청년주택 예비자 모집공고",
+   "units": [],
+   "attachments": [
+    {
+     "title": "1-2.26년4차기숙사형청년주택입주자모집공고문(강원지역본부).hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70202345"
+    },
+    {
+     "title": "1-2.26년4차기숙사형청년주택입주자모집공고문(강원지역본부).pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70202346"
+    },
+    {
+     "title": "2-2.26년4차기숙사형청년주택_공급주택목록(강원지역본부).xlsx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70202347"
+    },
+    {
+     "title": "3-2.26년4차기숙사형청년주택_QnA.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70202348"
+    }
+   ],
+   "start": null,
+   "end": null,
+   "detailCheckedAt": "2026-12-31T16:27:21+09:00",
+   "sourceTextSha256": "fca0f8c1e1feb318b3c32fa8a85ec46e9c10711269c5a891387901e4511a100e",
+   "reviewRequired": true,
+   "hash": "eeec155dba93bbfa12ac76c81507edea0996762ae81a40ec051b3df28f79f5ec",
    "history": [
     {
      "at": "2026-12-30T20:53:31+09:00",
      "hash": "d24ab7ed0505de5660213ac4ec4852f2a7fb51575fd523e943cbbae3bfadaa9f",
+     "title": "[강원지역본부] 26년 4차 기숙사형 청년주택 예비자 모집공고",
+     "status": "공고중"
+    },
+    {
+     "at": "2026-12-31T16:27:39+09:00",
+     "hash": "eeec155dba93bbfa12ac76c81507edea0996762ae81a40ec051b3df28f79f5ec",
      "title": "[강원지역본부] 26년 4차 기숙사형 청년주택 예비자 모집공고",
      "status": "공고중"
     }
@@ -36681,16 +36971,10 @@
    "id": "2015122300021259",
    "agency": "LH",
    "type": "매입임대",
-   "title": "[강원지역본부] 26년 4차 신혼신생아1 매입임대주택 예비자 모집공고",
    "region": "강원특별자치도",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021259&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "published": "2026-12-30",
    "postingEnd": "2027-01-13",
-   "status": "공고중",
-   "start": null,
-   "end": null,
-   "units": [],
-   "attachments": [],
    "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
    "listFields": {
     "title": "[강원지역본부] 26년 4차 신혼신생아1 매입임대주택 예비자 모집공고",
@@ -36701,11 +36985,43 @@
     "type": "매입임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021259&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
    },
-   "hash": "cf5b0738d54f7c86d925e216e27d2ea6f4da61170ca9019d715cef01656154ef",
+   "status": "공고중",
+   "title": "[강원지역본부] 26년 4차 신혼신생아1 매입임대주택 예비자 모집공고",
+   "units": [],
+   "attachments": [
+    {
+     "title": "1-3.26년4차신혼신생아Ⅰ입주자모집공고문(강원지역본부).hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70205282"
+    },
+    {
+     "title": "1-3.26년4차신혼신생아Ⅰ입주자모집공고문(강원지역본부).pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70205283"
+    },
+    {
+     "title": "2-3.26년4차신혼신생아매입임대1_공급주택목록(강원지역본부).xlsx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70205284"
+    },
+    {
+     "title": "3-3.26년4차신혼？신생아매입임대Ⅰ_QnA.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70205285"
+    }
+   ],
+   "start": null,
+   "end": null,
+   "detailCheckedAt": "2026-12-31T16:27:18+09:00",
+   "sourceTextSha256": "d735f1853168d686e31d5e68299d32f4ceb857812d9680365d11d2051c1897ec",
+   "reviewRequired": true,
+   "hash": "ec4ebeeac7947d7e4229c1b80e1d36190144011db3748cc0ac0362798f99bb3c",
    "history": [
     {
      "at": "2026-12-30T20:53:31+09:00",
      "hash": "cf5b0738d54f7c86d925e216e27d2ea6f4da61170ca9019d715cef01656154ef",
+     "title": "[강원지역본부] 26년 4차 신혼신생아1 매입임대주택 예비자 모집공고",
+     "status": "공고중"
+    },
+    {
+     "at": "2026-12-31T16:27:39+09:00",
+     "hash": "ec4ebeeac7947d7e4229c1b80e1d36190144011db3748cc0ac0362798f99bb3c",
      "title": "[강원지역본부] 26년 4차 신혼신생아1 매입임대주택 예비자 모집공고",
      "status": "공고중"
     }
@@ -36872,16 +37188,10 @@
    "id": "2015122300021247",
    "agency": "LH",
    "type": "집주인임대",
-   "title": "[서울지역본부] 집주인 임대주택 예비입주자 모집공고(건설개량형)",
    "region": "서울특별시",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021247&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=36&mi=1026",
    "published": "2026-12-30",
    "postingEnd": "2027-01-13",
-   "status": "공고중",
-   "start": null,
-   "end": null,
-   "units": [],
-   "attachments": [],
    "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
    "listFields": {
     "title": "[서울지역본부] 집주인 임대주택 예비입주자 모집공고(건설개량형)",
@@ -36892,11 +37202,63 @@
     "type": "집주인임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021247&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=36&mi=1026"
    },
-   "hash": "5a3c34e377c16e26c5045f00286d2b0d1afd4c26c1233dbc699a3507a9917f57",
+   "status": "공고중",
+   "title": "[서울지역본부] 집주인 임대주택 예비입주자 모집공고(건설개량형)",
+   "units": [],
+   "attachments": [
+    {
+     "title": "집주인임대주택(건설개량형)_예비입주자_모집공고문_서울지역본부.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70200187"
+    },
+    {
+     "title": "집주인임대주택(건설개량형)_예비입주자_모집공고문_서울지역본부.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70200188"
+    },
+    {
+     "title": "1.강동구암사동_주택사진및위치도.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70205624"
+    },
+    {
+     "title": "2.서대문구홍은동_주택사진및위치도.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70205625"
+    },
+    {
+     "title": "3.서대문구연희동_주택사진및위치도.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70205626"
+    },
+    {
+     "title": "4.은평구대조동_주택사진및위치도.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70205627"
+    },
+    {
+     "title": "5.은평구불광동_주택사진및위치도.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70205628"
+    },
+    {
+     "title": "6.중구예장동_주택사진및위치도.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70205629"
+    },
+    {
+     "title": "집주인임대주택(건설개량형)_공급대상_주택목록_서울지역본부.xlsx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70216986"
+    }
+   ],
+   "start": null,
+   "end": null,
+   "detailCheckedAt": "2026-12-31T16:27:39+09:00",
+   "sourceTextSha256": "3ef72afaa43cfb3ada7e55012521c688a1dc1b758aa1d777f57df6a092daec4c",
+   "reviewRequired": true,
+   "hash": "08462e36135b4298ee1758231fb04e6f92dd5125495a40298722f287d731a3fd",
    "history": [
     {
      "at": "2026-12-30T20:53:31+09:00",
      "hash": "5a3c34e377c16e26c5045f00286d2b0d1afd4c26c1233dbc699a3507a9917f57",
+     "title": "[서울지역본부] 집주인 임대주택 예비입주자 모집공고(건설개량형)",
+     "status": "공고중"
+    },
+    {
+     "at": "2026-12-31T16:27:39+09:00",
+     "hash": "08462e36135b4298ee1758231fb04e6f92dd5125495a40298722f287d731a3fd",
      "title": "[서울지역본부] 집주인 임대주택 예비입주자 모집공고(건설개량형)",
      "status": "공고중"
     }
@@ -36906,16 +37268,10 @@
    "id": "2015122300021248",
    "agency": "LH",
    "type": "집주인임대",
-   "title": "[서울지역본부] 집주인 임대주택 예비입주자 모집공고(매입형)",
    "region": "서울특별시",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021248&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=37&mi=1026",
    "published": "2026-12-30",
    "postingEnd": "2027-01-13",
-   "status": "공고중",
-   "start": null,
-   "end": null,
-   "units": [],
-   "attachments": [],
    "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
    "listFields": {
     "title": "[서울지역본부] 집주인 임대주택 예비입주자 모집공고(매입형)",
@@ -36926,11 +37282,39 @@
     "type": "집주인임대",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021248&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=37&mi=1026"
    },
-   "hash": "53c4938b81506b63995d73ff006521a04a071f3f6ff31c14c4fb67e82f9616e4",
+   "status": "공고중",
+   "title": "[서울지역본부] 집주인 임대주택 예비입주자 모집공고(매입형)",
+   "units": [],
+   "attachments": [
+    {
+     "title": "집주인임대주택(매입형)_예비입주자_모집공고문_서울지역본부.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70200164"
+    },
+    {
+     "title": "집주인임대주택(매입형)_예비입주자_모집공고문_서울지역본부.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70200166"
+    },
+    {
+     "title": "강서구화곡동_평면도.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70212671"
+    }
+   ],
+   "start": null,
+   "end": null,
+   "detailCheckedAt": "2026-12-31T16:27:36+09:00",
+   "sourceTextSha256": "1a1a3d16ce98a21c2d6aafe91be399675d0bb49041302785bd560023c8f0024b",
+   "reviewRequired": true,
+   "hash": "f5334fbe1f6629fbcfc352220d475abc7b248a0fde3df8ed559a56de1d88932a",
    "history": [
     {
      "at": "2026-12-30T20:53:31+09:00",
      "hash": "53c4938b81506b63995d73ff006521a04a071f3f6ff31c14c4fb67e82f9616e4",
+     "title": "[서울지역본부] 집주인 임대주택 예비입주자 모집공고(매입형)",
+     "status": "공고중"
+    },
+    {
+     "at": "2026-12-31T16:27:39+09:00",
+     "hash": "f5334fbe1f6629fbcfc352220d475abc7b248a0fde3df8ed559a56de1d88932a",
      "title": "[서울지역본부] 집주인 임대주택 예비입주자 모집공고(매입형)",
      "status": "공고중"
     }
@@ -36966,6 +37350,113 @@
      "at": "2026-12-30T20:53:31+09:00",
      "hash": "5935c73872e95e8450e1293e1adfe0565a18787949b92061006069c0a8bd7c56",
      "title": "[인천지역본부] 26년 8차 청년 매입임대주택 예비입주자 모집공고(인천)",
+     "status": "공고중"
+    }
+   ]
+  },
+  {
+   "id": "2015122300021214",
+   "agency": "LH",
+   "type": "통합공공임대",
+   "region": "전남광주통합특별시",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021214&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
+   "published": "2026-12-31",
+   "postingEnd": "2027-01-20",
+   "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
+   "listFields": {
+    "title": "완도중도 통합공공임대(고령자복지주택) 최초 입주자모집(2026.12.31.공고)",
+    "published": "2026-12-31",
+    "postingEnd": "2027-01-20",
+    "status": "공고중",
+    "region": "전남광주통합특별시",
+    "type": "통합공공임대",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021214&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
+   },
+   "status": "공고중",
+   "title": "완도중도 통합공공임대(고령자복지주택) 최초 입주자모집(2026.12.31.공고)",
+   "units": [
+    {
+     "complex": "완도중도 통합공공임대",
+     "address": "전남광주통합특별시 완도군 완도읍 중도리 760-1",
+     "lat": 34.3025128,
+     "lng": 126.7125149,
+     "name": "완도중도 통합공공임대 31AS",
+     "unitType": "31AS",
+     "group": null,
+     "area": 31.74,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70052201",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021214&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
+    },
+    {
+     "complex": "완도중도 통합공공임대",
+     "address": "전남광주통합특별시 완도군 완도읍 중도리 760-1",
+     "lat": 34.3025128,
+     "lng": 126.7125149,
+     "name": "완도중도 통합공공임대 46AS",
+     "unitType": "46AS",
+     "group": null,
+     "area": 46.9,
+     "floorplan": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70052208",
+     "deposit": null,
+     "rent": null,
+     "count": null,
+     "reserve": null,
+     "combinedCount": null,
+     "source": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021214&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
+    }
+   ],
+   "attachments": [
+    {
+     "title": "완도중도통합공공임대주택(고령자복지주택)최초입주자모집공고(안)(2026.12.31.공고).hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70215140"
+    },
+    {
+     "title": "완도중도통합공공임대주택(고령자복지주택)최초입주자모집공고(안)(2026.12.31.공고).pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70215143"
+    },
+    {
+     "title": "완도중도통합공공임대주택팸플릿.pdf",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70215149"
+    },
+    {
+     "title": "[양식1-필수]개인정보수집이용및제3자제공동의서.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70212233"
+    },
+    {
+     "title": "[양식2-필수]금융정보등제공동의서.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70212236"
+    },
+    {
+     "title": "[양식3-필수]자산보유사실확인서.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70213205"
+    },
+    {
+     "title": "[양식4-필수]예비입주자중복선정불가사항확인서.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70213209"
+    },
+    {
+     "title": "[양식5-해당자]위임장_완도중도.hwpx",
+     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70213210"
+    }
+   ],
+   "start": "2027-01-15",
+   "end": "2027-01-20",
+   "documentResult": "2027-01-27",
+   "winnerDate": "2027-06-03",
+   "detailCheckedAt": "2026-12-31T16:27:11+09:00",
+   "sourceTextSha256": "63b0c0554f622a9df5b8a72ebf10d38b42337a5dbf53bee097d44f7c99dd90c4",
+   "reviewRequired": true,
+   "hash": "b61fdba8af9e56d8c0074789058834f23b5975c5be33197b3bf8f4a3930a5eb6",
+   "history": [
+    {
+     "at": "2026-12-31T16:27:39+09:00",
+     "hash": "b61fdba8af9e56d8c0074789058834f23b5975c5be33197b3bf8f4a3930a5eb6",
+     "title": "완도중도 통합공공임대(고령자복지주택) 최초 입주자모집(2026.12.31.공고)",
      "status": "공고중"
     }
    ]
