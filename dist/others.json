@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T20:07:40+09:00",
+  "updatedAt": "2027-01-02T03:54:06+09:00",
   "verifiedAt": "2026-11-30T11:57:48+09:00",
   "notices": [
     {
@@ -1180,7 +1180,7 @@
       "type": "매입임대",
       "sourceHash": "9addb8d39f789eea34855d0a61760b5e4886d8dbea2d68d2b384e01040880c67",
       "digest": "7d46336ccfcb470c083f332568b38c64fae59fe759a56900d2e32067f49cf38d",
-      "lastSeenAt": "2026-12-31T04:34:10+09:00",
+      "lastSeenAt": "2027-01-02T03:53:59+09:00",
       "version": 5,
       "history": [
         {
@@ -1902,7 +1902,7 @@
       "type": "행복주택",
       "sourceHash": "19ce7ecffaf05fc8fa18186ffa06717d44b0463bab67aac4aea82958dca261e8",
       "digest": "188d9e3443837bc4f60c92a1cb5450096afc92366b413e3da55aadcfc3a0da83",
-      "lastSeenAt": "2026-12-31T04:34:10+09:00",
+      "lastSeenAt": "2027-01-02T03:53:59+09:00",
       "version": 4,
       "history": [
         {
@@ -2034,7 +2034,7 @@
       "type": "국민임대",
       "sourceHash": "8aab81441643ece4c52b5c2be45a35ccc5d0e9fb9239d1db7ed9507e331da01b",
       "digest": "82a19ddb524fd58114b43e9b9d09d4560472b6578bdb77bbffc4ff669ed245b5",
-      "lastSeenAt": "2026-12-31T04:34:10+09:00",
+      "lastSeenAt": "2027-01-02T03:53:59+09:00",
       "version": 2,
       "history": [
         {
@@ -2114,7 +2114,7 @@
       "type": "국민임대",
       "sourceHash": "972f3436e212efd0bdeaf7169881e0145828a5ebb48b58d19bbf71de86e4141c",
       "digest": "99eca193535aa512bcb7b424fb691b1ce68663fa8c401215136f5456d22ed1b2",
-      "lastSeenAt": "2026-12-31T04:34:10+09:00",
+      "lastSeenAt": "2027-01-02T03:53:59+09:00",
       "version": 2,
       "history": [
         {
@@ -2202,7 +2202,7 @@
       "type": "장기전세",
       "sourceHash": "128adb3d469e6ea47de7f52088f05b2665103e88c853014a2157f399917ee39a",
       "digest": "02a3d895601aaf623acc107f38a0247b35b96ac165af64e3d3f9cfa27904dcf6",
-      "lastSeenAt": "2026-12-31T04:34:10+09:00",
+      "lastSeenAt": "2027-01-02T03:53:59+09:00",
       "version": 2,
       "history": [
         {
@@ -4529,7 +4529,7 @@
       "type": "매입임대",
       "sourceHash": "168d49d17d24b1a409a8dcd860b49bf16010952f03e1ed796ffeda92cb084722",
       "digest": "377146fc96b7a913718a7870f0d976bd8aabc30d59b3338deadb7d4dd0e326bc",
-      "lastSeenAt": "2026-12-31T04:34:10+09:00",
+      "lastSeenAt": "2027-01-02T03:53:59+09:00",
       "version": 3,
       "history": [
         {
@@ -4578,7 +4578,7 @@
       "type": "매입임대",
       "sourceHash": "9b667b18853aea58a9d85cc4e66c9d12a6aa4f4957f30190788c2905cd9085c9",
       "digest": "168bc5e4a91d3f1ec0fb96b50482c3702612fe7d044dd81ce7f8d2c9a84f8d22",
-      "lastSeenAt": "2026-12-31T04:34:10+09:00",
+      "lastSeenAt": "2027-01-02T03:53:59+09:00",
       "version": 3,
       "history": [
         {
@@ -4619,7 +4619,7 @@
       "type": "매입임대",
       "sourceHash": "0f6d7e787fa88082baaba5492a4441f4fe1a22f06cd2621f787196cb0c25784c",
       "digest": "e7ff6f4b52ee6347d18fcb7617c4598763cb410b522314c4b5f998e253894b14",
-      "lastSeenAt": "2026-12-31T04:34:10+09:00",
+      "lastSeenAt": "2027-01-02T03:53:59+09:00",
       "version": 3,
       "history": [
         {
@@ -4660,7 +4660,7 @@
       "type": "매입임대",
       "sourceHash": "7cbb6236d6d08a686e94fcd36ad79ce651cca6fda8c79a7d82ac4922768e2138",
       "digest": "5206dba1c475beb22c3638aeb8c1725d101612dac970d1a3adde3f59146adcb8",
-      "lastSeenAt": "2026-12-31T04:34:10+09:00",
+      "lastSeenAt": "2027-01-02T03:53:59+09:00",
       "version": 3,
       "history": [
         {
@@ -4733,7 +4733,7 @@
       "type": "매입임대",
       "sourceHash": "b3debd73452d20cdced7eed8173474803e1b068793767e3db24b4afb02ad4d0c",
       "digest": "159024d625fcc88e324c8199fb092c6479daffb7c75baf7ffdcec897c97d6f5a",
-      "lastSeenAt": "2026-12-31T04:34:10+09:00",
+      "lastSeenAt": "2027-01-02T03:53:59+09:00",
       "version": 2,
       "history": [
         {
@@ -4792,7 +4792,7 @@
       "type": "매입임대",
       "sourceHash": "501a7026c97a365752b9bf509196b13b3316cc5d751cd30104cec48974b0ad0a",
       "digest": "b01119b722853eae4345b40eb8cbc4a06bae855e9d4124b103ddd1e9445cc0f5",
-      "lastSeenAt": "2026-12-31T04:34:10+09:00",
+      "lastSeenAt": "2027-01-02T03:53:59+09:00",
       "version": 3,
       "history": [
         {
@@ -4865,7 +4865,7 @@
       "type": "매입임대",
       "sourceHash": "5d685b291c29f0a941d2a4fd0e6ac1d9457c3f89d1c770471a6e94eed1f78f3a",
       "digest": "b97b86168e1ec569f29aa567c1713d1c270f72b61bb32f9362586bf30cd0bc0d",
-      "lastSeenAt": "2026-12-31T04:34:10+09:00",
+      "lastSeenAt": "2027-01-02T03:53:59+09:00",
       "version": 2,
       "history": [
         {
@@ -5325,7 +5325,7 @@
       "winnerDate": "2027-03-16",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "3f258a0d1fcceb19fed497dd13644bfa90a229633f76301a2f09b94eefb2a1ab",
-      "lastSeenAt": "2027-01-01T20:07:30+09:00",
+      "lastSeenAt": "2027-01-02T03:54:01+09:00",
       "version": 1,
       "history": []
     },
@@ -5345,7 +5345,7 @@
       "winnerDate": "2027-02-19",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "a9ad9e3b1b63b6bb425b7942ec2dd984b41877c0a0bf0ff599da98601ec8f1c2",
-      "lastSeenAt": "2027-01-01T20:07:30+09:00",
+      "lastSeenAt": "2027-01-02T03:54:01+09:00",
       "version": 2,
       "history": [
         {
@@ -6340,7 +6340,7 @@
       "type": "장기전세",
       "sourceHash": "2e68bfeeba159bed406ae5a3b74482807257cc6e3d694a380030671dea1aedb9",
       "digest": "3ae57ec71f4009c9c28ece019d245f42f62f6ea48eaeccc6e1788722049072d4",
-      "lastSeenAt": "2026-12-31T04:34:10+09:00",
+      "lastSeenAt": "2027-01-02T03:53:59+09:00",
       "version": 3,
       "history": [
         {
@@ -6402,7 +6402,7 @@
       "type": "공공임대",
       "sourceHash": "6a68ec6f56e408ab5afafbff3cee26e8f16655f8a7b9005eb1c624391ee55b8b",
       "digest": "02ffaae673d3cff20ce003ae35378932fea2b042d9e82e9befad1742c64de2af",
-      "lastSeenAt": "2026-12-31T04:34:10+09:00",
+      "lastSeenAt": "2027-01-02T03:53:59+09:00",
       "version": 4,
       "history": [
         {
@@ -6982,7 +6982,7 @@
       "type": "장기전세",
       "sourceHash": "e972256aa5eaa529640cdea9f41a6a9d87e26020162bb1cef03436f4df829898",
       "digest": "5da22b47cb60d04a0ec81270eaf3d047c419b62cf5718fcd0fd0b55bfa0ef3b0",
-      "lastSeenAt": "2026-12-31T04:34:10+09:00",
+      "lastSeenAt": "2027-01-02T03:53:59+09:00",
       "version": 3,
       "history": [
         {
@@ -7060,7 +7060,7 @@
       "type": "장기전세",
       "sourceHash": "796b93e70b21e2deff6ad7ef2a3c6a35e20cdce9e14c917271a2ad9b7e386b9e",
       "digest": "bccea9c5c5c15a86ab3f588d555fed3ed3ac6eea949a3c5ec2a66a989c8dc74b",
-      "lastSeenAt": "2026-12-31T04:34:10+09:00",
+      "lastSeenAt": "2027-01-02T03:53:59+09:00",
       "version": 3,
       "history": [
         {
@@ -7142,7 +7142,7 @@
       "type": "장기전세",
       "sourceHash": "8df242f09bd790c8be0bca6cc242aeccaf5ab8b79db78a768081b1890aee5b01",
       "digest": "e81a4b316c2c0439bcd20a1bfa603ab98887a02d1f1e35b17a15a5df7c08a689",
-      "lastSeenAt": "2026-12-31T04:34:10+09:00",
+      "lastSeenAt": "2027-01-02T03:53:59+09:00",
       "version": 2,
       "history": [
         {
@@ -7218,7 +7218,7 @@
       "type": "장기전세",
       "sourceHash": "3cfac37b6636f21626373763394708f0456f612c96d630d3dca161a0a61f3546",
       "digest": "54318dc8ad31352fbcae0e0c8603715d0054b14b937fa264ff7954ff0d202494",
-      "lastSeenAt": "2026-12-31T04:34:10+09:00",
+      "lastSeenAt": "2027-01-02T03:53:59+09:00",
       "version": 2,
       "history": [
         {
@@ -7245,7 +7245,7 @@
       "winnerDate": "2026-12-11",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "2d917dbb747f72d7172e3bde183ac5aa3f106149c7604b3e91ec420f4b6d1a65",
-      "lastSeenAt": "2027-01-01T20:07:30+09:00",
+      "lastSeenAt": "2027-01-02T03:54:01+09:00",
       "version": 1,
       "history": []
     },
@@ -7265,7 +7265,7 @@
       "winnerDate": null,
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "e52f55a13dfb034bad4c8d3fbe8aca14ac0ae4c40cd3328bf5374a3a5a125f82",
-      "lastSeenAt": "2027-01-01T20:07:30+09:00",
+      "lastSeenAt": "2027-01-02T03:54:01+09:00",
       "version": 1,
       "history": []
     },
@@ -8111,7 +8111,7 @@
       "winnerDate": "2027-05-31",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "deb0a996056cc4e95ef9eb1027135c40650f22872c9a271f20779747750eba95",
-      "lastSeenAt": "2027-01-01T20:07:30+09:00",
+      "lastSeenAt": "2027-01-02T03:54:01+09:00",
       "version": 1,
       "history": []
     },
@@ -8131,7 +8131,7 @@
       "winnerDate": "2027-07-16",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "d228cdf910d4a1e5ad4352616c79ad7171bbb0bc29be6e5afce859713be9a584",
-      "lastSeenAt": "2027-01-01T20:07:30+09:00",
+      "lastSeenAt": "2027-01-02T03:54:01+09:00",
       "version": 1,
       "history": []
     },
@@ -8151,7 +8151,7 @@
       "winnerDate": "2026-12-14",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "91f64b712d77ac8a8a3159091f129bef1648f9a72f4f7444803504d26b1651c3",
-      "lastSeenAt": "2027-01-01T20:07:30+09:00",
+      "lastSeenAt": "2027-01-02T03:54:01+09:00",
       "version": 1,
       "history": []
     },
@@ -8171,7 +8171,7 @@
       "winnerDate": "2027-05-28",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "9f77971926e4c71d7ce9ef4fc3a5c3fc21105ce809b7c5710f8b1e5de6231d14",
-      "lastSeenAt": "2027-01-01T20:07:30+09:00",
+      "lastSeenAt": "2027-01-02T03:54:01+09:00",
       "version": 1,
       "history": []
     },
@@ -8191,7 +8191,7 @@
       "winnerDate": "2027-06-08",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "925811a50a6c8f3caa3f3803a5f91665ec27aa5636feacaf00b8c07ce7b8bf1d",
-      "lastSeenAt": "2027-01-01T20:07:30+09:00",
+      "lastSeenAt": "2027-01-02T03:54:01+09:00",
       "version": 1,
       "history": []
     },
@@ -8227,7 +8227,7 @@
       "type": "매입임대",
       "sourceHash": "d1a1881c50012ff5359e500131cbb43bdc474f0c29be24c00be550ae6875b81f",
       "digest": "e69e8d01a949d3162334593e040258f2bf6942ff34a31a4308230ca6159a7d5e",
-      "lastSeenAt": "2026-12-31T04:34:10+09:00",
+      "lastSeenAt": "2027-01-02T03:53:59+09:00",
       "version": 1,
       "history": []
     },
@@ -8247,7 +8247,7 @@
       "winnerDate": "2027-05-20",
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/list",
       "digest": "9efe909e9ee9bc95db080512826d9a3ce5791c71e5043d57aac07c4cf1ec8ce4",
-      "lastSeenAt": "2027-01-01T20:07:30+09:00",
+      "lastSeenAt": "2027-01-02T03:54:01+09:00",
       "version": 1,
       "history": []
     },
@@ -8275,7 +8275,729 @@
       "totalSupply": 900,
       "supplySource": "https://www.khug.or.kr/hug/homepage_file_upload/jeonse_notice_261230.pdf#page=2",
       "digest": "117a0f29f8e063b97e7d53e62e20233fc72aae0810e386b4f550d2c747027e3b",
-      "lastSeenAt": "2027-01-01T20:07:40+09:00",
+      "lastSeenAt": "2027-01-02T03:54:06+09:00",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "seoul-6963",
+      "agency": "서울시 청년안심주택",
+      "title": "[민간임대] 청량리역 퀸즈W 청량리역 추가모집공고",
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6963&menuNo=400008&optn1=2026-12-31",
+      "region": "서울 동대문구",
+      "published": "2026-12-31",
+      "start": "2027-01-04T00:00:00+09:00",
+      "end": "2027-01-05T23:00:00+09:00",
+      "status": "접수예정",
+      "units": [
+        {
+          "complex": "청량리역 퀸즈W 청량리역",
+          "name": null,
+          "group": null,
+          "deposit": null,
+          "rent": null,
+          "count": null,
+          "reserve": null,
+          "area": null,
+          "address": "서울 동대문구 전농동 127-359 퀸즈W청량리역",
+          "source": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6963&menuNo=400008&optn1=2026-12-31",
+          "lat": 37.5806024,
+          "lng": 127.0509544,
+          "coordinateSource": "https://soco.seoul.go.kr/youth/pgm/home/yohome/view.do?menuNo=400002&homeCode=20000600"
+        }
+      ],
+      "attachments": [
+        {
+          "title": "민간_261231_청량리역_퀸즈W청량리역_청년안심주택 추가모집공고문.pdf",
+          "url": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=bf3772249a334915b39d76aa0ee5c6ed&fileSn=1",
+          "sha256": "493ea5c02a3149fdfb8aeade1aaccddaf117330307821dc1f64711e28051f7b4"
+        },
+        {
+          "title": "서울시 단지 정보 · 공식 사진 및 평면도",
+          "url": "https://soco.seoul.go.kr/youth/pgm/home/yohome/view.do?menuNo=400002&homeCode=20000600"
+        },
+        {
+          "title": "투시도_저용량",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=44a10cf8d414472cbbffc4cc60b8c99d&fileSn=2"
+        },
+        {
+          "title": "청량리역 퀸즈W 청량리역_평면도_3",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=44a10cf8d414472cbbffc4cc60b8c99d&fileSn=3"
+        },
+        {
+          "title": "청량리역 퀸즈W 청량리역_평면도_4",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=44a10cf8d414472cbbffc4cc60b8c99d&fileSn=4"
+        },
+        {
+          "title": "청량리역 퀸즈W 청량리역_평면도_5",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=44a10cf8d414472cbbffc4cc60b8c99d&fileSn=5"
+        },
+        {
+          "title": "청량리역 퀸즈W 청량리역_평면도_6",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=44a10cf8d414472cbbffc4cc60b8c99d&fileSn=6"
+        },
+        {
+          "title": "청량리역 퀸즈W 청량리역_평면도_7",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=44a10cf8d414472cbbffc4cc60b8c99d&fileSn=7"
+        },
+        {
+          "title": "청량리역 퀸즈W 청량리역_평면도_8",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=44a10cf8d414472cbbffc4cc60b8c99d&fileSn=8"
+        },
+        {
+          "title": "청량리역 퀸즈W 청량리역_평면도_9",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=44a10cf8d414472cbbffc4cc60b8c99d&fileSn=9"
+        },
+        {
+          "title": "청량리역 퀸즈W 청량리역_평면도_10",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=44a10cf8d414472cbbffc4cc60b8c99d&fileSn=10"
+        },
+        {
+          "title": "청량리역 퀸즈W 청량리역_평면도_11",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=44a10cf8d414472cbbffc4cc60b8c99d&fileSn=11"
+        }
+      ],
+      "type": "공공지원 민간임대",
+      "district": "동대문구",
+      "sourceHash": "25e786813d972953f8dca7a26f0ffee5c11daf612a730566c22c7c03db9aa4eb",
+      "reviewNeeded": true,
+      "documentResult": "2027-01-06T17:00:00+09:00",
+      "scheduleSource": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6963&menuNo=400008&optn1=2026-12-31",
+      "applyUrl": "https://naver.me/5If8a9Q2",
+      "applyLinkKind": "공고 지정 신청 경로",
+      "digest": "13bcdc4100e18f1cb5548e3e1cb6158045fc324ca11b4673b070685b57acb6a5",
+      "lastSeenAt": "2027-01-02T03:53:21+09:00",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "seoul-6962",
+      "agency": "서울시 청년안심주택",
+      "title": "[민간임대] 연신내역 루체스테이션 추가모집공고",
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6962&menuNo=400008&optn1=2026-12-31",
+      "region": "서울 은평구",
+      "published": "2026-12-31",
+      "start": "2027-01-04T10:00:00+09:00",
+      "end": "2027-01-05T23:00:00+09:00",
+      "status": "접수예정",
+      "units": [
+        {
+          "complex": "연신내역 루체스테이션",
+          "name": null,
+          "group": null,
+          "deposit": null,
+          "rent": null,
+          "count": null,
+          "reserve": null,
+          "area": null,
+          "address": "서울 은평구 불광동 323-21 연신내역 루체스테이션",
+          "source": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6962&menuNo=400008&optn1=2026-12-31",
+          "lat": 37.6186684,
+          "lng": 126.9231504,
+          "coordinateSource": "https://soco.seoul.go.kr/youth/pgm/home/yohome/view.do?menuNo=400002&homeCode=20000525"
+        }
+      ],
+      "attachments": [
+        {
+          "title": "민간_261231_연신내역_루체스테이션_청년안심주택 추가모집공고문.pdf",
+          "url": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=690e070049944aee8a023033c07b2d29&fileSn=1",
+          "sha256": "f8a00c74e3466032ec5f41837baa2188b3437812dc3589cbd4f505a34c3b2839"
+        },
+        {
+          "title": "서울시 단지 정보 · 공식 사진 및 평면도",
+          "url": "https://soco.seoul.go.kr/youth/pgm/home/yohome/view.do?menuNo=400002&homeCode=20000525"
+        },
+        {
+          "title": "연신내역_투시도_저용량",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=d12b3eb119184b4899ec0254d0ab4bb8&fileSn=2"
+        },
+        {
+          "title": "연신내역 루체스테이션_평면도_3",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=d12b3eb119184b4899ec0254d0ab4bb8&fileSn=4"
+        },
+        {
+          "title": "연신내역 루체스테이션_평면도_4",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=d12b3eb119184b4899ec0254d0ab4bb8&fileSn=5"
+        },
+        {
+          "title": "연신내역 루체스테이션_평면도_5",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=d12b3eb119184b4899ec0254d0ab4bb8&fileSn=6"
+        },
+        {
+          "title": "연신내역 루체스테이션_평면도_6",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=d12b3eb119184b4899ec0254d0ab4bb8&fileSn=7"
+        },
+        {
+          "title": "연신내역 루체스테이션_평면도_7",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=d12b3eb119184b4899ec0254d0ab4bb8&fileSn=8"
+        }
+      ],
+      "type": "공공지원 민간임대",
+      "district": "은평구",
+      "sourceHash": "0d904ff2f4ddde8d776f632ad35e83a48ccccaa6bb64291d171b15247736cdcb",
+      "reviewNeeded": true,
+      "documentResult": "2027-01-07T17:00:00+09:00",
+      "scheduleSource": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6962&menuNo=400008&optn1=2026-12-31",
+      "applyUrl": "https://naver.me/xaTtpugD",
+      "applyLinkKind": "공고 지정 신청 경로",
+      "digest": "da06184e126455f0f46eb5c507d0c4b1bf269d9e02faf83c34b3717719a33573",
+      "lastSeenAt": "2027-01-02T03:53:21+09:00",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "seoul-6961",
+      "agency": "서울시 청년안심주택",
+      "title": "[민간임대] 동묘앞역 동대문 영하우스 추가모집공고",
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6961&menuNo=400008&optn1=2026-12-31",
+      "region": "서울 종로구",
+      "published": "2026-12-31",
+      "start": "2027-01-04T08:00:00+09:00",
+      "end": "2027-01-05T23:00:00+09:00",
+      "status": "접수예정",
+      "units": [
+        {
+          "complex": "동묘앞역 동대문영하우스",
+          "name": null,
+          "group": null,
+          "deposit": null,
+          "rent": null,
+          "count": null,
+          "reserve": null,
+          "area": null,
+          "address": "서울특별시 종로구 난계로29길55 (숭인동) 동대문영하우스",
+          "source": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6961&menuNo=400008&optn1=2026-12-31",
+          "lat": 37.573605,
+          "lng": 127.0201664,
+          "coordinateSource": "https://soco.seoul.go.kr/youth/pgm/home/yohome/view.do?menuNo=400002&homeCode=20000359"
+        }
+      ],
+      "attachments": [
+        {
+          "title": "민간_261231_동묘앞역_동대문 영하우스_청년안심주택 추가모집공고문.pdf",
+          "url": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=9d4ea48cd80d473683902be30fbc7832&fileSn=1",
+          "sha256": "6910dcbcc53ec8d33aba3b33c3a3b9d48ae63e08bce28613bdc478be7e398093"
+        },
+        {
+          "title": "서울시 단지 정보 · 공식 사진 및 평면도",
+          "url": "https://soco.seoul.go.kr/youth/pgm/home/yohome/view.do?menuNo=400002&homeCode=20000359"
+        },
+        {
+          "title": "동묘앞역 동대문영하우스_평면도_5",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=c0640f0fc79549ed965e7ea6df7b9283&fileSn=11"
+        },
+        {
+          "title": "동묘앞역 동대문영하우스_평면도_6",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=c0640f0fc79549ed965e7ea6df7b9283&fileSn=12"
+        },
+        {
+          "title": "동묘앞역 동대문영하우스_평면도_7",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=c0640f0fc79549ed965e7ea6df7b9283&fileSn=13"
+        },
+        {
+          "title": "동묘앞역 동대문영하우스_평면도_8",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=c0640f0fc79549ed965e7ea6df7b9283&fileSn=14"
+        },
+        {
+          "title": "동묘앞역 동대문영하우스_평면도_9",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=c0640f0fc79549ed965e7ea6df7b9283&fileSn=15"
+        },
+        {
+          "title": "동묘앞역 동대문영하우스_평면도_10",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=c0640f0fc79549ed965e7ea6df7b9283&fileSn=16"
+        },
+        {
+          "title": "동묘앞역 동대문영하우스_평면도_11",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=c0640f0fc79549ed965e7ea6df7b9283&fileSn=17"
+        }
+      ],
+      "type": "공공지원 민간임대",
+      "district": "종로구",
+      "sourceHash": "67f3e9b08930cced9e1b0c70fc67a87d9fadffd9a130132b78df7179b42fd93c",
+      "reviewNeeded": true,
+      "documentResult": "2027-01-06T17:00:00+09:00",
+      "scheduleSource": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6961&menuNo=400008&optn1=2026-12-31",
+      "applyUrl": "https://naver.me/Ghw6XAZW",
+      "applyLinkKind": "공고 지정 신청 경로",
+      "digest": "06629f8c23f9d86281d359c229d63abdd6649ecc32e33c8ae88f10f528f94048",
+      "lastSeenAt": "2027-01-02T03:53:21+09:00",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "seoul-6960",
+      "agency": "서울시 청년안심주택",
+      "title": "[민간임대] 미아사거리역 미아 헤리츠타워 추가모집공고",
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6960&menuNo=400008&optn1=2026-12-31",
+      "region": "서울 성북구",
+      "published": "2026-12-31",
+      "start": "2027-01-04T09:00:00+09:00",
+      "end": "2027-01-06T16:00:00+09:00",
+      "status": "접수예정",
+      "units": [
+        {
+          "complex": "미아사거리역 미아 헤리츠타워",
+          "name": null,
+          "group": null,
+          "deposit": null,
+          "rent": null,
+          "count": null,
+          "reserve": null,
+          "area": null,
+          "address": "서울 성북구 하월곡동 80-55 미아 헤리츠타워",
+          "source": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6960&menuNo=400008&optn1=2026-12-31",
+          "lat": 37.6107904,
+          "lng": 127.0342124,
+          "coordinateSource": "https://soco.seoul.go.kr/youth/pgm/home/yohome/view.do?menuNo=400002&homeCode=20000607"
+        }
+      ],
+      "attachments": [
+        {
+          "title": "민간_261231_미아사거리역_미아 헤리츠타워_청년안심주택 추가모집공고문.pdf",
+          "url": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=bfa619253a5142fc924f05d7219adee2&fileSn=1",
+          "sha256": "be0f9a834c28bc162147a853d194eb633b7c1d9fccb6dc749334a5f64ed041e0"
+        },
+        {
+          "title": "서울시 단지 정보 · 공식 사진 및 평면도",
+          "url": "https://soco.seoul.go.kr/youth/pgm/home/yohome/view.do?menuNo=400002&homeCode=20000607"
+        },
+        {
+          "title": "조감도_저용량",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=14a6042f35b14ad3a9151ae8b436ad28&fileSn=2"
+        },
+        {
+          "title": "미아사거리역 미아 헤리츠타워_평면도_3",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=14a6042f35b14ad3a9151ae8b436ad28&fileSn=3"
+        },
+        {
+          "title": "미아사거리역 미아 헤리츠타워_평면도_4",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=14a6042f35b14ad3a9151ae8b436ad28&fileSn=4"
+        },
+        {
+          "title": "미아사거리역 미아 헤리츠타워_평면도_5",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=14a6042f35b14ad3a9151ae8b436ad28&fileSn=5"
+        }
+      ],
+      "type": "공공지원 민간임대",
+      "district": "성북구",
+      "sourceHash": "2d610e48d833ce56e735c35117daff3c6bf329d9dcb922911e63812d6377296b",
+      "reviewNeeded": true,
+      "documentResult": "2027-01-07T17:00:00+09:00",
+      "scheduleSource": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6960&menuNo=400008&optn1=2026-12-31",
+      "applyUrl": "https://naver.me/551MTZ6O",
+      "applyLinkKind": "공고 지정 신청 경로",
+      "digest": "033c0729a5e20e8f86cb445cc2d36a9cc9a640c7f4415beb651db2fedf9ab033",
+      "lastSeenAt": "2027-01-02T03:53:21+09:00",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "seoul-6959",
+      "agency": "서울시 청년안심주택",
+      "title": "[민간임대] 서초역 서초꽃마을 주얼리 추가모집공고",
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6959&menuNo=400008&optn1=2026-12-31",
+      "region": "서울 서초구",
+      "published": "2026-12-31",
+      "start": "2027-01-04T10:00:00+09:00",
+      "end": "2027-01-04T17:00:00+09:00",
+      "status": "접수예정",
+      "units": [
+        {
+          "complex": "서초역 서초꽃마을",
+          "name": null,
+          "group": null,
+          "deposit": null,
+          "rent": null,
+          "count": null,
+          "reserve": null,
+          "area": null,
+          "address": "서울 서초구 반포대로27길 13 서초꽃마을",
+          "source": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6959&menuNo=400008&optn1=2026-12-31",
+          "lat": 37.4896931,
+          "lng": 127.0076047,
+          "coordinateSource": "https://soco.seoul.go.kr/youth/pgm/home/yohome/view.do?menuNo=400002&homeCode=20000363"
+        }
+      ],
+      "attachments": [
+        {
+          "title": "민간_261231_서초역_서초꽃마을주얼리_청년안심주택 추가모집공고문.pdf",
+          "url": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=661186390fbe47c89cf5444f8fcb256a&fileSn=1",
+          "sha256": "300d814446716665237c874973c80dfde17259f82eecf1954aae39fd4369a9a9"
+        },
+        {
+          "title": "서울시 단지 정보 · 공식 사진 및 평면도",
+          "url": "https://soco.seoul.go.kr/youth/pgm/home/yohome/view.do?menuNo=400002&homeCode=20000363"
+        },
+        {
+          "title": "서초역 서초꽃마을 투시도",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=822b6fcd6e08400cb8e2df91cf054e70&fileSn=13"
+        },
+        {
+          "title": "서초역 서초꽃마을_평면도_1",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=822b6fcd6e08400cb8e2df91cf054e70&fileSn=3"
+        }
+      ],
+      "type": "공공지원 민간임대",
+      "district": "서초구",
+      "sourceHash": "51a66dc7bf9c03dcf67aad648c79f06ec97f27935c323adb768ded9650e3d026",
+      "reviewNeeded": true,
+      "documentResult": "2027-01-05T15:00:00+09:00",
+      "scheduleSource": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6959&menuNo=400008&optn1=2026-12-31",
+      "applyUrl": "https://seocho1502.qshop.ai/",
+      "applyLinkKind": "사업자 홈페이지",
+      "digest": "936f5f48512c703b80754988b1d88b9b15f3624d2c0f11747cf0c64e5846c30a",
+      "lastSeenAt": "2027-01-02T03:53:21+09:00",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "seoul-6958",
+      "agency": "서울시 청년안심주택",
+      "title": "[민간임대] 강변역 강변 스카이타워 추모집공고",
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6958&menuNo=400008&optn1=2026-12-31",
+      "region": "서울 광진구",
+      "published": "2026-12-31",
+      "start": "2027-01-05T10:00:00+09:00",
+      "end": "2027-01-07T23:00:00+09:00",
+      "status": "접수예정",
+      "units": [
+        {
+          "complex": "강변역 강변 스카이타워",
+          "name": null,
+          "group": null,
+          "deposit": null,
+          "rent": null,
+          "count": null,
+          "reserve": null,
+          "area": null,
+          "address": "서울 광진구 강변역로 10 강변 스카이타워",
+          "source": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6958&menuNo=400008&optn1=2026-12-31",
+          "lat": 37.5376307,
+          "lng": 127.0912612,
+          "coordinateSource": "https://soco.seoul.go.kr/youth/pgm/home/yohome/view.do?menuNo=400002&homeCode=20000606"
+        }
+      ],
+      "attachments": [
+        {
+          "title": "민간_261231_강변역_스카이타워_청년안심주택 추가모집공고문.pdf",
+          "url": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=8ee795a271154132ab2e90e3ad4082b3&fileSn=1",
+          "sha256": "056fe844707221d340bb412babf08224d6726b2a17ebe17d02226d923b4c3afb"
+        },
+        {
+          "title": "서울시 단지 정보 · 공식 사진 및 평면도",
+          "url": "https://soco.seoul.go.kr/youth/pgm/home/yohome/view.do?menuNo=400002&homeCode=20000606"
+        },
+        {
+          "title": "투시도",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=35c08da23af249c2871a63caf1dbd982&fileSn=2"
+        },
+        {
+          "title": "강변역 강변 스카이타워_평면도_3",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=35c08da23af249c2871a63caf1dbd982&fileSn=3"
+        },
+        {
+          "title": "강변역 강변 스카이타워_평면도_4",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=35c08da23af249c2871a63caf1dbd982&fileSn=4"
+        },
+        {
+          "title": "강변역 강변 스카이타워_평면도_5",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=35c08da23af249c2871a63caf1dbd982&fileSn=5"
+        },
+        {
+          "title": "강변역 강변 스카이타워_평면도_6",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=35c08da23af249c2871a63caf1dbd982&fileSn=6"
+        },
+        {
+          "title": "강변역 강변 스카이타워_평면도_7",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=35c08da23af249c2871a63caf1dbd982&fileSn=7"
+        },
+        {
+          "title": "강변역 강변 스카이타워_평면도_8",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=35c08da23af249c2871a63caf1dbd982&fileSn=8"
+        }
+      ],
+      "type": "공공지원 민간임대",
+      "district": "광진구",
+      "sourceHash": "4188c5a3d2edfb1694a398f56b5e318aa32af7d9deced68bfc176817f4fbe98f",
+      "reviewNeeded": true,
+      "documentResult": "2027-01-11T15:00:00+09:00",
+      "scheduleSource": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6958&menuNo=400008&optn1=2026-12-31",
+      "applyUrl": "https://www.gangbyeonskytower.co.kr/",
+      "applyLinkKind": "사업자 홈페이지",
+      "digest": "785300f543e1f7db8b32ce11e827e374192965bc245c5b33e80af51554d8a270",
+      "lastSeenAt": "2027-01-02T03:53:21+09:00",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "seoul-6957",
+      "agency": "서울시 청년안심주택",
+      "title": "[민간임대] 공덕역 e·seo(이서) 추가모집공고",
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6957&menuNo=400008&optn1=2026-12-31",
+      "region": "서울 마포구",
+      "published": "2026-12-31",
+      "start": "2027-01-04T00:00:00+09:00",
+      "end": "2027-01-06T23:00:00+09:00",
+      "status": "접수예정",
+      "units": [
+        {
+          "complex": "공덕역  e·seo(이서)",
+          "name": null,
+          "group": null,
+          "deposit": null,
+          "rent": null,
+          "count": null,
+          "reserve": null,
+          "area": null,
+          "address": "서울 마포구 염리동 172-10 청년안심주택 e·seo(이서)",
+          "source": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6957&menuNo=400008&optn1=2026-12-31",
+          "lat": 37.5432718,
+          "lng": 126.9472346,
+          "coordinateSource": "https://soco.seoul.go.kr/youth/pgm/home/yohome/view.do?menuNo=400002&homeCode=20000611"
+        }
+      ],
+      "attachments": [
+        {
+          "title": "민간_261231_공덕역_이서_청년안심주택 추가모집공고문.pdf",
+          "url": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=1956ae975ee44321bad529bb5b996e63&fileSn=1",
+          "sha256": "0618c13acc43c4a99257715818429baf9e4160117ce383f4bdff1a3a803c1417"
+        },
+        {
+          "title": "서울시 단지 정보 · 공식 사진 및 평면도",
+          "url": "https://soco.seoul.go.kr/youth/pgm/home/yohome/view.do?menuNo=400002&homeCode=20000611"
+        },
+        {
+          "title": "투시도",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=da60e42266dd405eb16485e6d447190b&fileSn=2"
+        },
+        {
+          "title": "공덕역  e·seo(이서)_평면도_16",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=da60e42266dd405eb16485e6d447190b&fileSn=24"
+        },
+        {
+          "title": "공덕역  e·seo(이서)_평면도_17",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=da60e42266dd405eb16485e6d447190b&fileSn=25"
+        },
+        {
+          "title": "공덕역  e·seo(이서)_평면도_18",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=da60e42266dd405eb16485e6d447190b&fileSn=26"
+        },
+        {
+          "title": "공덕역  e·seo(이서)_평면도_19",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=da60e42266dd405eb16485e6d447190b&fileSn=27"
+        },
+        {
+          "title": "공덕역  e·seo(이서)_평면도_20",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=da60e42266dd405eb16485e6d447190b&fileSn=28"
+        },
+        {
+          "title": "공덕역  e·seo(이서)_평면도_21",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=da60e42266dd405eb16485e6d447190b&fileSn=29"
+        }
+      ],
+      "type": "공공지원 민간임대",
+      "district": "마포구",
+      "sourceHash": "91232ef0bd3bab392fde1a1d0aa073a13f950fad12cb0a1c577fded9952307c1",
+      "reviewNeeded": true,
+      "documentResult": "2027-01-07T17:00:00+09:00",
+      "scheduleSource": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6957&menuNo=400008&optn1=2026-12-31",
+      "applyUrl": "https://naver.me/5g4jrtSj",
+      "applyLinkKind": "공고 지정 신청 경로",
+      "digest": "be6d58459d113a7f8d4fa7c627eb26a57c7556c308a0c66a81ec5bcf3e5bcc7e",
+      "lastSeenAt": "2027-01-02T03:53:21+09:00",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "seoul-6956",
+      "agency": "서울시 청년안심주택",
+      "title": "[민간임대] 상봉역 세이지움 상봉 추가모집공고",
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6956&menuNo=400008&optn1=2026-12-31",
+      "region": "서울 중랑구",
+      "published": "2026-12-31",
+      "start": "2027-01-04T00:00:00+09:00",
+      "end": "2027-01-07T23:00:00+09:00",
+      "status": "접수예정",
+      "units": [
+        {
+          "complex": "상봉역 세이지움 상봉",
+          "name": null,
+          "group": null,
+          "deposit": null,
+          "rent": null,
+          "count": null,
+          "reserve": null,
+          "area": null,
+          "address": "서울 중랑구 봉우재로 101 세이지움 상봉",
+          "source": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6956&menuNo=400008&optn1=2026-12-31",
+          "lat": 37.5926601,
+          "lng": 127.0842757,
+          "coordinateSource": "https://soco.seoul.go.kr/youth/pgm/home/yohome/view.do?menuNo=400002&homeCode=20000586"
+        }
+      ],
+      "attachments": [
+        {
+          "title": "민간_261231_상봉역_세이지움상봉_청년안심주택 추가모집공고문.pdf",
+          "url": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=b195f7d184534db392e5f6a288a6d268&fileSn=1",
+          "sha256": "cea2b7c7b00f3a2fd3e29da8156f15a11e6da74b023510cc1b594aca9be0a321"
+        },
+        {
+          "title": "서울시 단지 정보 · 공식 사진 및 평면도",
+          "url": "https://soco.seoul.go.kr/youth/pgm/home/yohome/view.do?menuNo=400002&homeCode=20000586"
+        },
+        {
+          "title": "세이지움상봉_투시도_저용량",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=51fd1fe1b06b4744b60f59f79e39950b&fileSn=2"
+        },
+        {
+          "title": "상봉역 세이지움 상봉_평면도_3",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=51fd1fe1b06b4744b60f59f79e39950b&fileSn=3"
+        },
+        {
+          "title": "상봉역 세이지움 상봉_평면도_4",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=51fd1fe1b06b4744b60f59f79e39950b&fileSn=4"
+        }
+      ],
+      "type": "공공지원 민간임대",
+      "district": "중랑구",
+      "sourceHash": "1feb721a120be791b5d410fba788c1c9158dfeb3286c9b0fa87fbf837f742176",
+      "reviewNeeded": true,
+      "documentResult": "2027-01-11T17:00:00+09:00",
+      "scheduleSource": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6956&menuNo=400008&optn1=2026-12-31",
+      "digest": "5970fba43953fdcbd78eb2fe4079f3075b1da977f056a6d190aa0e17c952ec91",
+      "lastSeenAt": "2027-01-02T03:53:21+09:00",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "seoul-6955",
+      "agency": "서울시 청년안심주택",
+      "title": "[민간임대] 화곡역 포르투나블루 추가모집공고",
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6955&menuNo=400008&optn1=2026-12-31",
+      "region": "서울 강서구",
+      "published": "2026-12-31",
+      "start": "2027-01-01T00:00:00+09:00",
+      "end": "2027-01-04T23:00:00+09:00",
+      "status": "접수중",
+      "units": [
+        {
+          "complex": "화곡역 포르투나 블루",
+          "name": null,
+          "group": null,
+          "deposit": null,
+          "rent": null,
+          "count": null,
+          "reserve": null,
+          "area": null,
+          "address": "서울 강서구 화곡로 146 포르투나 블루",
+          "source": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6955&menuNo=400008&optn1=2026-12-31",
+          "lat": 37.5407078,
+          "lng": 126.8379477,
+          "coordinateSource": "https://soco.seoul.go.kr/youth/pgm/home/yohome/view.do?menuNo=400002&homeCode=20000412"
+        }
+      ],
+      "attachments": [
+        {
+          "title": "민간_261231_화곡역_포르투나블루_청년안심주택 추가모집공고문.pdf",
+          "url": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=33f8a669cdf442cf8d2122ef08e6a71b&fileSn=1",
+          "sha256": "43bb9528cea6ee5dd3a58bbbc49209fe0db0b8597367b67bb761ac4db3b02cf1"
+        },
+        {
+          "title": "서울시 단지 정보 · 공식 사진 및 평면도",
+          "url": "https://soco.seoul.go.kr/youth/pgm/home/yohome/view.do?menuNo=400002&homeCode=20000412"
+        },
+        {
+          "title": "화곡역 포르투나 블루 투시도_가로",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=342da583357244c199518640545aca4c&fileSn=14"
+        },
+        {
+          "title": "화곡역 포르투나 블루_평면도_1",
+          "url": "https://soco.seoul.go.kr/cohome/cmmn/file/fileDown.do?atchFileId=342da583357244c199518640545aca4c&fileSn=5"
+        }
+      ],
+      "type": "공공지원 민간임대",
+      "district": "강서구",
+      "sourceHash": "85e9f4e76bbcc0d7e3d48d92f2de87a8f4dd1ee7c9fe1900e5f8fcf2ba08cee8",
+      "reviewNeeded": true,
+      "documentResult": "2027-01-06T11:00:00+09:00",
+      "scheduleSource": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6955&menuNo=400008&optn1=2026-12-31",
+      "applyUrl": "https://naver.me/GhwGkM6d",
+      "applyLinkKind": "공고 지정 신청 경로",
+      "digest": "70e4347241b952085ccc4016aa54b516b760291eb656bf4f3bb93a8dbc293d66",
+      "lastSeenAt": "2027-01-02T03:53:21+09:00",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "seoul-6946",
+      "agency": "서울시 청년안심주택",
+      "title": "[공공임대] 2026년 3차 청년안심주택 모집공고",
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6946&menuNo=400008&optn1=2026-12-28",
+      "region": "서울",
+      "published": "2026-12-28",
+      "start": null,
+      "end": null,
+      "status": "확인 필요",
+      "units": [],
+      "attachments": [
+        {
+          "title": "공공_261228_2026년 3차 청년안심주택 모집공고문.pdf",
+          "url": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=198ed4f62a6348fa8f9f8166f2d46700&fileSn=1",
+          "sha256": "bb6ec05e428b972194bdbfa222b0f0b9f0085b68c5dc12ffe18bb858370318af"
+        }
+      ],
+      "type": "공공임대",
+      "sourceHash": "1e464ebfe99903fddf865f675e916032210eb2b6a3777eca9fc2c99881cbec98",
+      "reviewNeeded": true,
+      "scheduleSource": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6946&menuNo=400008&optn1=2026-12-28",
+      "applyUrl": "https://www.i-sh.co.kr/app/index.do",
+      "applyLinkKind": "공고 지정 신청 경로",
+      "digest": "ed41e5d76429ea264cd323794db05c842f3a54e07dd4d4df7e7f633729d85d7b",
+      "lastSeenAt": "2027-01-02T03:53:21+09:00",
+      "version": 1,
+      "history": []
+    },
+    {
+      "id": "gh-863",
+      "agency": "GH",
+      "title": "신혼·신생아 매입임대주택Ⅱ(전세형) 예비입주자 모집공고",
+      "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancKndCd=01&pbancNo=863",
+      "region": "경기 경기도",
+      "published": "2026-12-31",
+      "start": null,
+      "end": null,
+      "status": "공고중",
+      "units": [],
+      "attachments": [
+        {
+          "title": "26년 신혼·신생아매입임대Ⅱ(전세형)모집공고_공고일_261231.hwp (452608 Byte)",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=863&atchFileSn=1814083&atchFileDtlSn=14&mode=1&v=20261231150954"
+        },
+        {
+          "title": "",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=863&atchFileSn=1814083&atchFileDtlSn=14&mode=1&v=20261231150954"
+        },
+        {
+          "title": "26년 신혼·신생아매입임대Ⅱ(전세형)모집공고_공고일_261231.pdf (783346 Byte)",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=863&atchFileSn=1814083&atchFileDtlSn=15&mode=1&v=20261231150954"
+        },
+        {
+          "title": "",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=863&atchFileSn=1814083&atchFileDtlSn=15&mode=1&v=20261231150954"
+        },
+        {
+          "title": "신혼신생아매입임대 주택목록_72호_공고일_261231.pdf (27806 Byte)",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=863&atchFileSn=1814083&atchFileDtlSn=16&mode=1&v=20261231150954"
+        },
+        {
+          "title": "",
+          "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=863&atchFileSn=1814083&atchFileDtlSn=16&mode=1&v=20261231150954"
+        }
+      ],
+      "type": "매입임대",
+      "sourceHash": "4708b1478aef5b76cbf47b9292a4a229be439895b85dfa4e995868ab608629fc",
+      "digest": "5704330218d5b591431424937d36032c62fb88f858947962bcdb31ffd36803ae",
+      "lastSeenAt": "2027-01-02T03:53:59+09:00",
       "version": 1,
       "history": []
     }
@@ -8283,38 +9005,36 @@
   "sources": [
     {
       "agency": "서울시 청년안심주택",
-      "status": "수집 실패",
-      "updatedAt": "2026-12-22T17:56:51+09:00",
-      "attemptedAt": "2027-01-01T20:03:10+09:00",
-      "count": 10,
-      "error": "공식 서버 연결 실패"
+      "status": "수집 성공",
+      "updatedAt": "2027-01-02T03:53:21+09:00",
+      "attemptedAt": "2027-01-02T03:52:40+09:00",
+      "count": 10
     },
     {
       "agency": "GH",
-      "status": "수집 실패",
-      "updatedAt": "2026-12-31T04:34:10+09:00",
-      "attemptedAt": "2027-01-01T20:04:25+09:00",
-      "count": 20,
-      "error": "공식 서버 연결 실패"
+      "status": "수집 성공",
+      "updatedAt": "2027-01-02T03:53:59+09:00",
+      "attemptedAt": "2027-01-02T03:53:21+09:00",
+      "count": 20
     },
     {
       "agency": "마이홈",
       "status": "인증키 필요",
       "updatedAt": null,
-      "attemptedAt": "2027-01-01T20:07:40+09:00"
+      "attemptedAt": "2027-01-02T03:54:06+09:00"
     },
     {
       "agency": "HUG",
       "status": "수집 성공",
-      "updatedAt": "2027-01-01T20:07:40+09:00",
-      "attemptedAt": "2027-01-01T20:07:30+09:00",
+      "updatedAt": "2027-01-02T03:54:06+09:00",
+      "attemptedAt": "2027-01-02T03:54:01+09:00",
       "count": 1
     },
     {
       "agency": "SH",
       "status": "수집 성공",
-      "updatedAt": "2027-01-01T20:07:30+09:00",
-      "attemptedAt": "2027-01-01T20:07:27+09:00",
+      "updatedAt": "2027-01-02T03:54:01+09:00",
+      "attemptedAt": "2027-01-02T03:53:59+09:00",
       "count": 10
     },
     {
